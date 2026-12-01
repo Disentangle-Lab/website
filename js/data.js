@@ -1,0 +1,671 @@
+/**
+ * DISENTANGLE LAB — Verified Research Catalog, Experiment Log & Bilingual Data
+ * All repositories, arXiv IDs, Zenodo DOIs, metrics, and contact details are sourced
+ * from the Disentangle-Lab GitHub organization.
+ */
+
+window.DISENTANGLE_DATA = {
+  config: {
+    githubOrgUrl: "https://github.com/Disentangle-Lab",
+    orcidUrl: "https://orcid.org/0009-0003-0749-4971",
+    explorerUrl: "https://disentangle-lab.github.io/khipu-structural-graphs/",
+    contactEmail: "mariacontrerasdsg@gmail.com"
+  },
+
+  i18n: {
+    es: {
+      "brand.sub": "Lab Notebook · Técnico",
+      "nav.experiments": "Cuaderno",
+      "nav.research": "Líneas",
+      "nav.publications": "Archivo",
+      "nav.artifacts": "Repositorios",
+      "nav.charter": "Práctica",
+
+      "theme.toDark": "Invertir",
+      "theme.toLight": "Normal",
+
+      "hero.badge": "SYS.01 · INVESTIGACIÓN",
+      "hero.domainTag": "Grafos estructurales · Khipu · Lenguas de bajo recurso",
+      "hero.title": "Desenredando los hilos de la <em>comunicación</em> humana.",
+      "author.line": "Maky — investigadora independiente",
+      "author.bio":
+        "Arte, antropología e ingeniería de machine learning aplicadas a sistemas de registro antiguos y lenguas subrepresentadas.",
+      "hero.lead":
+        "Disentangle Lab investiga gramáticas estadísticas, grafos estructurales y modelos lingüísticos de bajos recursos mediante controles pareados, auditorías de datos y pre-registro abierto — complementando la ingeniería de ML aplicada en industria.",
+      "hero.ctaPrimary": "Bitácora de experimentos",
+      "hero.meta1Label": "Corpus & Alcance",
+      "hero.meta1Value": "619 khipus (OKR/KFG) · Quechua · Egipcio Antiguo",
+      "hero.meta2Label": "Archivo",
+      "hero.meta2Value": "2 arXiv preprints · 8 DOIs en Zenodo",
+      "hero.meta3Label": "Práctica",
+      "hero.meta3Value": "Complementaria al ML en industria",
+
+      "figure.label": "FIG. 01 — DEL NUDO A LA GRILLA",
+      "figure.toggleGrid": "Grilla",
+      "figure.toggleReset": "Reiniciar",
+      "figure.caption":
+        "<strong>LÁMINA 01.</strong> Los hilos entrelazados se resuelven progresivamente en una grilla ortogonal al hacer scroll (de nudo a esquema). Pulsa <em>Grilla</em> para fijar o alternar el estado manualmente.",
+      "figure.stateEntangled": "PLATE 01 · ENTANGLED → GRID ON SCROLL",
+      "figure.stateResolved": "PLATE 01 · ORTHOGONAL GRID RESOLVED",
+
+      "exp.index": "01 — CUADERNO",
+      "exp.marginTag": "NOTA DE MÉTODO",
+      "exp.marginNote":
+        "Resultados nulos y experimentos fallidos se documentan con el mismo rigor que los hallazgos replicados: cada fallo fija el siguiente diseño experimental.",
+      "exp.title": "Índice de experimentos y decisiones",
+      "exp.lead":
+        "Registro verificado de pruebas en curso, replicaciones cruzadas e hipótesis descartadas extraídas directamente de los repositorios de Disentangle Lab.",
+      "exp.filterAll": "Todos",
+      "exp.filterInProgress": "En curso",
+      "exp.filterReplicated": "Replicado",
+      "exp.filterFailed": "Fallido",
+      "exp.statusInProgress": "En curso",
+      "exp.statusReplicated": "Replicado",
+      "exp.statusFailed": "Fallido",
+      "exp.decisionLabel": "Decisión / Aprendizaje",
+      "exp.repoLink": "Ver repositorio ↗",
+      "exp.empty": "No hay experimentos registrados bajo este estado.",
+
+      "research.index": "02 — LÍNEAS",
+      "research.marginTag": "ALCANCE",
+      "research.marginNote":
+        "De grafos de khipus (OKR/KFG) a tokenización morfológica (Quechua, Egipcio Antiguo) y compresión KV-cache multilingüe.",
+      "research.title": "Ejes de investigación",
+      "research.lead":
+        "Programas activos en sistemas de registro antiguos, lenguas de bajos recursos e interpretabilidad de modelos de lenguaje.",
+
+      "pub.index": "03 — ARCHIVO",
+      "pub.marginTag": "PREPRINTS & DOIs",
+      "pub.marginNote":
+        "Preprints en arXiv y notas técnicas archivadas con DOI permanente en Zenodo.",
+      "pub.title": "Publicaciones y notas técnicas",
+      "pub.lead":
+        "Preprints, auditorías de corpus y estudios reproducibles con enlace directo a arXiv, Zenodo y código fuente.",
+      "pub.searchLabel": "Buscar publicaciones",
+      "pub.searchPlaceholder": "Buscar título, DOI o tema...",
+      "pub.filterAll": "Todas",
+      "pub.filterKhipu": "Khipu",
+      "pub.filterGlyphs": "Jeroglíficos",
+      "pub.filterLowResource": "Bajo recurso",
+      "pub.filterLlm": "KV-Cache / LLM",
+      "pub.empty": "No se encontraron publicaciones que coincidan con el filtro actual.",
+      "pub.citeBtn": "Citar (BibTeX)",
+      "pub.copyBtn": "Copiar",
+      "pub.copiedBtn": "Copiado ✓",
+      "pub.readNote": "Ver artículo / DOI",
+
+      "artifacts.index": "04 — REPOSITORIOS",
+      "artifacts.marginTag": "CÓDIGO & LICENCIAS",
+      "artifacts.marginNote":
+        "Los 8 repositorios de investigación en github.com/Disentangle-Lab cuentan con licencia MIT y DOI en Zenodo.",
+      "artifacts.title": "Repositorios, licencias y exploradores",
+      "artifacts.lead":
+        "Código fuente abierto, paquetes instalables y visores interactivos publicados en GitHub Pages.",
+      "artifacts.colId": "ID",
+      "artifacts.colResource": "Repositorio",
+      "artifacts.colDomain": "Alcance",
+      "artifacts.colLicense": "Licencia",
+      "artifacts.colLink": "Acceso",
+      "artifacts.openGithub": "GitHub ↗",
+
+      "charter.index": "05 — PRÁCTICA",
+      "charter.marginTag": "COMPLEMENTARIEDAD",
+      "charter.marginNote":
+        "Investigación independiente que dialoga y complementa la ingeniería de ML en industria.",
+      "charter.title": "Investigación complementaria al ML en industria",
+      "charter.lead":
+        "Cómo el rigor experimental de Disentangle Lab y la práctica de ingeniería aplicada se fortalecen mutuamente.",
+      "charter.p1":
+        "Disentangle Lab funciona como un espacio de investigación independiente y abierto que complementa el trabajo diario en ingeniería de machine learning. Lejos de estar aislado de la industria, aplica la misma disciplina de evaluación, reproducibilidad y pruebas automatizadas a preguntas de largo aliento en lingüística de bajos recursos y arqueología computacional.",
+      "charter.p2":
+        "Estudiar dónde fallan los tokenizadores en quechua o egipcio antiguo, o cómo los sesgos de calibración del KV-cache degradan lenguas minorizadas, produce herramientas e intuiciones técnicas que revierten directamente en sistemas de ML más robustos e interpretables.",
+
+      "footer.desc":
+        "Investigación independiente liderada por Maky (Maria Contreras) en grafos estructurales, sistemas de registro antiguos y lenguas de bajos recursos.",
+      "footer.colLinks": "Enlaces verificados",
+      "footer.explorer": "Khipu Structural Graph Explorer ↗",
+      "footer.email": "Contacto: mariacontrerasdsg@gmail.com",
+      "footer.colColophon": "Especificación",
+      "footer.licenseText": "Código: MIT · Textos: CC BY 4.0",
+      "footer.edition": "Monocromo estricto · Sin rastreadores",
+      "footer.backToTop": "↑ Volver arriba",
+      "footer.separation": "Investigación abierta complementaria al ML aplicado"
+    },
+
+    en: {
+      "brand.sub": "Lab Notebook · Technical",
+      "nav.experiments": "Notebook",
+      "nav.research": "Tracks",
+      "nav.publications": "Archive",
+      "nav.artifacts": "Repositories",
+      "nav.charter": "Practice",
+
+      "theme.toDark": "Invert",
+      "theme.toLight": "Normal",
+
+      "hero.badge": "SYS.01 · RESEARCH",
+      "hero.domainTag": "Structural Graphs · Khipu · Low-Resource Languages",
+      "hero.title": "Untangling the threads of human <em>communication</em>.",
+      "author.line": "Maky — independent researcher",
+      "author.bio":
+        "Art, anthropology, and ML engineering applied to ancient record systems and under-resourced languages.",
+      "hero.lead":
+        "Disentangle Lab investigates statistical grammars, structural graphs, and low-resource language models through paired controls, forensic data audits, and open pre-registration — designed as research complementary to industry ML engineering.",
+      "hero.ctaPrimary": "Open experiment log",
+      "hero.meta1Label": "Corpora & Scope",
+      "hero.meta1Value": "619 khipus (OKR/KFG) · Quechua · Earlier Egyptian",
+      "hero.meta2Label": "Archive",
+      "hero.meta2Value": "2 arXiv preprints · 8 Zenodo DOIs",
+      "hero.meta3Label": "Practice",
+      "hero.meta3Value": "Complementary to industry ML work",
+
+      "figure.label": "FIG. 01 — FROM KNOT TO GRID",
+      "figure.toggleGrid": "Grid",
+      "figure.toggleReset": "Reset",
+      "figure.caption":
+        "<strong>PLATE 01.</strong> Tangled threads progressively resolve into an aligned orthogonal grid on scroll (from knot to schema). Click <em>Grid</em> to toggle or lock the resolved state manually.",
+      "figure.stateEntangled": "PLATE 01 · ENTANGLED → GRID ON SCROLL",
+      "figure.stateResolved": "PLATE 01 · ORTHOGONAL GRID RESOLVED",
+
+      "exp.index": "01 — NOTEBOOK",
+      "exp.marginTag": "METHOD NOTE",
+      "exp.marginNote":
+        "Null results and failed runs are logged with the same rigor as replicated findings: every failure determines the next experimental control.",
+      "exp.title": "Experiment index & decisions",
+      "exp.lead":
+        "Verified log of active probes, cross-repository replications, and discarded hypotheses drawn directly from Disentangle Lab repositories.",
+      "exp.filterAll": "All",
+      "exp.filterInProgress": "In progress",
+      "exp.filterReplicated": "Replicated",
+      "exp.filterFailed": "Failed",
+      "exp.statusInProgress": "In progress",
+      "exp.statusReplicated": "Replicated",
+      "exp.statusFailed": "Failed",
+      "exp.decisionLabel": "Decision / Takeaway",
+      "exp.repoLink": "View repository ↗",
+      "exp.empty": "No experiments match the selected status.",
+
+      "research.index": "02 — TRACKS",
+      "research.marginTag": "SCOPE",
+      "research.marginNote":
+        "From khipu structural graphs (OKR/KFG) to morphological tokenization (Quechua, Earlier Egyptian) and multilingual KV-cache compression.",
+      "research.title": "Research lines",
+      "research.lead":
+        "Active programs spanning ancient record systems, under-resourced languages, and LLM compression interpretability.",
+
+      "pub.index": "03 — ARCHIVE",
+      "pub.marginTag": "PREPRINTS & DOIs",
+      "pub.marginNote":
+        "arXiv preprints and technical notes archived with permanent Zenodo DOIs.",
+      "pub.title": "Publications & technical notes",
+      "pub.lead":
+        "Preprints, corpus concordance audits, and reproducible studies linking directly to arXiv, Zenodo, and source code.",
+      "pub.searchLabel": "Search publications",
+      "pub.searchPlaceholder": "Search title, DOI, or topic...",
+      "pub.filterAll": "All",
+      "pub.filterKhipu": "Khipu",
+      "pub.filterGlyphs": "Hieroglyphs",
+      "pub.filterLowResource": "Low-Resource",
+      "pub.filterLlm": "KV-Cache / LLM",
+      "pub.empty": "No publications match the current filter.",
+      "pub.citeBtn": "Cite (BibTeX)",
+      "pub.copyBtn": "Copy",
+      "pub.copiedBtn": "Copied ✓",
+      "pub.readNote": "View paper / DOI",
+
+      "artifacts.index": "04 — REPOSITORIES",
+      "artifacts.marginTag": "CODE & LICENSES",
+      "artifacts.marginNote":
+        "All 8 research repositories under github.com/Disentangle-Lab ship with MIT licenses and Zenodo DOIs.",
+      "artifacts.title": "Repositories, licenses & explorers",
+      "artifacts.lead":
+        "Open-source codebases, pip-installable segmenters, and interactive browsers deployed via GitHub Pages.",
+      "artifacts.colId": "ID",
+      "artifacts.colResource": "Repository",
+      "artifacts.colDomain": "Scope",
+      "artifacts.colLicense": "License",
+      "artifacts.colLink": "Access",
+      "artifacts.openGithub": "GitHub ↗",
+
+      "charter.index": "05 — PRACTICE",
+      "charter.marginTag": "COMPLEMENTARITY",
+      "charter.marginNote":
+        "Independent open inquiry designed to complement and sharpen industry ML engineering.",
+      "charter.title": "Research complementary to industry ML work",
+      "charter.lead":
+        "How Disentangle Lab's experimental discipline and applied ML engineering reinforce each other.",
+      "charter.p1":
+        "Disentangle Lab is an independent, open research practice that runs alongside and complements day-to-day ML engineering work. Rather than separating research from applied craft, it brings production habits — automated tests, schema audits, pre-registered protocols, and reproducible baselines — into computational archaeology and low-resource NLP.",
+      "charter.p2":
+        "Testing where subword tokenizers collapse on Quechua or Earlier Egyptian, or how KV-cache calibration bias breaks minoritized languages during decoding, yields concrete engineering insights that feed directly back into more reliable multilingual ML systems.",
+
+      "footer.desc":
+        "Independent research led by Maky (Maria Contreras) across structural graphs, ancient record systems, and low-resource languages.",
+      "footer.colLinks": "Verified links",
+      "footer.explorer": "Khipu Structural Graph Explorer ↗",
+      "footer.email": "Contact: mariacontrerasdsg@gmail.com",
+      "footer.colColophon": "Specification",
+      "footer.licenseText": "Code: MIT · Writing: CC BY 4.0",
+      "footer.edition": "Strict monochrome · Zero tracking",
+      "footer.backToTop": "↑ Back to top",
+      "footer.separation": "Open research complementary to applied ML engineering"
+    }
+  },
+
+  /* Real experiment log entries extracted directly from Disentangle-Lab repos */
+  experiments: [
+    {
+      id: "EXP-006",
+      date: "2026-11",
+      status: "in-progress",
+      repoUrl: "https://github.com/Disentangle-Lab/khipu-semantic-alignment",
+      title: {
+        es: "Verificación museográfica de enlaces entre khipus en el barrido 611 × 611 (Berlin Triptych)",
+        en: "Museum Verification of Putative Split-Ledger Links in the 611 × 611 Sweep (Berlin Triptych)"
+      },
+      summary: {
+        es: "Un barrido de números raros (~186k pares, 538 candidatos) identificó en el rango #1/538 el enlace KH0192/VA 42518 Parte 1 ↔ KH0470/VA 63038 b (y Parte 3 ↔ KH0469/VA 63038(B)), y en #3/538 el posible duplicado físico invertido KH0121/VA 24370(B) ↔ KH0473/VA 66834.",
+        en: "A corpus-wide rare-number sweep (~186k pairs, 538 candidates) ranked Berlin lot links #1/538 (KH0192/VA 42518 Part 1 ↔ KH0470/VA 63038 b; Part 3 ↔ KH0469/VA 63038(B)) and putative reversed duplicate #3/538 (KH0121/VA 24370(B) ↔ KH0473/VA 66834)."
+      },
+      decision: {
+        es: "Se publicó el visor interactivo Berlin Triptych en GitHub Pages y se programó un modelo nulo empírico de barrido completo para la versión v1.1.0 mientras se espera verificación física en colección.",
+        en: "Published the interactive Berlin Triptych Viewer on GitHub Pages and scheduled a full-sweep empirical multiplicity null for v1.1.0 while physical museum verification is pending."
+      }
+    },
+    {
+      id: "EXP-005",
+      date: "2026-11",
+      status: "replicated",
+      repoUrl: "https://github.com/Disentangle-Lab/kv-cache-low-resources",
+      title: {
+        es: "Sesgo de calibración multilingüe en compresión KV-cache de bajo rango (Qwen3-1.7B y Llama-3.2-3B)",
+        en: "Cross-Lingual Calibration Bias in Low-Rank KV-Cache Compression (Qwen3-1.7B & Llama-3.2-3B)"
+      },
+      summary: {
+        es: "Replicado en ambas arquitecturas: calibrar solo en inglés penaliza Severamente las Values (V) en Quechua Ayacucho (+75.1% PPL en Qwen3, +72.1% en Llama-3.2), provoca explosión QK-Norm (+153–328%) sin proteger pos 0 y colapsa la traducción qu → es hacia inglés (27.5 → 13.3–14.0 chrF++).",
+        en: "Replicated across both models: English-only calibration severely penalizes Value caches (V) in Ayacucho Quechua (+75.1% PPL on Qwen3, +72.1% on Llama-3.2), causes +153–328% QK-Norm explosion without pos-0 sink protection, and collapses qu → es MT into English (27.5 → 13.3–14.0 chrF++)."
+      },
+      decision: {
+        es: "Proteger explícitamente el token pos 0, cambiar a proyección conjunta entre cabezas (joint) y mezclar ~5k tokens del idioma objetivo (w = 0.10) elimina entre 81% y 98% de la penalización y restaura qu → es a 22.9–24.1 chrF++.",
+        en: "Protecting position-0 sink, switching to shared across-head (joint) projection, and mixing ~5k target tokens (w = 0.10) closes 81–98% of the cross-lingual penalty and restores qu → es to 22.9–24.1 chrF++."
+      }
+    },
+    {
+      id: "EXP-004",
+      date: "2026-11",
+      status: "replicated",
+      repoUrl: "https://github.com/Disentangle-Lab/khipu-okr-kfg-concordance",
+      title: {
+        es: "Auditoría 1-a-1 y replicación independiente de gramática intra-khipu entre OKR v2.1.0 y KFG (n = 611)",
+        en: "1-to-1 Schema Audit & Independent Within-Khipu Grammar Replication Across OKR v2.1.0 and KFG (n = 611)"
+      },
+      summary: {
+        es: "Sobre 33,752 cuerdas alineadas se verificó 100% de concordancia en torsión/anclaje y se replicó en KFG la homología tabular de color (p = 3.84×10⁻³²) y numérica (p = 3.05×10⁻³⁸), detectando además 2,313 cuerdas subsidiarias omitidas silenciosamente en khipu_summary.csv de KFG.",
+        en: "Across 33,752 aligned pendants, verified 100% twist/attachment concordance, replicated tabular color (p = 3.84×10⁻³²) and numeric (p = 3.05×10⁻³⁸) homology in KFG, and exposed 2,313 subsidiary cords silently dropped in KFG's khipu_summary.csv."
+      },
+      decision: {
+        es: "Se impuso armonización estricta CLUSTER_LEVEL = 1 (elevando el acuerdo de clústeres de 31.3% a 94.9%) y verificación de tablas crudas Excel/SQL antes de modelar entre repositorios.",
+        en: "Enforced strict CLUSTER_LEVEL = 1 harmonization (lifting cluster agreement from 31.3% to 94.9%) and raw Excel/SQL verification prior to cross-archive modeling."
+      }
+    },
+    {
+      id: "EXP-003",
+      date: "2026-11",
+      status: "failed",
+      repoUrl: "https://github.com/Disentangle-Lab/HieroTok",
+      title: {
+        es: "F1 morfológico intrínseco como predictor de rendimiento downstream en Egipcio Antiguo (HieroTok, 10 semillas)",
+        en: "Intrinsic Morphological F1 as Predictor of Downstream POS/MT in Earlier Egyptian (HieroTok, 10 Seeds)"
+      },
+      summary: {
+        es: "La hipótesis falló: PRPE v4 + roots obtuvo el mayor F1 intrínseco (0.894 vs. 0.189 de WordPiece 2000), pero quedó atrás en POS y MT porque dejó el 60.8% de palabras OOV con un tallo <unk> (ρ = -0.75, p = 0.002).",
+        en: "Hypothesis failed: rule-based PRPE v4 + roots scored highest on intrinsic segmentation (F1 = 0.894 vs. 0.189 for WordPiece 2000) yet lagged on POS and MT because 60.8% of OOV words retained an <unk> stem (ρ = -0.75, p = 0.002)."
+      },
+      decision: {
+        es: "Se encadenó subword fallback (PRPE v4 + roots -> WP 2000, reduciendo OOV no visto a 2.5% y sumando +6.74 pp en OOV POS) y se fusionó transliteración + signos jeroglíficos (ganando en 10/10 semillas, p ≤ 0.0098).",
+        en: "Chained subword fallback (PRPE v4 + roots -> WP 2000, cutting unseen OOV pieces to 2.5% for +6.74 pp OOV POS) and introduced multimodal translit + glyphs fusion, winning 10/10 seeds (p ≤ 0.0098)."
+      }
+    },
+    {
+      id: "EXP-002",
+      date: "2026-11",
+      status: "failed",
+      repoUrl: "https://github.com/Disentangle-Lab/khipu-semantic-alignment",
+      title: {
+        es: "Alineamiento pre-registrado entre khipus tabulares (primary_86) y transcripciones coloniales (Textos Andinos)",
+        en: "Pre-Registered Alignment Between Tabular Khipus (primary_86) and Colonial Highland Transcriptions (Textos Andinos)"
+      },
+      summary: {
+        es: "Resultado nulo pre-registrado (SHA-256): 0 / 30 coincidencias exactas de aridad (y 0 / 70 con |k_K − k_D| == 1) tras corrección BH-FDR frente a cinco esquemas serranos (Chucuito, Huaraz, Sacaca).",
+        en: "Pre-registered null result (SHA-256): 0 / 30 exact-arity BH-FDR matches (and 0 / 70 at |k_K − k_D| == 1) against five highland Textos Andinos schemas (Chucuito, Huaraz, Sacaca)."
+      },
+      decision: {
+        es: "El análisis de potencia confirmó 70.8% (k = 5) y 59.2% (k = 7) de detección con 20% de ruido; se aisló el desajuste geográfico (khipus mayormente costeños vs. fuentes serranas) como hipótesis de trabajo.",
+        en: "Power analysis showed 70.8% (k = 5) and 59.2% (k = 7) detection power at 20% noise; isolated geographic mismatch (predominantly coastal khipus vs. highland transcriptions) as the primary bottleneck."
+      }
+    },
+    {
+      id: "EXP-001",
+      date: "2026-11",
+      status: "failed",
+      repoUrl: "https://github.com/Disentangle-Lab/Khipu-ML",
+      title: {
+        es: "Agrupamiento inter-khipu global y n-gramas de tipos de nudos para clasificar procedencia (OKR, n = 619)",
+        en: "Corpus-Wide Inter-Khipu Clustering & Knot-Type N-Grams for Provenance Classification (OKR, n = 619)"
+      },
+      summary: {
+        es: "Aunque el estilo imperial tardío alcanzó F1 = 0.86, los clústeres globales colapsaron al controlar sesgos de museo/catalogador (p ≈ 3.7×10⁻²⁷⁶ en torsión U), las clases costeñas se confundieron (F1 ponderado 0.46) y los n-gramas de nudos restaron señal (ΔF1 ≈ −0.006).",
+        en: "While Late Horizon imperial style reached F1 = 0.86, corpus-wide clusters collapsed once museum/cataloger confounds were controlled (p ≈ 3.7×10⁻²⁷⁶ via unrecorded twist U), coastal classes confused (weighted F1 = 0.46), and knot n-grams added negative signal (ΔF1 ≈ −0.006)."
+      },
+      decision: {
+        es: "Se invirtió el diseño experimental en khipu-intra-grammar para que cada ejemplar actúe como su propio control pareado mediante permutaciones internas (n = 512, BH-FDR q < 0.05).",
+        en: "Inverted the experimental design in khipu-intra-grammar so every specimen acts as its own paired control via within-khipu permutations and circular-shift nulls (n = 512, BH-FDR q < 0.05)."
+      }
+    }
+  ],
+
+  researchLines: [
+    {
+      numeral: "01",
+      title: {
+        es: "Programa de Khipus Andinos",
+        en: "Andean Khipu Program"
+      },
+      description: {
+        es: "Pipeline auto-auditado sobre OKR v2.1.0 (619 khipus, 54,403 cuerdas) y KFG: grafos tipados en NetworkX, homología tabular intra-khipu, concordancia 1-a-1 y alineamiento colonial pre-registrado.",
+        en: "Self-auditing pipeline across OKR v2.1.0 (619 khipus, 54,403 cords) and KFG: typed NetworkX graphs, within-khipu tabular homology, 1-to-1 concordance audits, and pre-registered colonial alignment."
+      },
+      tags: {
+        es: ["NetworkX", "OKR v2.1.0", "KFG", "BH-FDR"],
+        en: ["NetworkX", "OKR v2.1.0", "KFG", "BH-FDR"]
+      }
+    },
+    {
+      numeral: "02",
+      title: {
+        es: "Lenguas de Bajo Recurso y Antiguas",
+        en: "Low-Resource & Ancient Languages"
+      },
+      description: {
+        es: "Evaluación morfológica y multimodal en Quechua Sureño (QuechuaTok, PRPE MorphAcc 83.33%) y Egipcio Antiguo en TLA v18-premium (HieroTok, fusión transliteración + jeroglíficos en 10 semillas).",
+        en: "Morphological and multimodal evaluation in Southern Quechua (QuechuaTok, PRPE MorphAcc 83.33%) and Earlier Egyptian on TLA v18-premium (HieroTok, transliteration + hieroglyph fusion across 10 seeds)."
+      },
+      tags: {
+        es: ["Quechua", "Egipcio Antiguo", "PRPE", "Multimodal"],
+        en: ["Quechua", "Earlier Egyptian", "PRPE", "Multimodal"]
+      }
+    },
+    {
+      numeral: "03",
+      title: {
+        es: "Compresión e Interpretabilidad LLM",
+        en: "LLM Compression & Interpretability"
+      },
+      description: {
+        es: "Diagnóstico de sesgos de calibración en compresión KV-cache de bajo rango sobre Qwen3-1.7B y Llama-3.2-3B en inglés, español, finés y quechua ayacuchano (FLORES-200, SIB-200 y traducción).",
+        en: "Diagnosing cross-lingual calibration bias in low-rank KV-cache compression across Qwen3-1.7B and Llama-3.2-3B in English, Spanish, Finnish, and Ayacucho Quechua (FLORES-200, SIB-200, MT)."
+      },
+      tags: {
+        es: ["KV-Cache", "Qwen3-1.7B", "Llama-3.2-3B", "FLORES-200"],
+        en: ["KV-Cache", "Qwen3-1.7B", "Llama-3.2-3B", "FLORES-200"]
+      }
+    }
+  ],
+
+  publications: [
+    {
+      id: "arxiv-2607-00185",
+      year: "2026",
+      category: "khipu",
+      kind: {
+        es: "Preprint · arXiv:2607.00185",
+        en: "Preprint · arXiv:2607.00185"
+      },
+      title: {
+        es: "Khipu-ML: Clustering en el Open Khipu Repository, estilo imperial tardío y replicación de mitades en el Valle del Santa",
+        en: "Khipu-ML: Clustering the Open Khipu Repository, Late Horizon Imperial Style & Santa Valley Moiety Replication"
+      },
+      venue: {
+        es: "arXiv:2607.00185 · Zenodo DOI: 10.5281/zenodo.24619584",
+        en: "arXiv:2607.00185 · Zenodo DOI: 10.5281/zenodo.24619584"
+      },
+      abstract: {
+        es: "Extrae 27 rasgos estructurales por ejemplar en 619 khipus del OKR (54,403 cuerdas, 110,677 nudos), clasifica el estilo imperial del Horizonte Tardío (XGBoost F1 = 0.86), replica la estructura recto/verso del Valle del Santa (KH0323–KH0328) y audita sesgos de colección museográfica.",
+        en: "Extracts 27 structural features per specimen across 619 OKR khipus (54,403 cords, 110,677 knots), classifies Late Horizon imperial style (XGBoost F1 = 0.86), reproduces Santa Valley recto/verso moiety structure (KH0323–KH0328), and audits museum collecting confounds."
+      },
+      url: "https://arxiv.org/abs/2607.00185",
+      bibtex: `@misc{contreras2026khipuml,\n  title  = {Machine Learning on Inka Khipus: Clustering, Provenance, and Moiety Replication in the Open Khipu Repository},\n  author = {Contreras, Maria},\n  year   = {2026},\n  eprint = {2607.00185},\n  archivePrefix = {arXiv},\n  doi    = {10.5281/zenodo.24619584}\n}`
+    },
+    {
+      id: "arxiv-2606-23943",
+      year: "2026",
+      category: "low-resource",
+      kind: {
+        es: "Preprint · arXiv:2606.23943",
+        en: "Preprint · arXiv:2606.23943"
+      },
+      title: {
+        es: "QuechuaTok: Benchmark de tokenización morfológica para el Quechua Sureño (BPE, Unigram, WordPiece vs. PRPE)",
+        en: "QuechuaTok: Morphological Tokenization Benchmark for Southern Quechua (BPE, Unigram, WordPiece vs. PRPE)"
+      },
+      venue: {
+        es: "arXiv:2606.23943 · Zenodo DOI: 10.5281/zenodo.24619087",
+        en: "arXiv:2606.23943 · Zenodo DOI: 10.5281/zenodo.24619087"
+      },
+      abstract: {
+        es: "Demuestra que la tasa de fertilidad por sí sola oculta errores de segmentación morfológica en lenguas aglutinantes y presenta PRPE, un segmentador basado en reglas instalable vía pip que alcanza 83.33% de MorphAcc sin entrenamiento.",
+        en: "Demonstrates that fertility rate alone masks linguistically incorrect morpheme boundaries in agglutinative languages and introduces PRPE, a zero-training rule-based segmenter achieving 83.33% MorphAcc."
+      },
+      url: "https://arxiv.org/abs/2606.23943",
+      bibtex: `@misc{contreras2026quechuatok,\n  title  = {QuechuaTok: Morphological Tokenization Benchmark for Southern Quechua},\n  author = {Contreras, Maria},\n  year   = {2026},\n  eprint = {2606.23943},\n  archivePrefix = {arXiv},\n  doi    = {10.5281/zenodo.24619087}\n}`
+    },
+    {
+      id: "zenodo-24619732",
+      year: "2026",
+      category: "khipu",
+      kind: {
+        es: "Nota de investigación · Zenodo DOI",
+        en: "Research Note · Zenodo DOI"
+      },
+      title: {
+        es: "Grafos estructurales de khipus andinos: auditoría relacional, sumas en cuerda superior y explorador interactivo",
+        en: "Structural Graphs of Andean Khipus: Relational Audit, Exact Top-Cord Sums & Interactive Explorer"
+      },
+      venue: {
+        es: "Zenodo DOI: 10.5281/zenodo.24619732 · Live Explorer",
+        en: "Zenodo DOI: 10.5281/zenodo.24619732 · Live Explorer"
+      },
+      abstract: {
+        es: "Representa los 619 khipus del OKR como grafos dirigidos tipados en NetworkX, reporta 35.2% de sumas exactas en cuerdas superiores (>5× nulo, p = 0.001), audita 28 enlaces físicos frente a 13 artefactos de base de datos e incluye el Khipu Structural Graph Explorer.",
+        en: "Models all 619 OKR khipus as typed NetworkX graphs, finds 35.2% exact top-cord cluster sums (>5× null, p = 0.001), audits 28 physical vs. 13 DB-artifact inter-khipu links, and ships the browser-based Khipu Structural Graph Explorer."
+      },
+      url: "https://doi.org/10.5281/zenodo.24619732",
+      bibtex: `@misc{contreras2026khipugraphs,\n  title  = {Structural Graphs of Andean Khipus (Open Khipu Repository)},\n  author = {Contreras, Maria},\n  year   = {2026},\n  doi    = {10.5281/zenodo.24619732},\n  note   = {Disentangle Lab}\n}`
+    },
+    {
+      id: "zenodo-24610674",
+      year: "2026",
+      category: "khipu",
+      kind: {
+        es: "Manuscrito pre-registrado · Zenodo DOI",
+        en: "Pre-Registered Manuscript · Zenodo DOI"
+      },
+      title: {
+        es: "Invarianza de archivo pre-registrada, regularidades en subsidiarias y enlaces putativos entre khipus de Berlín",
+        en: "Pre-Specified Archive Invariance, Candidate Subsidiary Regularities & Putative Split-Ledger Links in Inka Khipus"
+      },
+      venue: {
+        es: "Zenodo DOI: 10.5281/zenodo.24610674 · SHA-256 PREREGISTRATION",
+        en: "Zenodo DOI: 10.5281/zenodo.24610674 · SHA-256 PREREGISTRATION"
+      },
+      abstract: {
+        es: "Evalúa invarianza cromática y numérica por archivo controlada por aridad, documenta el resultado nulo (0/30) contra Textos Andinos y reporta cinco regularidades jerárquicas en subsidiarias (R1–R5) junto a enlaces candidatos en colecciones de Berlín.",
+        en: "Evaluates arity-controlled archive invariance, transparently logs the 0/30 colonial Textos Andinos null, and reports five candidate subsidiary regularities (R1–R5) alongside putative Berlin split-ledger links."
+      },
+      url: "https://doi.org/10.5281/zenodo.24610674",
+      bibtex: `@misc{contreras2026khipualignment,\n  title  = {Pre-Specified Archive Invariance, Candidate Subsidiary Regularities, and Putative Split-Ledger Links in Inka Khipus},\n  author = {Contreras, Maria},\n  year   = {2026},\n  doi    = {10.5281/zenodo.24610674},\n  note   = {Disentangle Lab}\n}`
+    },
+    {
+      id: "zenodo-24618798",
+      year: "2026",
+      category: "glyphs",
+      kind: {
+        es: "Benchmark · Zenodo DOI",
+        en: "Benchmark · Zenodo DOI"
+      },
+      title: {
+        es: "HieroTok: Tokenización morfológica y fusión multimodal con jeroglíficos para Egipcio Antiguo (TLA v18-premium)",
+        en: "HieroTok: Morphological & Multimodal Hieroglyphic Tokenization Benchmark for Earlier Egyptian"
+      },
+      venue: {
+        es: "Zenodo DOI: 10.5281/zenodo.24618798 · 10 matched seeds",
+        en: "Zenodo DOI: 10.5281/zenodo.24618798 · 10 matched seeds"
+      },
+      abstract: {
+        es: "Mide recuperación morfológica, UPOS y traducción Egipcio → Alemán en 12,773 oraciones del TLA: demuestra doble disociación causal en determinativos finales (-8.29 pp OOV al omitir el último signo) y ganancias consistentes en 10/10 semillas al fusionar transliteración + jeroglíficos.",
+        en: "Evaluates morphological boundary recovery, UPOS tagging, and Earlier Egyptian → German MT across 12,773 TLA sentences: uncovers causal double dissociation in word-final determinatives (-8.29 pp OOV on final-sign drop) and 10/10 seed gains from multimodal translit + glyph fusion."
+      },
+      url: "https://doi.org/10.5281/zenodo.24618798",
+      bibtex: `@misc{contreras2026hierotok,\n  title  = {HieroTok: Morphological and Multimodal Hieroglyphic Tokenization Benchmark for Earlier Egyptian},\n  author = {Contreras, Maria},\n  year   = {2026},\n  doi    = {10.5281/zenodo.24618798},\n  note   = {Disentangle Lab}\n}`
+    },
+    {
+      id: "zenodo-24619734",
+      year: "2026",
+      category: "llm",
+      kind: {
+        es: "Estudio empírico · Zenodo DOI",
+        en: "Empirical Study · Zenodo DOI"
+      },
+      title: {
+        es: "Sesgo de calibración multilingüe en compresión KV-cache de bajo rango para lenguas de bajos recursos",
+        en: "Cross-Lingual Calibration Bias in Low-Rank KV-Cache Compression for Low-Resource Languages"
+      },
+      venue: {
+        es: "Zenodo DOI: 10.5281/zenodo.24619734 · Qwen3-1.7B & Llama-3.2-3B",
+        en: "Zenodo DOI: 10.5281/zenodo.24619734 · Qwen3-1.7B & Llama-3.2-3B"
+      },
+      abstract: {
+        es: "Contrasta compresión SVD de Keys y Values en inglés, español, finés y quechua ayacuchano: demuestra que V concentra la penalización multilingüe, pos 0 es crítico bajo QK-RMSNorm y mezclar 5k tokens de Wikipedia en proyección conjunta recupera hasta el 98% de la pérdida.",
+        en: "Contrasts low-rank SVD compression of Keys vs. Values across English, Spanish, Finnish, and Ayacucho Quechua: shows Values carry severe cross-lingual bias, position-0 sink protection prevents QK-Norm explosion, and mixing 5k Wikipedia tokens in joint projection recovers up to 98% of the penalty."
+      },
+      url: "https://doi.org/10.5281/zenodo.24619734",
+      bibtex: `@misc{contreras2026kvcache,\n  title  = {Cross-Lingual Calibration Bias in Low-Rank KV-Cache Compression for Low-Resource Languages},\n  author = {Contreras, Maria},\n  year   = {2026},\n  doi    = {10.5281/zenodo.24619734},\n  note   = {Disentangle Lab}\n}`
+    }
+  ],
+
+  artifacts: [
+    {
+      id: "DL-01",
+      name: "Khipu-ML",
+      domain: {
+        es: "Clustering, clasificación imperial (F1 0.86) y replicación Valle del Santa",
+        en: "Corpus clustering, imperial style (F1 0.86) & Santa Valley replication"
+      },
+      license: "MIT",
+      url: "https://github.com/Disentangle-Lab/Khipu-ML"
+    },
+    {
+      id: "DL-02",
+      name: "khipu-okr-kfg-concordance",
+      domain: {
+        es: "Auditoría 1-a-1 OKR v2.1.0 ↔ KFG (n = 611; 33,752 cuerdas)",
+        en: "1-to-1 OKR v2.1.0 ↔ KFG concordance audit (n = 611; 33,752 pendants)"
+      },
+      license: "MIT",
+      url: "https://github.com/Disentangle-Lab/khipu-okr-kfg-concordance"
+    },
+    {
+      id: "DL-03",
+      name: "khipu-intra-grammar",
+      domain: {
+        es: "Permutaciones pareadas intra-khipu y homología tabular (n = 512)",
+        en: "Within-khipu paired permutations & tabular homology (n = 512)"
+      },
+      license: "MIT",
+      url: "https://github.com/Disentangle-Lab/khipu-intra-grammar"
+    },
+    {
+      id: "DL-04",
+      name: "khipu-structural-graphs",
+      domain: {
+        es: "Grafos NetworkX, sumas en cuerda superior y Explorer en vivo",
+        en: "NetworkX structural graphs, top-cord sums & Live Explorer"
+      },
+      license: "MIT",
+      url: "https://github.com/Disentangle-Lab/khipu-structural-graphs"
+    },
+    {
+      id: "DL-05",
+      name: "khipu-semantic-alignment",
+      domain: {
+        es: "Protocolo SHA-256 pre-registrado, regularidades R1–R5 y visor de Berlín",
+        en: "SHA-256 pre-registered invariance, R1–R5 & Berlin Triptych Viewer"
+      },
+      license: "MIT",
+      url: "https://github.com/Disentangle-Lab/khipu-semantic-alignment"
+    },
+    {
+      id: "DL-06",
+      name: "QuechuaTok",
+      domain: {
+        es: "Benchmark de tokenización morfológica para Quechua Sureño (PRPE)",
+        en: "Morphological tokenization benchmark for Southern Quechua (PRPE)"
+      },
+      license: "MIT",
+      url: "https://github.com/Disentangle-Lab/QuechuaTok"
+    },
+    {
+      id: "DL-07",
+      name: "HieroTok",
+      domain: {
+        es: "Tokenización morfológica y multimodal en Egipcio Antiguo (TLA v18)",
+        en: "Morphological & multimodal hieroglyph tokenization (TLA v18)"
+      },
+      license: "MIT",
+      url: "https://github.com/Disentangle-Lab/HieroTok"
+    },
+    {
+      id: "DL-08",
+      name: "kv-cache-low-resources",
+      domain: {
+        es: "Compresión KV-cache de bajo rango (en, es, fi, qu) en Qwen3 y Llama-3.2",
+        en: "Low-rank KV-cache compression (en, es, fi, qu) on Qwen3 & Llama-3.2"
+      },
+      license: "MIT",
+      url: "https://github.com/Disentangle-Lab/kv-cache-low-resources"
+    }
+  ],
+
+  charterPrinciples: [
+    {
+      title: {
+        es: "01 / Complementariedad ML",
+        en: "01 / Complementary ML Craft"
+      },
+      description: {
+        es: "Las exigencias de evaluación, pruebas y reproducibilidad de la ingeniería de ML en industria se aplican aquí a problemas lingüísticos y arqueológicos abiertos.",
+        en: "Evaluation discipline, automated testing, and reproducibility from industry ML engineering directly inform every open linguistic and archaeological pipeline."
+      }
+    },
+    {
+      title: {
+        es: "02 / Controles pareados y nulos",
+        en: "02 / Paired Controls & Nulls"
+      },
+      description: {
+        es: "Cada hallazgo se contrasta contra modelos nulos intra-ejemplar, auditorías de datos faltantes y resultados negativos reportados con transparencia.",
+        en: "Findings are stress-tested against within-specimen null models, missingness audits, and pre-registered negative results reported openly."
+      }
+    },
+    {
+      title: {
+        es: "03 / Artefactos permanentes",
+        en: "03 / Permanent Artifacts"
+      },
+      description: {
+        es: "Preprints abiertos en arXiv, 8 DOIs archivados en Zenodo, paquetes instalables y exploradores interactivos bajo licencia MIT.",
+        en: "Open arXiv preprints, 8 archived Zenodo DOIs, pip-installable packages, and interactive browsers shipped under MIT licenses."
+      }
+    }
+  ]
+};

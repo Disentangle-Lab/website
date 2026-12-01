@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Disentangle Lab — Structural Graphs, Ancient Record Systems &amp; Low-Resource Languages</title>
+  <meta
+    name="description"
+    content="Disentangle Lab — computational research in structural graphs, statistical grammar, low-resource languages, and ancient recording systems by Maky (Maria Contreras)."
+  />
+  <link rel="canonical" href="https://disentanglelab.com/" />
+
+  <!-- Open Graph & Social Card -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://disentanglelab.com/" />
+  <meta property="og:site_name" content="Disentangle Lab" />
+  <meta property="og:title" content="Disentangle Lab — Structural Graphs, Ancient Record Systems &amp; Low-Resource Languages" />
+  <meta
+    property="og:description"
+    content="Computational research in structural graphs, statistical grammar, low-resource languages, and ancient recording systems by Maky (Maria Contreras)."
+  />
+  <meta property="og:image" content="https://disentanglelab.com/assets/disentangle-banner.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Disentangle Lab — Research Notebook" />
+  <meta
+    name="twitter:description"
+    content="Computational research in structural graphs, statistical grammar, low-resource languages, and ancient recording systems."
+  />
+  <meta name="twitter:image" content="https://disentanglelab.com/assets/disentangle-banner.jpg" />
+
+  <!-- Typography: Newsreader, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Strict Monochrome Technical Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ffffff'/%3E%3Crect x='1' y='1' width='30' height='30' fill='none' stroke='%230a0a0a' stroke-width='1.5'/%3E%3Cline x1='6' y1='10' x2='26' y2='10' stroke='%230a0a0a' stroke-width='1.5'/%3E%3Cline x1='12' y1='10' x2='12' y2='24' stroke='%230a0a0a' stroke-width='1.5'/%3E%3Crect x='10' y='15' width='4' height='4' fill='%230a0a0a'/%3E%3Cline x1='20' y1='10' x2='20' y2='24' stroke='%230a0a0a' stroke-width='1.5'/%3E%3Crect x='18' y='19' width='4' height='4' fill='none' stroke='%230a0a0a' stroke-width='1.5'/%3E%3C/svg%3E"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Sticky Technical Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Disentangle Lab Home">
+        <img
+          src="assets/disentangle-knot.jpg"
+          alt="Disentangle Lab knotted cord emblem"
+          class="brand-logo-img"
+        />
+        <span class="brand-text">
+          <span class="brand-name">Disentangle Lab</span>
+          <span class="brand-sub" data-i18n="brand.sub">Lab Notebook · Technical</span>
+        </span>
+      </a>
+
+      <div class="nav-group">
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="#experiments" class="nav-link" data-i18n="nav.experiments">Cuaderno</a>
+          <a href="#research" class="nav-link" data-i18n="nav.research">Líneas</a>
+          <a href="#publications" class="nav-link" data-i18n="nav.publications">Archivo</a>
+          <a href="#artifacts" class="nav-link" data-i18n="nav.artifacts">Repositorios</a>
+          <a href="#charter" class="nav-link" data-i18n="nav.charter">Práctica</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="segmented-control" role="group" aria-label="Language selector">
+            <button type="button" class="seg-btn" data-lang="es" aria-pressed="true">ES</button>
+            <button type="button" class="seg-btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+
+          <button
+            type="button"
+            class="theme-btn"
+            id="theme-toggle"
+            aria-pressed="false"
+            data-i18n="theme.toDark"
+          >
+            Invertir
+          </button>
+
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+            aria-label="Toggle navigation menu"
+          >
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+              <line x1="2" y1="5" x2="16" y2="5" stroke="currentColor" stroke-width="1.5" />
+              <line x1="2" y1="9" x2="16" y2="9" stroke="currentColor" stroke-width="1.5" />
+              <line x1="2" y1="13" x2="16" y2="13" stroke="currentColor" stroke-width="1.5" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <div class="container">
+        <ul class="mobile-nav-list">
+          <li><a href="#experiments" class="mobile-nav-link" data-i18n="nav.experiments">Cuaderno</a></li>
+          <li><a href="#research" class="mobile-nav-link" data-i18n="nav.research">Líneas</a></li>
+          <li><a href="#publications" class="mobile-nav-link" data-i18n="nav.publications">Archivo</a></li>
+          <li><a href="#artifacts" class="mobile-nav-link" data-i18n="nav.artifacts">Repositorios</a></li>
+          <li><a href="#charter" class="mobile-nav-link" data-i18n="nav.charter">Práctica</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-kicker-row">
+            <span class="tech-tag">
+              <span class="tech-square" aria-hidden="true"></span>
+              <span data-i18n="hero.badge">SYS.01 · INVESTIGACIÓN</span>
+            </span>
+            <span class="mono-label" data-i18n="hero.domainTag">
+              Grafos estructurales · Khipu · Lenguas de bajo recurso
+            </span>
+          </div>
+
+          <h1 class="hero-title" id="hero-title" data-i18n-html="hero.title">
+            Desenredando los hilos de la <em>comunicación</em> humana.
+          </h1>
+
+          <!-- Author Attribution & Bio -->
+          <div class="author-card">
+            <img src="assets/disentangle-knot.jpg" alt="Disentangle Lab knot mark" class="author-logo-img" />
+            <div>
+              <p class="author-name-line" data-i18n="author.line">Maky — investigadora independiente</p>
+              <p class="author-bio-line" data-i18n="author.bio">
+                Arte, antropología e ingeniería de machine learning aplicadas a sistemas de registro antiguos y lenguas subrepresentadas.
+              </p>
+            </div>
+          </div>
+
+          <p class="hero-lead" data-i18n="hero.lead">
+            Disentangle Lab investiga gramáticas estadísticas, grafos estructurales y modelos lingüísticos de bajos recursos mediante controles pareados, auditorías de datos y pre-registro abierto — complementando la ingeniería de ML aplicada en industria.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#experiments" class="btn btn-primary" data-i18n="hero.ctaPrimary">
+              Bitácora de experimentos
+            </a>
+            <a
+              href="https://github.com/Disentangle-Lab"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              <span>GitHub Organization</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <dl class="hero-footnotes">
+            <div class="footnote-item">
+              <dt data-i18n="hero.meta1Label">Corpus &amp; Alcance</dt>
+              <dd data-i18n="hero.meta1Value">619 khipus (OKR/KFG) · Quechua · Egipcio Antiguo</dd>
+            </div>
+            <div class="footnote-item">
+              <dt data-i18n="hero.meta2Label">Archivo</dt>
+              <dd data-i18n="hero.meta2Value">2 arXiv preprints · 8 DOIs en Zenodo</dd>
+            </div>
+            <div class="footnote-item">
+              <dt data-i18n="hero.meta3Label">Práctica</dt>
+              <dd data-i18n="hero.meta3Value">Complementaria al ML en industria</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Technical Plate: Tangled Threads -> Aligned Grid on Scroll -->
+        <figure class="figure-plate">
+          <div class="figure-header">
+            <span class="mono-label" data-i18n="figure.label">FIG. 01 — DEL NUDO A LA GRILLA</span>
+            <div class="figure-controls">
+              <span class="scroll-readout" id="scroll-readout">0%</span>
+              <button
+                type="button"
+                class="figure-toggle"
+                id="motif-toggle"
+                aria-pressed="false"
+                data-i18n="figure.toggleGrid"
+              >
+                Grilla
+              </button>
+            </div>
+          </div>
+
+          <div class="figure-canvas">
+            <svg
+              id="motif-svg"
+              class="motif-svg"
+              viewBox="0 0 420 330"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              role="img"
+              aria-labelledby="motif-svg-title"
+            >
+              <title id="motif-svg-title">
+                Technical drawing of tangled threads resolving into an aligned orthogonal grid on scroll
+              </title>
+
+              <!-- Outer Frame -->
+              <rect x="16" y="16" width="388" height="278" stroke="currentColor" stroke-width="1" />
+              <line x1="16" y1="42" x2="404" y2="42" stroke="currentColor" stroke-width="0.75" opacity="0.35" />
+
+              <!-- Faint underlying structural grid guides (fade in with t) -->
+              <g id="grid-guides" opacity="0.15">
+                <line x1="60" y1="84" x2="372" y2="84" stroke="currentColor" stroke-width="1" />
+                <line x1="60" y1="138" x2="372" y2="138" stroke="currentColor" stroke-width="1" />
+                <line x1="60" y1="192" x2="372" y2="192" stroke="currentColor" stroke-width="1" />
+                <line x1="60" y1="246" x2="372" y2="246" stroke="currentColor" stroke-width="1" />
+                <line x1="96" y1="68" x2="96" y2="264" stroke="currentColor" stroke-width="1" />
+                <line x1="164" y1="68" x2="164" y2="264" stroke="currentColor" stroke-width="1" />
+                <line x1="232" y1="68" x2="232" y2="264" stroke="currentColor" stroke-width="1" />
+                <line x1="300" y1="68" x2="300" y2="264" stroke="currentColor" stroke-width="1" />
+                <line x1="364" y1="68" x2="364" y2="264" stroke="currentColor" stroke-width="1" />
+              </g>
+
+              <!-- Dynamic interpolated paths: tangled Bezier -> aligned grid axes/cords -->
+              <path id="thread-h0" stroke="currentColor" stroke-width="2" stroke-linecap="square" />
+              <path id="thread-h1" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" />
+              <path id="thread-v1" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" />
+              <path id="thread-v2" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" />
+              <path id="thread-v3" stroke="currentColor" stroke-width="1.25" stroke-dasharray="4 3" stroke-linecap="square" />
+              <path id="thread-v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" />
+              <path id="thread-v5" stroke="currentColor" stroke-width="2" stroke-linecap="square" />
+
+              <!-- Dynamic knot / grid intersection squares -->
+              <rect id="node-1" width="8" height="8" fill="currentColor" />
+              <rect id="node-2" width="8" height="8" fill="var(--bg-paper)" stroke="currentColor" stroke-width="1.5" />
+              <rect id="node-3" width="8" height="8" fill="currentColor" />
+              <rect id="node-4" width="8" height="8" fill="var(--bg-paper)" stroke="currentColor" stroke-width="1.5" />
+              <rect id="node-5" width="8" height="8" fill="currentColor" />
+
+              <!-- Grid Coordinate Labels (opacity scales with resolution progress) -->
+              <g id="grid-labels" opacity="0" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="10">
+                <text x="28" y="88">R0</text>
+                <text x="28" y="142">R1</text>
+                <text x="28" y="196">R2</text>
+                <text x="28" y="250">R3</text>
+                <text x="96" y="282" text-anchor="middle">C1</text>
+                <text x="164" y="282" text-anchor="middle">C2</text>
+                <text x="232" y="282" text-anchor="middle">C3</text>
+                <text x="300" y="282" text-anchor="middle">C4</text>
+                <text x="364" y="282" text-anchor="middle">Σ</text>
+              </g>
+
+              <text x="26" y="33" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="10" id="svg-state-text">
+                PLATE 01 · ENTANGLED → GRID ON SCROLL
+              </text>
+
+              <text x="16" y="316" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="10" opacity="0.8">
+                DISENTANGLE LAB // TOPOLOGY TO ORTHOGONAL SCHEMA
+              </text>
+            </svg>
+          </div>
+
+          <figcaption class="figure-caption" data-i18n-html="figure.caption">
+            <strong>LÁMINA 01.</strong> Los hilos entrelazados se resuelven progresivamente en una grilla ortogonal al hacer scroll (de nudo a esquema). Pulsa <em>Grilla</em> para fijar o alternar el estado manualmente.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 01 — Experiment Log (Real Repos, Status Shapes & Decisions) -->
+    <section class="section-block" id="experiments" aria-labelledby="experiments-title">
+      <div class="container notebook-layout">
+        <aside class="margin-column">
+          <span class="section-index" data-i18n="exp.index">01 — CUADERNO</span>
+          <div class="marginalia-note">
+            <span class="marginalia-tag" data-i18n="exp.marginTag">NOTA DE MÉTODO</span>
+            <span data-i18n="exp.marginNote">
+              Resultados nulos y experimentos fallidos se documentan con el mismo rigor que los hallazgos replicados: cada fallo fija el siguiente diseño experimental.
+            </span>
+          </div>
+        </aside>
+
+        <div>
+          <div class="section-head-inline">
+            <h2 class="section-title" id="experiments-title" data-i18n="exp.title">
+              Índice de experimentos y decisiones
+            </h2>
+            <p class="section-lead" data-i18n="exp.lead">
+              Registro verificado de pruebas en curso, replicaciones cruzadas e hipótesis descartadas extraídas directamente de los repositorios de Disentangle Lab.
+            </p>
+          </div>
+
+          <div class="toolbar">
+            <div class="filter-group" id="exp-filters" role="group" aria-label="Filter experiments by status">
+              <!-- Rendered via js/app.js -->
+            </div>
+          </div>
+
+          <div class="experiment-list" id="exp-list">
+            <!-- Rendered via js/app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 — Research Lines -->
+    <section class="section-block" id="research" aria-labelledby="research-title">
+      <div class="container notebook-layout">
+        <aside class="margin-column">
+          <span class="section-index" data-i18n="research.index">02 — LÍNEAS</span>
+          <div class="marginalia-note">
+            <span class="marginalia-tag" data-i18n="research.marginTag">ALCANCE</span>
+            <span data-i18n="research.marginNote">
+              De grafos de khipus (OKR/KFG) a tokenización morfológica (Quechua, Egipcio Antiguo) y compresión KV-cache multilingüe.
+            </span>
+          </div>
+        </aside>
+
+        <div>
+          <div class="section-head-inline">
+            <h2 class="section-title" id="research-title" data-i18n="research.title">
+              Ejes de investigación
+            </h2>
+            <p class="section-lead" data-i18n="research.lead">
+              Programas activos en sistemas de registro antiguos, lenguas de bajos recursos e interpretabilidad de modelos de lenguaje.
+            </p>
+          </div>
+
+          <div class="research-grid" id="research-grid">
+            <!-- Rendered via js/app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 — Publications & Preprints -->
+    <section class="section-block" id="publications" aria-labelledby="publications-title">
+      <div class="container notebook-layout">
+        <aside class="margin-column">
+          <span class="section-index" data-i18n="pub.index">03 — ARCHIVO</span>
+          <div class="marginalia-note">
+            <span class="marginalia-tag" data-i18n="pub.marginTag">PREPRINTS &amp; DOIs</span>
+            <span data-i18n="pub.marginNote">
+              Preprints en arXiv y notas técnicas archivadas con DOI permanente en Zenodo.
+            </span>
+          </div>
+        </aside>
+
+        <div>
+          <div class="section-head-inline">
+            <h2 class="section-title" id="publications-title" data-i18n="pub.title">
+              Publicaciones y notas técnicas
+            </h2>
+            <p class="section-lead" data-i18n="pub.lead">
+              Preprints, auditorías de corpus y estudios reproducibles con enlace directo a arXiv, Zenodo y código fuente.
+            </p>
+          </div>
+
+          <div class="toolbar">
+            <div class="filter-group" id="pub-filters" role="group" aria-label="Filter publications by topic">
+              <!-- Rendered via js/app.js -->
+            </div>
+            <div class="search-box">
+              <label for="pub-search" class="sr-only" data-i18n="pub.searchLabel">Buscar publicaciones</label>
+              <input
+                id="pub-search"
+                type="search"
+                class="search-input"
+                placeholder="Buscar título, DOI o tema..."
+                data-i18n-placeholder="pub.searchPlaceholder"
+              />
+            </div>
+          </div>
+
+          <div class="pub-list" id="pub-list">
+            <!-- Rendered via js/app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 — Open Repositories & Interactive Explorers -->
+    <section class="section-block" id="artifacts" aria-labelledby="artifacts-title">
+      <div class="container notebook-layout">
+        <aside class="margin-column">
+          <span class="section-index" data-i18n="artifacts.index">04 — REPOSITORIOS</span>
+          <div class="marginalia-note">
+            <span class="marginalia-tag" data-i18n="artifacts.marginTag">CÓDIGO &amp; LICENCIAS</span>
+            <span data-i18n="artifacts.marginNote">
+              Los 8 repositorios de investigación en github.com/Disentangle-Lab cuentan con licencia MIT y DOI en Zenodo.
+            </span>
+          </div>
+        </aside>
+
+        <div>
+          <div class="section-head-inline">
+            <h2 class="section-title" id="artifacts-title" data-i18n="artifacts.title">
+              Repositorios, licencias y exploradores
+            </h2>
+            <p class="section-lead" data-i18n="artifacts.lead">
+              Código fuente abierto, paquetes instalables y visores interactivos publicados en GitHub Pages.
+            </p>
+          </div>
+
+          <div class="table-wrap">
+            <table class="artifact-table">
+              <thead>
+                <tr>
+                  <th scope="col" data-i18n="artifacts.colId">ID</th>
+                  <th scope="col" data-i18n="artifacts.colResource">Repositorio</th>
+                  <th scope="col" data-i18n="artifacts.colDomain">Alcance</th>
+                  <th scope="col" data-i18n="artifacts.colLicense">Licencia</th>
+                  <th scope="col" data-i18n="artifacts.colLink">Acceso</th>
+                </tr>
+              </thead>
+              <tbody id="artifacts-tbody">
+                <!-- Rendered via js/app.js -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 — Research Practice (Inverted Band) -->
+    <section class="section-inverted" id="charter" aria-labelledby="charter-title">
+      <div class="container notebook-layout">
+        <aside class="margin-column">
+          <span class="section-index" data-i18n="charter.index">05 — PRÁCTICA</span>
+          <div class="marginalia-note">
+            <span class="marginalia-tag" data-i18n="charter.marginTag">COMPLEMENTARIEDAD</span>
+            <span data-i18n="charter.marginNote">
+              Investigación independiente que dialoga y complementa la ingeniería de ML en industria.
+            </span>
+          </div>
+        </aside>
+
+        <div>
+          <div class="section-head-inline">
+            <h2 class="section-title" id="charter-title" data-i18n="charter.title">
+              Investigación complementaria al ML en industria
+            </h2>
+            <p class="section-lead" data-i18n="charter.lead">
+              Cómo el rigor experimental de Disentangle Lab y la práctica de ingeniería aplicada se fortalecen mutuamente.
+            </p>
+          </div>
+
+          <div class="charter-prose">
+            <p data-i18n="charter.p1">
+              Disentangle Lab funciona como un espacio de investigación independiente y abierto que complementa el trabajo diario en ingeniería de machine learning. Lejos de estar aislado de la industria, aplica la misma disciplina de evaluación, reproducibilidad y pruebas automatizadas a preguntas de largo aliento en lingüística de bajos recursos y arqueología computacional.
+            </p>
+            <p data-i18n="charter.p2">
+              Estudiar dónde fallan los tokenizadores en quechua o egipcio antiguo, o cómo los sesgos de calibración del KV-cache degradan lenguas minorizadas, produce herramientas e intuiciones técnicas que revierten directamente en sistemas de ML más robustos e interpretables.
+            </p>
+          </div>
+
+          <ul class="charter-principles" id="charter-principles">
+            <!-- Rendered via js/app.js -->
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Technical Colophon Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="brand-name" style="margin: 0 0 0.5rem;">Disentangle Lab</p>
+          <p style="margin: 0; font-size: 0.92rem; color: var(--ink-secondary); max-width: 44ch;" data-i18n="footer.desc">
+            Investigación independiente liderada por Maky (Maria Contreras) en grafos estructurales, sistemas de registro antiguos y lenguas de bajos recursos.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.colLinks">Enlaces verificados</h3>
+          <ul class="footer-links">
+            <li>
+              <a href="https://github.com/Disentangle-Lab" target="_blank" rel="noopener noreferrer">
+                <span>GitHub — Disentangle-Lab</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://orcid.org/0009-0003-0749-4971" target="_blank" rel="noopener noreferrer">
+                <span>ORCID — 0009-0003-0749-4971</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://disentangle-lab.github.io/khipu-structural-graphs/" target="_blank" rel="noopener noreferrer" data-i18n="footer.explorer">
+                Khipu Structural Graph Explorer ↗
+              </a>
+            </li>
+            <li>
+              <a href="mailto:mariacontrerasdsg@gmail.com" data-i18n="footer.email">
+                Contacto: mariacontrerasdsg@gmail.com
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.colColophon">Especificación</h3>
+          <ul class="footer-links">
+            <li><span class="mono-label" data-i18n="footer.licenseText">Código: MIT · Textos: CC BY 4.0</span></li>
+            <li><span class="mono-label" data-i18n="footer.edition">Monocromo estricto · Sin rastreadores</span></li>
+            <li><a href="#top" class="mono-label" data-i18n="footer.backToTop">↑ Volver arriba</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="current-year">2026</span> Disentangle Lab — Maky (Maria Contreras)</span>
+        <span data-i18n="footer.separation">Investigación abierta complementaria al ML aplicado</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
