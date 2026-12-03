@@ -313,12 +313,12 @@ window.DISENTANGLE_DATA = {
         en: "CLDF + SQLite Release, Multi-Source Historical Normalization, Leipzig IGT & Puquina ↔ Mochica Parallel Bridge (omc / moch1259)"
       },
       summary: {
-        es: "Transcripción diplomática VLM de Carrera (1644, BNP: 359 bloques P./R., 4,640 tokens + 37 cláusulas de oraciones) y Oré (1607, BNP: 90 bloques, 2,135 tokens) + 590 atestaciones → 521 lexemas y 210 Leipzig IGT. PRPE-Mochica supera a Morfessor 2.0 (+13.02 pp MorphAcc: 61.77% vs. 48.75%; 0.5146 vs. 0.3792 F1) y LingPy descubre automáticamente e→æ y u→æ como las sustituciones dominantes 1607→1644.",
-        en: "Diplomatic VLM transcription of Carrera (1644, BNP: 359 P./R. blocks, 4,640 tokens + 37 prayer clauses) and Oré (1607, BNP: 90 blocks, 2,135 tokens) + 590 attestations → 521 lexemes and 210 Leipzig IGT records. PRPE-Mochica beats Morfessor 2.0 (+13.02 pp MorphAcc: 61.77% vs. 48.75%; 0.5146 vs. 0.3792 F1), and LingPy automatically recovers e→æ and u→æ as the top 1607→1644 diachronic shifts."
+        es: "Transcripción diplomática VLM de Oré (1607: 90 bloques, 2,135 tokens), Carrera (1644: 359 bloques P./R., 4,640 tokens + 37 cláusulas) y Villarreal (1921, Eten: 75 entradas, 48 pares cognados 1644→1921) + 590 atestaciones → 521 lexemas y 210 Leipzig IGT. PRPE-Mochica supera a Morfessor 2.0 (+13.02 pp MorphAcc: 61.77% vs. 48.75%) y LingPy cuantifica e→æ/u→æ (1607→1644) y la pérdida 100% de <ng> y <æ> + l→j (1644→1921).",
+        en: "Diplomatic VLM transcription of Oré (1607: 90 blocks, 2,135 tokens), Carrera (1644: 359 P./R. blocks, 4,640 tokens + 37 prayer clauses), and Villarreal (1921, Eten: 75 entries, 48 explicit 1644→1921 cognates) + 590 attestations → 521 lexemes and 210 Leipzig IGT records. PRPE-Mochica beats Morfessor 2.0 (+13.02 pp MorphAcc: 61.77% vs. 48.75%), while LingPy quantifies e→æ/u→æ (1607→1644) and 100% <ng>/<æ> loss + l→j (1644→1921)."
       },
       decision: {
-        es: "Publicado v0.5.0 como paquete CLDF + SQLite (576 entradas de corpus), dataset de 5 configuraciones en Hugging Face (makitty/mochica-nlp-legacy, incl. diplomatic_1644 y diplomatic_1607_ore) y DOI en Zenodo (10.5281/zenodo.24770362).",
-        en: "Published v0.5.0 as a validated CLDF + SQLite package (576 corpus entries), 5-config Hugging Face dataset (makitty/mochica-nlp-legacy, incl. diplomatic_1644 & diplomatic_1607_ore), and Zenodo DOI (10.5281/zenodo.24770362)."
+        es: "Publicado v0.6.0 como paquete CLDF validado oficialmente (pycldf=True) + SQLite (576 entradas de corpus), dataset de 6 configuraciones en Hugging Face (makitty/mochica-nlp-legacy, incl. diplomatic_1644, diplomatic_1607_ore y villarreal_1921_eten) y DOI en Zenodo (10.5281/zenodo.24770362).",
+        en: "Published v0.6.0 as an officially pycldf-validated CLDF + SQLite package (576 corpus entries), 6-config Hugging Face dataset (makitty/mochica-nlp-legacy, incl. diplomatic_1644, diplomatic_1607_ore & villarreal_1921_eten), and Zenodo DOI (10.5281/zenodo.24770362)."
       }
     },
     {
