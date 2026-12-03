@@ -289,7 +289,7 @@ window.DISENTANGLE_DATA = {
       id: "EXP-009",
       date: "2026-12",
       status: "replicated",
-      repoUrl: "https://huggingface.co/datasets/makitty/cholon-nlp-legacy",
+      repoUrl: "https://github.com/Disentangle-Lab/cholon-nlp-legacy",
       title: {
         es: "Corpus trazable, ortografía versionada (v1.0.0), segmentación morfológica gold y benchmark de tokenización en Cholón / Seeptsá (cht / chol1284)",
         en: "Traceable Historical Corpus, Versioned Orthography (v1.0.0), Gold Morphological Segmentation & Tokenization Benchmark for Cholón / Seeptsá (cht / chol1284)"
