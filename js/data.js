@@ -34,7 +34,7 @@ window.DISENTANGLE_DATA = {
         "Disentangle Lab investiga gramáticas estadísticas, grafos estructurales y modelos lingüísticos de bajos recursos mediante controles pareados, auditorías de datos y pre-registro abierto — complementando la ingeniería de ML aplicada en industria.",
       "hero.ctaPrimary": "Bitácora de experimentos",
       "hero.meta1Label": "Corpus & Alcance",
-      "hero.meta1Value": "619 khipus (OKR/KFG) · Quechua · Egipcio Antiguo",
+      "hero.meta1Value": "619 khipus (OKR/KFG) · Quechua · Puquina · Egipcio Antiguo",
       "hero.meta2Label": "Archivo",
       "hero.meta2Value": "2 arXiv preprints · 8 DOIs en Zenodo",
       "hero.meta3Label": "Práctica",
@@ -153,7 +153,7 @@ window.DISENTANGLE_DATA = {
         "Disentangle Lab investigates statistical grammars, structural graphs, and low-resource language models through paired controls, forensic data audits, and open pre-registration — designed as research complementary to industry ML engineering.",
       "hero.ctaPrimary": "Open experiment log",
       "hero.meta1Label": "Corpora & Scope",
-      "hero.meta1Value": "619 khipus (OKR/KFG) · Quechua · Earlier Egyptian",
+      "hero.meta1Value": "619 khipus (OKR/KFG) · Quechua · Puquina · Earlier Egyptian",
       "hero.meta2Label": "Archive",
       "hero.meta2Value": "2 arXiv preprints · 8 Zenodo DOIs",
       "hero.meta3Label": "Practice",
@@ -254,6 +254,24 @@ window.DISENTANGLE_DATA = {
 
   /* Real experiment log entries extracted directly from Disentangle-Lab repos */
   experiments: [
+    {
+      id: "EXP-007",
+      date: "2026-12",
+      status: "replicated",
+      repoUrl: "https://github.com/Disentangle-Lab/puquina-nlp-legacy",
+      title: {
+        es: "Digitalización diplomática 1607, corpus IGT y motor de inferencia con KV Caching persistente para Puquina (puq)",
+        en: "1607 Diplomatic Digitization, Leipzig IGT Corpus & Persistent KV-Caching Inference for Puquina (puq)"
+      },
+      summary: {
+        es: "Escaneo VLM en dos fases sobre 426 páginas de la BNP (Oré 1607: 57 páginas con Puquina → 318 bloques a 300 DPI) + extracción de 334 raíces y 90 ejemplos IGT de Emlen et al. (2023). La auditoría léxica detectó y reclasificó 10 bloques fronterizos (8 Aimara, 2 Mochica/Guaraní) y el prefijo estático de 26.2K tokens logró 100% de KV-cache hits (2.2× menos latencia) en el split test (Doctrina Christiana).",
+        en: "Two-phase VLM scan across 426 BNP pages (Oré 1607: 57 Puquina pages → 318 blocks at 300 DPI) paired with 334 roots and 90 Leipzig IGT records from Emlen et al. (2023). Lexicon auditing reclassified 10 boundary blocks (8 Aimara, 2 Mochica/Guaraní), and the deterministic 26.2K-token static prefix hit 100% KV-cache reuse (2.2× speedup) on the held-out Doctrina Christiana test split."
+      },
+      decision: {
+        es: "Publicado como dataset abierto de 3 configuraciones en Hugging Face (makitty/puquina-nlp-legacy) con splits estrictos por unidad litúrgica (cero fuga de datos) y 23 pruebas automatizadas en pytest.",
+        en: "Published as an open 3-config Hugging Face dataset (makitty/puquina-nlp-legacy) with strict liturgical-unit splits (zero data leakage) and 23 automated pytest checks."
+      }
+    },
     {
       id: "EXP-006",
       date: "2026-11",
@@ -387,12 +405,12 @@ window.DISENTANGLE_DATA = {
         en: "Low-Resource & Ancient Languages"
       },
       description: {
-        es: "Evaluación morfológica y multimodal en Quechua Sureño (QuechuaTok, PRPE MorphAcc 83.33%) y Egipcio Antiguo en TLA v18-premium (HieroTok, fusión transliteración + jeroglíficos en 10 semillas).",
-        en: "Morphological and multimodal evaluation in Southern Quechua (QuechuaTok, PRPE MorphAcc 83.33%) and Earlier Egyptian on TLA v18-premium (HieroTok, transliteration + hieroglyph fusion across 10 seeds)."
+        es: "Evaluación morfológica y multimodal en Quechua Sureño (QuechuaTok, PRPE MorphAcc 83.33%), digitalización diplomática 1607 + KV Caching en Puquina (puquina-nlp-legacy) y Egipcio Antiguo en TLA v18-premium (HieroTok, 10 semillas).",
+        en: "Morphological and multimodal evaluation in Southern Quechua (QuechuaTok, PRPE MorphAcc 83.33%), 1607 diplomatic digitization + persistent KV Caching for Puquina (puquina-nlp-legacy), and Earlier Egyptian on TLA v18-premium (HieroTok, 10 seeds)."
       },
       tags: {
-        es: ["Quechua", "Egipcio Antiguo", "PRPE", "Multimodal"],
-        en: ["Quechua", "Earlier Egyptian", "PRPE", "Multimodal"]
+        es: ["Quechua", "Puquina", "Egipcio Antiguo", "PRPE", "IGT"],
+        en: ["Quechua", "Puquina", "Earlier Egyptian", "PRPE", "IGT"]
       }
     },
     {
@@ -413,6 +431,29 @@ window.DISENTANGLE_DATA = {
   ],
 
   publications: [
+    {
+      id: "puquina-nlp-legacy",
+      year: "2026",
+      category: "low-resource",
+      kind: {
+        es: "Dataset & Pipeline · Hugging Face + GitHub",
+        en: "Dataset & Pipeline · Hugging Face + GitHub"
+      },
+      title: {
+        es: "Puquina NLP Legacy: Corpus diplomático 1607, IGT Leipzig, lexicón de 334 raíces e inferencia con KV Caching para el Puquina (puq)",
+        en: "Puquina NLP Legacy: 1607 Diplomatic Corpus, Leipzig IGT, 334-Root Lexicon & Persistent KV-Caching Inference for Puquina (puq)"
+      },
+      venue: {
+        es: "Hugging Face: makitty/puquina-nlp-legacy · GitHub v0.1.0",
+        en: "Hugging Face: makitty/puquina-nlp-legacy · GitHub v0.1.0"
+      },
+      abstract: {
+        es: "Reúne 318 bloques diplomáticos a 300 DPI del Rituale de Oré (1607, BNP) auditados léxicamente contra 334 raíces y 90 ejemplos IGT de Emlen et al. (2023), splits sin fuga por unidad litúrgica y un motor de KV Caching persistente (100% cache hit en 26.2K tokens, 2.2× más rápido).",
+        en: "Combines 318 lexicon-audited 300 DPI diplomatic blocks from Oré's Rituale (1607, BNP), 334 lexical roots and 90 Leipzig IGT records from Emlen et al. (2023), leakage-free liturgical-unit splits, and a persistent KV-Caching grammar engine (100% cache hit on 26.2K tokens, 2.2× speedup)."
+      },
+      url: "https://huggingface.co/datasets/makitty/puquina-nlp-legacy",
+      bibtex: `@dataset{contreras2026puquina,\n  title  = {Puquina NLP Legacy: Open Diplomatic 1607, Leipzig IGT, and Lexicon Resources with Persistent KV-Caching for Puquina (puq)},\n  author = {Contreras, Maria},\n  year   = {2026},\n  url    = {https://huggingface.co/datasets/makitty/puquina-nlp-legacy},\n  note   = {Disentangle Lab}\n}`
+    },
     {
       id: "arxiv-2607-00185",
       year: "2026",
@@ -633,6 +674,16 @@ window.DISENTANGLE_DATA = {
       },
       license: "MIT",
       url: "https://github.com/Disentangle-Lab/kv-cache-low-resources"
+    },
+    {
+      id: "DL-09",
+      name: "puquina-nlp-legacy",
+      domain: {
+        es: "Corpus diplomático 1607 (BNP), IGT Leipzig, 334 raíces y KV Caching en Puquina",
+        en: "1607 diplomatic corpus (BNP), Leipzig IGT, 334 roots & KV Caching for Puquina"
+      },
+      license: "CC BY-SA 4.0",
+      url: "https://github.com/Disentangle-Lab/puquina-nlp-legacy"
     }
   ],
 
