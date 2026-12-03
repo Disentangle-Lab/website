@@ -1118,6 +1118,13 @@ html[data-theme="dark"] .author-logo-img {
   font-weight: 500;
 }
 
+.artifact-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.85rem;
+}
+
 .artifact-link {
   display: inline-flex;
   align-items: center;
@@ -1126,6 +1133,7 @@ html[data-theme="dark"] .author-logo-img {
   font-size: 0.75rem;
   border-bottom: 1px solid var(--ink-primary);
   padding-bottom: 1px;
+  white-space: nowrap;
 }
 
 .artifact-link:hover {
@@ -1274,4 +1282,18 @@ html[data-theme="dark"] .author-logo-img {
   font-family: var(--font-mono);
   font-size: 0.75rem;
   color: var(--ink-muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

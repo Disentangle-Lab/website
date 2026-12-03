@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es" data-theme="light">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -20,6 +20,10 @@
     content="Computational research in structural graphs, statistical grammar, low-resource languages, and ancient recording systems by Maria Contreras."
   />
   <meta property="og:image" content="https://disentanglelab.com/assets/disentangle-banner.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="576" />
+  <meta property="og:image:alt" content="Disentangle Lab — monochrome knotted cord and technical grid banner" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Disentangle Lab — Research Notebook" />
   <meta
@@ -62,18 +66,26 @@
       </a>
 
       <div class="nav-group">
-        <nav class="site-nav" aria-label="Main navigation">
-          <a href="#experiments" class="nav-link" data-i18n="nav.experiments">Cuaderno</a>
-          <a href="#research" class="nav-link" data-i18n="nav.research">Líneas</a>
-          <a href="#publications" class="nav-link" data-i18n="nav.publications">Archivo</a>
-          <a href="#artifacts" class="nav-link" data-i18n="nav.artifacts">Repositorios</a>
-          <a href="#charter" class="nav-link" data-i18n="nav.charter">Práctica</a>
+        <nav class="site-nav" aria-label="Main navigation" data-i18n-aria-label="aria.mainNav">
+          <a href="#experiments" class="nav-link" data-i18n="nav.experiments">Notebook</a>
+          <a href="#research" class="nav-link" data-i18n="nav.research">Tracks</a>
+          <a href="#publications" class="nav-link" data-i18n="nav.publications">Archive</a>
+          <a href="#artifacts" class="nav-link" data-i18n="nav.artifacts">Repositories</a>
+          <a href="#charter" class="nav-link" data-i18n="nav.charter">Practice</a>
+          <a
+            href="https://mcontreras.space/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="nav-link nav-link--external"
+          >
+            Maria Contreras <span aria-hidden="true">↗</span>
+          </a>
         </nav>
 
         <div class="header-actions">
-          <div class="segmented-control" role="group" aria-label="Language selector">
-            <button type="button" class="seg-btn" data-lang="es" aria-pressed="true">ES</button>
-            <button type="button" class="seg-btn" data-lang="en" aria-pressed="false">EN</button>
+          <div class="segmented-control" role="group" aria-label="Language selector" data-i18n-aria-label="aria.langSelector">
+            <button type="button" class="seg-btn" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" class="seg-btn" data-lang="es" aria-pressed="false">ES</button>
           </div>
 
           <button
@@ -81,9 +93,10 @@
             class="theme-btn"
             id="theme-toggle"
             aria-pressed="false"
+            aria-label="Toggle color theme"
             data-i18n="theme.toDark"
           >
-            Invertir
+            Dark theme
           </button>
 
           <button
@@ -93,6 +106,7 @@
             aria-expanded="false"
             aria-controls="mobile-drawer"
             aria-label="Toggle navigation menu"
+            data-i18n-aria-label="aria.menuToggle"
           >
             <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
               <line x1="2" y1="5" x2="16" y2="5" stroke="currentColor" stroke-width="1.5" />
@@ -107,11 +121,21 @@
     <div class="mobile-drawer" id="mobile-drawer">
       <div class="container">
         <ul class="mobile-nav-list">
-          <li><a href="#experiments" class="mobile-nav-link" data-i18n="nav.experiments">Cuaderno</a></li>
-          <li><a href="#research" class="mobile-nav-link" data-i18n="nav.research">Líneas</a></li>
-          <li><a href="#publications" class="mobile-nav-link" data-i18n="nav.publications">Archivo</a></li>
-          <li><a href="#artifacts" class="mobile-nav-link" data-i18n="nav.artifacts">Repositorios</a></li>
-          <li><a href="#charter" class="mobile-nav-link" data-i18n="nav.charter">Práctica</a></li>
+          <li><a href="#experiments" class="mobile-nav-link" data-i18n="nav.experiments">Notebook</a></li>
+          <li><a href="#research" class="mobile-nav-link" data-i18n="nav.research">Tracks</a></li>
+          <li><a href="#publications" class="mobile-nav-link" data-i18n="nav.publications">Archive</a></li>
+          <li><a href="#artifacts" class="mobile-nav-link" data-i18n="nav.artifacts">Repositories</a></li>
+          <li><a href="#charter" class="mobile-nav-link" data-i18n="nav.charter">Practice</a></li>
+          <li>
+            <a
+              href="https://mcontreras.space/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mobile-nav-link"
+            >
+              Maria Contreras <span aria-hidden="true">↗</span>
+            </a>
+          </li>
         </ul>
       </div>
     </div>
@@ -125,35 +149,35 @@
           <div class="hero-kicker-row">
             <span class="tech-tag">
               <span class="tech-square" aria-hidden="true"></span>
-              <span data-i18n="hero.badge">SYS.01 · INVESTIGACIÓN</span>
+              <span data-i18n="hero.badge">SYS.01 · RESEARCH</span>
             </span>
             <span class="mono-label" data-i18n="hero.domainTag">
-              Grafos estructurales · Khipu · Lenguas de bajo recurso
+              Structural Graphs · Khipu · Low-Resource Languages
             </span>
           </div>
 
           <h1 class="hero-title" id="hero-title" data-i18n-html="hero.title">
-            Desenredando los hilos de la <em>comunicación</em> humana.
+            Untangling the threads of human <em>communication</em>.
           </h1>
 
           <!-- Author Attribution & Bio -->
           <div class="author-card">
             <img src="assets/disentangle-knot.jpg" alt="Disentangle Lab knot mark" class="author-logo-img" />
             <div>
-              <p class="author-name-line" data-i18n="author.line">Maria Contreras — investigadora independiente</p>
+              <p class="author-name-line" data-i18n="author.line">Maria Contreras — independent researcher</p>
               <p class="author-bio-line" data-i18n="author.bio">
-                Arte, antropología e ingeniería de machine learning aplicadas a sistemas de registro antiguos y lenguas subrepresentadas.
+                Art, anthropology, and ML engineering applied to ancient record systems and under-resourced languages.
               </p>
             </div>
           </div>
 
           <p class="hero-lead" data-i18n="hero.lead">
-            Disentangle Lab investiga gramáticas estadísticas, grafos estructurales y modelos lingüísticos de bajos recursos mediante controles pareados, auditorías de datos y pre-registro abierto — complementando la ingeniería de ML aplicada en industria.
+            Disentangle Lab investigates statistical grammars, structural graphs, and low-resource language models through paired controls, forensic data audits, and open pre-registration.
           </p>
 
           <div class="hero-actions">
             <a href="#experiments" class="btn btn-primary" data-i18n="hero.ctaPrimary">
-              Bitácora de experimentos
+              Open experiment log
             </a>
             <a
               href="https://github.com/Disentangle-Lab"
@@ -161,23 +185,23 @@
               rel="noopener noreferrer"
               class="btn btn-secondary"
             >
-              <span>GitHub Organization</span>
+              <span data-i18n="hero.ctaGithub">GitHub Organization</span>
               <span aria-hidden="true">↗</span>
             </a>
           </div>
 
           <dl class="hero-footnotes">
             <div class="footnote-item">
-              <dt data-i18n="hero.meta1Label">Corpus &amp; Alcance</dt>
-              <dd data-i18n="hero.meta1Value">619 khipus (OKR/KFG) · Quechua · Puquina · Mochica · Cholón · Egipcio Antiguo</dd>
+              <dt data-i18n="hero.meta1Label">Corpora &amp; Scope</dt>
+              <dd data-i18n="hero.meta1Value">619 khipus (OKR/KFG) · Quechua · Puquina · Mochica · Cholón · Earlier Egyptian</dd>
             </div>
             <div class="footnote-item">
-              <dt data-i18n="hero.meta2Label">Archivo</dt>
-              <dd data-i18n="hero.meta2Value">2 arXiv preprints · 10 DOIs en Zenodo</dd>
+              <dt data-i18n="hero.meta2Label">Archive</dt>
+              <dd data-i18n="hero.meta2Value">3 arXiv preprints · 10 Zenodo DOIs</dd>
             </div>
             <div class="footnote-item">
-              <dt data-i18n="hero.meta3Label">Práctica</dt>
-              <dd data-i18n="hero.meta3Value">Complementaria al ML en industria</dd>
+              <dt data-i18n="hero.meta3Label">Open Science</dt>
+              <dd data-i18n="hero.meta3Value">Open source · Pre-registered · Reproducible</dd>
             </div>
           </dl>
         </div>
@@ -185,7 +209,7 @@
         <!-- Technical Plate: Tangled Threads -> Aligned Grid on Scroll -->
         <figure class="figure-plate">
           <div class="figure-header">
-            <span class="mono-label" data-i18n="figure.label">FIG. 01 — DEL NUDO A LA GRILLA</span>
+            <span class="mono-label" data-i18n="figure.label">FIG. 01 — FROM KNOT TO GRID</span>
             <div class="figure-controls">
               <span class="scroll-readout" id="scroll-readout">0%</span>
               <button
@@ -195,7 +219,7 @@
                 aria-pressed="false"
                 data-i18n="figure.toggleGrid"
               >
-                Grilla
+                Grid
               </button>
             </div>
           </div>
@@ -208,18 +232,17 @@
               fill="none"
               xmlns="http://www.w3.org/2000/svg"
               role="img"
-              aria-labelledby="motif-svg-title"
+              aria-labelledby="motif-svg-title motif-svg-desc"
             >
-              <title id="motif-svg-title">
-                Technical drawing of tangled threads resolving into an aligned orthogonal grid on scroll
-              </title>
+              <title id="motif-svg-title" data-i18n="figure.svgTitle">Technical plate 01: from tangled threads to an orthogonal grid</title>
+              <desc id="motif-svg-desc" data-i18n="figure.svgDesc">Monochrome technical drawing showing seven entangled cords and five knot nodes resolving into an aligned orthogonal coordinate grid of 4 rows (R0 to R3) by 5 columns (C1 to C4 and Σ), illustrating the transition from knotted topology to a structured mathematical schema.</desc>
 
               <!-- Outer Frame -->
               <rect x="16" y="16" width="388" height="278" stroke="currentColor" stroke-width="1" />
               <line x1="16" y1="42" x2="404" y2="42" stroke="currentColor" stroke-width="0.75" opacity="0.35" />
 
               <!-- Faint underlying structural grid guides (fade in with t) -->
-              <g id="grid-guides" opacity="0.15">
+              <g id="grid-guides" opacity="0.14">
                 <line x1="60" y1="84" x2="372" y2="84" stroke="currentColor" stroke-width="1" />
                 <line x1="60" y1="138" x2="372" y2="138" stroke="currentColor" stroke-width="1" />
                 <line x1="60" y1="192" x2="372" y2="192" stroke="currentColor" stroke-width="1" />
@@ -232,20 +255,20 @@
               </g>
 
               <!-- Dynamic interpolated paths: tangled Bezier -> aligned grid axes/cords -->
-              <path id="thread-h0" stroke="currentColor" stroke-width="2" stroke-linecap="square" />
-              <path id="thread-h1" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" />
-              <path id="thread-v1" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" />
-              <path id="thread-v2" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" />
-              <path id="thread-v3" stroke="currentColor" stroke-width="1.25" stroke-dasharray="4 3" stroke-linecap="square" />
-              <path id="thread-v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" />
-              <path id="thread-v5" stroke="currentColor" stroke-width="2" stroke-linecap="square" />
+              <path id="thread-h0" d="M 40.0 168.0 C 120.0 66.0, 285.0 250.0, 384.0 118.0" stroke="currentColor" stroke-width="2" stroke-linecap="square" />
+              <path id="thread-h1" d="M 48.0 102.0 C 155.0 240.0, 245.0 86.0, 376.0 212.0" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" />
+              <path id="thread-v1" d="M 118.0 72.0 C 72.0 148.0, 148.0 196.0, 86.0 268.0" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" />
+              <path id="thread-v2" d="M 194.0 64.0 C 242.0 134.0, 132.0 206.0, 180.0 268.0" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" />
+              <path id="thread-v3" d="M 216.0 262.0 C 190.0 178.0, 282.0 132.0, 248.0 64.0" stroke="currentColor" stroke-width="1.25" stroke-dasharray="4 3" stroke-linecap="square" />
+              <path id="thread-v4" d="M 286.0 66.0 C 342.0 138.0, 252.0 212.0, 316.0 268.0" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" />
+              <path id="thread-v5" d="M 358.0 74.0 C 310.0 156.0, 386.0 204.0, 342.0 268.0" stroke="currentColor" stroke-width="2" stroke-linecap="square" />
 
               <!-- Dynamic knot / grid intersection squares -->
-              <rect id="node-1" width="8" height="8" fill="currentColor" />
-              <rect id="node-2" width="8" height="8" fill="var(--bg-paper)" stroke="currentColor" stroke-width="1.5" />
-              <rect id="node-3" width="8" height="8" fill="currentColor" />
-              <rect id="node-4" width="8" height="8" fill="var(--bg-paper)" stroke="currentColor" stroke-width="1.5" />
-              <rect id="node-5" width="8" height="8" fill="currentColor" />
+              <rect id="node-1" x="104.0" y="128.0" width="8" height="8" fill="currentColor" />
+              <rect id="node-2" x="180.0" y="158.0" width="8" height="8" fill="var(--bg-paper)" stroke="currentColor" stroke-width="1.5" />
+              <rect id="node-3" x="226.0" y="142.0" width="8" height="8" fill="currentColor" />
+              <rect id="node-4" x="294.0" y="182.0" width="8" height="8" fill="var(--bg-paper)" stroke="currentColor" stroke-width="1.5" />
+              <rect id="node-5" x="348.0" y="146.0" width="8" height="8" fill="currentColor" />
 
               <!-- Grid Coordinate Labels (opacity scales with resolution progress) -->
               <g id="grid-labels" opacity="0" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="10">
@@ -264,14 +287,14 @@
                 PLATE 01 · ENTANGLED → GRID ON SCROLL
               </text>
 
-              <text x="16" y="316" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="10" opacity="0.8">
+              <text x="16" y="316" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="10" opacity="0.8" data-i18n="figure.svgFooter">
                 DISENTANGLE LAB // TOPOLOGY TO ORTHOGONAL SCHEMA
               </text>
             </svg>
           </div>
 
           <figcaption class="figure-caption" data-i18n-html="figure.caption">
-            <strong>LÁMINA 01.</strong> Los hilos entrelazados se resuelven progresivamente en una grilla ortogonal al hacer scroll (de nudo a esquema). Pulsa <em>Grilla</em> para fijar o alternar el estado manualmente.
+            <strong>PLATE 01.</strong> Tangled threads progressively resolve into an aligned orthogonal grid on scroll (from knot to schema). Click <em>Grid</em> to toggle or lock the resolved state manually.
           </figcaption>
         </figure>
       </div>
@@ -281,11 +304,11 @@
     <section class="section-block" id="experiments" aria-labelledby="experiments-title">
       <div class="container notebook-layout">
         <aside class="margin-column">
-          <span class="section-index" data-i18n="exp.index">01 — CUADERNO</span>
+          <span class="section-index" data-i18n="exp.index">01 — NOTEBOOK</span>
           <div class="marginalia-note">
-            <span class="marginalia-tag" data-i18n="exp.marginTag">NOTA DE MÉTODO</span>
+            <span class="marginalia-tag" data-i18n="exp.marginTag">METHOD NOTE</span>
             <span data-i18n="exp.marginNote">
-              Resultados nulos y experimentos fallidos se documentan con el mismo rigor que los hallazgos replicados: cada fallo fija el siguiente diseño experimental.
+              Null results and failed runs are logged with the same rigor as replicated findings: every failure determines the next experimental control.
             </span>
           </div>
         </aside>
@@ -293,21 +316,140 @@
         <div>
           <div class="section-head-inline">
             <h2 class="section-title" id="experiments-title" data-i18n="exp.title">
-              Índice de experimentos y decisiones
+              Experiment index &amp; decisions
             </h2>
             <p class="section-lead" data-i18n="exp.lead">
-              Registro verificado de pruebas en curso, replicaciones cruzadas e hipótesis descartadas extraídas directamente de los repositorios de Disentangle Lab.
+              Verified log of active probes, cross-repository replications, and discarded hypotheses drawn directly from Disentangle Lab repositories.
             </p>
           </div>
 
           <div class="toolbar">
-            <div class="filter-group" id="exp-filters" role="group" aria-label="Filter experiments by status">
-              <!-- Rendered via js/app.js -->
+            <div class="filter-group" id="exp-filters" role="group" aria-label="Filter experiments by status" data-i18n-aria-label="aria.expFilters">
+              <button type="button" class="filter-btn" data-exp-filter="all" aria-pressed="true">All</button>
+              <button type="button" class="filter-btn" data-exp-filter="in-progress" aria-pressed="false">In progress</button>
+              <button type="button" class="filter-btn" data-exp-filter="replicated" aria-pressed="false">Replicated</button>
+              <button type="button" class="filter-btn" data-exp-filter="failed" aria-pressed="false">Failed</button>
             </div>
           </div>
 
           <div class="experiment-list" id="exp-list">
-            <!-- Rendered via js/app.js -->
+            <article class="exp-card">
+              <div class="exp-top-row">
+                <span class="exp-id-date">EXP-009 · 2026-12</span>
+                <span class="status-badge status-badge--replicated">Replicated</span>
+              </div>
+              <h3 class="exp-title">Traceable Historical Corpus, Versioned Orthography (v1.0.0), Gold Morphological Segmentation &amp; Tokenization Benchmark for Cholón / Seeptsá (cht / chol1284)</h3>
+              <p class="exp-summary">100% visually verified transcription of 597 units (522 from Pedro de la Mata 1748 [1772] Books I–II &amp; V, 43 from Martínez Compañón c. 1790, 32 from Tessmann 1930 fixing 12 ABBYY OCR errors) yielding 525 gold words (421 polymorphemic, gold fertility 2.15). Under stem-grouped 5-fold CV (zero leakage), the Mata-1748 rule-based segmenter reaches 0.8730 MBA-F1 (76.8% exact match, 1.05× fertility), nearly doubling Unigram-128 (0.4993) and BPE-512 (0.4615).</p>
+              <div class="exp-decision">
+                <span class="exp-decision-label">Decision / Takeaway</span>
+                <span>Published v0.1 → v0.2 as an open 2-config Parquet Hugging Face dataset (makitty/cholon-nlp-legacy) with Gebru et al. Datasheet and versioned v1.0.0 orthography rules under CC BY 4.0 (pre-1900 sources in the Public Domain).</span>
+              </div>
+              <a href="https://huggingface.co/datasets/makitty/cholon-nlp-legacy" target="_blank" rel="noopener noreferrer" class="exp-repo-link">View repository ↗</a>
+            </article>
+            <article class="exp-card">
+              <div class="exp-top-row">
+                <span class="exp-id-date">EXP-008 · 2026-12</span>
+                <span class="status-badge status-badge--replicated">Replicated</span>
+              </div>
+              <h3 class="exp-title">CLDF + SQLite Release, Multi-Source Historical Normalization, Leipzig IGT &amp; Puquina ↔ Mochica Parallel Bridge (omc / moch1259)</h3>
+              <p class="exp-summary">Diplomatic VLM transcription of Carrera (1644, BNP: 359 P./R. blocks, 4,640 tokens + 37 prayer clauses) and Oré (1607, BNP: 90 blocks, 2,135 tokens) + 590 attestations → 521 lexemes and 210 Leipzig IGT records. PRPE-Mochica beats Morfessor 2.0 (+13.02 pp MorphAcc: 61.77% vs. 48.75%; 0.5146 vs. 0.3792 F1), and LingPy automatically recovers e→æ and u→æ as the top 1607→1644 diachronic shifts.</p>
+              <div class="exp-decision">
+                <span class="exp-decision-label">Decision / Takeaway</span>
+                <span>Published v0.5.0 as a validated CLDF + SQLite package (576 corpus entries), 5-config Hugging Face dataset (makitty/mochica-nlp-legacy, incl. diplomatic_1644 &amp; diplomatic_1607_ore), and Zenodo DOI (10.5281/zenodo.24770362).</span>
+              </div>
+              <a href="https://github.com/Disentangle-Lab/mochica-nlp-legacy" target="_blank" rel="noopener noreferrer" class="exp-repo-link">View repository ↗</a>
+            </article>
+            <article class="exp-card">
+              <div class="exp-top-row">
+                <span class="exp-id-date">EXP-007 · 2026-12</span>
+                <span class="status-badge status-badge--replicated">Replicated</span>
+              </div>
+              <h3 class="exp-title">1607 Diplomatic Digitization, Leipzig IGT Corpus &amp; Persistent KV-Caching Inference for Puquina (puq)</h3>
+              <p class="exp-summary">Two-phase VLM scan across 426 BNP pages (Oré 1607: 57 Puquina pages → 318 blocks at 300 DPI) paired with 334 roots and 90 Leipzig IGT records from Emlen et al. (2023). Lexicon auditing reclassified 10 boundary blocks (8 Aimara, 2 Mochica/Guaraní), and the deterministic 26.2K-token static prefix hit 100% KV-cache reuse (2.2× speedup) on the held-out Doctrina Christiana test split.</p>
+              <div class="exp-decision">
+                <span class="exp-decision-label">Decision / Takeaway</span>
+                <span>Published as an open 3-config Hugging Face dataset (makitty/puquina-nlp-legacy) with strict liturgical-unit splits (zero data leakage) and 23 automated pytest checks.</span>
+              </div>
+              <a href="https://github.com/Disentangle-Lab/puquina-nlp-legacy" target="_blank" rel="noopener noreferrer" class="exp-repo-link">View repository ↗</a>
+            </article>
+            <article class="exp-card">
+              <div class="exp-top-row">
+                <span class="exp-id-date">EXP-006 · 2026-11</span>
+                <span class="status-badge status-badge--in-progress">In progress</span>
+              </div>
+              <h3 class="exp-title">Museum Verification of Putative Split-Ledger Links in the 611 × 611 Sweep (Berlin Triptych)</h3>
+              <p class="exp-summary">A corpus-wide rare-number sweep (~186k pairs, 538 candidates) ranked Berlin lot links #1/538 (KH0192/VA 42518 Part 1 ↔ KH0470/VA 63038 b; Part 3 ↔ KH0469/VA 63038(B)) and putative reversed duplicate #3/538 (KH0121/VA 24370(B) ↔ KH0473/VA 66834).</p>
+              <div class="exp-decision">
+                <span class="exp-decision-label">Decision / Takeaway</span>
+                <span>Published the interactive Berlin Triptych Viewer on GitHub Pages and scheduled a full-sweep empirical multiplicity null for v1.1.0 while physical museum verification is pending.</span>
+              </div>
+              <a href="https://github.com/Disentangle-Lab/khipu-semantic-alignment" target="_blank" rel="noopener noreferrer" class="exp-repo-link">View repository ↗</a>
+            </article>
+            <article class="exp-card">
+              <div class="exp-top-row">
+                <span class="exp-id-date">EXP-005 · 2026-11</span>
+                <span class="status-badge status-badge--replicated">Replicated</span>
+              </div>
+              <h3 class="exp-title">Cross-Lingual Calibration Bias in Low-Rank KV-Cache Compression (Qwen3-1.7B &amp; Llama-3.2-3B)</h3>
+              <p class="exp-summary">Replicated across both models: English-only calibration severely penalizes Value caches (V) in Ayacucho Quechua (+75.1% PPL on Qwen3, +72.1% on Llama-3.2), causes +153–328% QK-Norm explosion without pos-0 sink protection, and collapses qu → es MT into English (27.5 → 13.3–14.0 chrF++).</p>
+              <div class="exp-decision">
+                <span class="exp-decision-label">Decision / Takeaway</span>
+                <span>Protecting position-0 sink, switching to shared across-head (joint) projection, and mixing ~5k target tokens (w = 0.10) closes 81–98% of the cross-lingual penalty and restores qu → es to 22.9–24.1 chrF++.</span>
+              </div>
+              <a href="https://github.com/Disentangle-Lab/kv-cache-low-resources" target="_blank" rel="noopener noreferrer" class="exp-repo-link">View repository ↗</a>
+            </article>
+            <article class="exp-card">
+              <div class="exp-top-row">
+                <span class="exp-id-date">EXP-004 · 2026-11</span>
+                <span class="status-badge status-badge--replicated">Replicated</span>
+              </div>
+              <h3 class="exp-title">1-to-1 Schema Audit &amp; Independent Within-Khipu Grammar Replication Across OKR v2.1.0 and KFG (n = 611)</h3>
+              <p class="exp-summary">Across 33,752 aligned pendants, verified 100% twist/attachment concordance, replicated tabular color (p = 3.84×10⁻³²) and numeric (p = 3.05×10⁻³⁸) homology in KFG, and exposed 2,313 subsidiary cords silently dropped in KFG&#39;s khipu_summary.csv.</p>
+              <div class="exp-decision">
+                <span class="exp-decision-label">Decision / Takeaway</span>
+                <span>Enforced strict CLUSTER_LEVEL = 1 harmonization (lifting cluster agreement from 31.3% to 94.9%) and raw Excel/SQL verification prior to cross-archive modeling.</span>
+              </div>
+              <a href="https://github.com/Disentangle-Lab/khipu-okr-kfg-concordance" target="_blank" rel="noopener noreferrer" class="exp-repo-link">View repository ↗</a>
+            </article>
+            <article class="exp-card">
+              <div class="exp-top-row">
+                <span class="exp-id-date">EXP-003 · 2026-11</span>
+                <span class="status-badge status-badge--failed">Failed</span>
+              </div>
+              <h3 class="exp-title">Intrinsic Morphological F1 as Predictor of Downstream POS/MT in Earlier Egyptian (HieroTok, 10 Seeds)</h3>
+              <p class="exp-summary">Hypothesis failed: rule-based PRPE v4 + roots scored highest on intrinsic segmentation (F1 = 0.894 vs. 0.189 for WordPiece 2000) yet lagged on POS and MT because 60.8% of OOV words retained an &lt;unk&gt; stem (ρ = -0.75, p = 0.002).</p>
+              <div class="exp-decision">
+                <span class="exp-decision-label">Decision / Takeaway</span>
+                <span>Chained subword fallback (PRPE v4 + roots -&gt; WP 2000, cutting unseen OOV pieces to 2.5% for +6.74 pp OOV POS) and introduced multimodal translit + glyphs fusion, winning 10/10 seeds (p ≤ 0.0098).</span>
+              </div>
+              <a href="https://github.com/Disentangle-Lab/HieroTok" target="_blank" rel="noopener noreferrer" class="exp-repo-link">View repository ↗</a>
+            </article>
+            <article class="exp-card">
+              <div class="exp-top-row">
+                <span class="exp-id-date">EXP-002 · 2026-11</span>
+                <span class="status-badge status-badge--failed">Failed</span>
+              </div>
+              <h3 class="exp-title">Pre-Registered Alignment Between Tabular Khipus (primary_86) and Colonial Highland Transcriptions (Textos Andinos)</h3>
+              <p class="exp-summary">Pre-registered null result (SHA-256): 0 / 30 exact-arity BH-FDR matches (and 0 / 70 at |k_K − k_D| == 1) against five highland Textos Andinos schemas (Chucuito, Huaraz, Sacaca).</p>
+              <div class="exp-decision">
+                <span class="exp-decision-label">Decision / Takeaway</span>
+                <span>Power analysis showed 70.8% (k = 5) and 59.2% (k = 7) detection power at 20% noise; isolated geographic mismatch (predominantly coastal khipus vs. highland transcriptions) as the primary bottleneck.</span>
+              </div>
+              <a href="https://github.com/Disentangle-Lab/khipu-semantic-alignment" target="_blank" rel="noopener noreferrer" class="exp-repo-link">View repository ↗</a>
+            </article>
+            <article class="exp-card">
+              <div class="exp-top-row">
+                <span class="exp-id-date">EXP-001 · 2026-11</span>
+                <span class="status-badge status-badge--failed">Failed</span>
+              </div>
+              <h3 class="exp-title">Corpus-Wide Inter-Khipu Clustering &amp; Knot-Type N-Grams for Provenance Classification (OKR, n = 619)</h3>
+              <p class="exp-summary">While Late Horizon imperial style reached F1 = 0.86, corpus-wide clusters collapsed once museum/cataloger confounds were controlled (p ≈ 3.7×10⁻²⁷⁶ via unrecorded twist U), coastal classes confused (weighted F1 = 0.46), and knot n-grams added negative signal (ΔF1 ≈ −0.006).</p>
+              <div class="exp-decision">
+                <span class="exp-decision-label">Decision / Takeaway</span>
+                <span>Inverted the experimental design in khipu-intra-grammar so every specimen acts as its own paired control via within-khipu permutations and circular-shift nulls (n = 512, BH-FDR q &lt; 0.05).</span>
+              </div>
+              <a href="https://github.com/Disentangle-Lab/Khipu-ML" target="_blank" rel="noopener noreferrer" class="exp-repo-link">View repository ↗</a>
+            </article>
           </div>
         </div>
       </div>
@@ -317,11 +459,11 @@
     <section class="section-block" id="research" aria-labelledby="research-title">
       <div class="container notebook-layout">
         <aside class="margin-column">
-          <span class="section-index" data-i18n="research.index">02 — LÍNEAS</span>
+          <span class="section-index" data-i18n="research.index">02 — TRACKS</span>
           <div class="marginalia-note">
-            <span class="marginalia-tag" data-i18n="research.marginTag">ALCANCE</span>
+            <span class="marginalia-tag" data-i18n="research.marginTag">SCOPE</span>
             <span data-i18n="research.marginNote">
-              De grafos de khipus (OKR/KFG) a tokenización morfológica (Quechua, Egipcio Antiguo) y compresión KV-cache multilingüe.
+              From khipu structural graphs (OKR/KFG) to morphological tokenization (Quechua, Earlier Egyptian) and multilingual KV-cache compression.
             </span>
           </div>
         </aside>
@@ -329,15 +471,38 @@
         <div>
           <div class="section-head-inline">
             <h2 class="section-title" id="research-title" data-i18n="research.title">
-              Ejes de investigación
+              Research lines
             </h2>
             <p class="section-lead" data-i18n="research.lead">
-              Programas activos en sistemas de registro antiguos, lenguas de bajos recursos e interpretabilidad de modelos de lenguaje.
+              Active programs spanning ancient record systems, under-resourced languages, and LLM compression interpretability.
             </p>
           </div>
 
           <div class="research-grid" id="research-grid">
-            <!-- Rendered via js/app.js -->
+            <article class="research-card">
+              <div>
+                <div class="research-numeral">[01]</div>
+                <h3>Andean Khipu Program</h3>
+                <p>Self-auditing pipeline across OKR v2.1.0 (619 khipus, 54,403 cords) and KFG: typed NetworkX graphs, within-khipu tabular homology, 1-to-1 concordance audits, and pre-registered colonial alignment.</p>
+              </div>
+              <ul class="tag-list"><li class="tag">NetworkX</li><li class="tag">OKR v2.1.0</li><li class="tag">KFG</li><li class="tag">BH-FDR</li></ul>
+            </article>
+            <article class="research-card">
+              <div>
+                <div class="research-numeral">[02]</div>
+                <h3>Low-Resource &amp; Ancient Languages</h3>
+                <p>Morphological and multimodal evaluation in Southern Quechua (QuechuaTok, PRPE MorphAcc 83.33%), 1607 diplomatic digitization + persistent KV Caching for Puquina (puquina-nlp-legacy), CLDF/IGT &amp; parallel bridge for Mochica (mochica-nlp-legacy), traceable corpus &amp; MBA benchmark for Cholón / Seeptsá (cholon-nlp-legacy), and Earlier Egyptian on TLA v18-premium (HieroTok, 10 seeds).</p>
+              </div>
+              <ul class="tag-list"><li class="tag">Quechua</li><li class="tag">Puquina</li><li class="tag">Mochica</li><li class="tag">Cholón</li><li class="tag">Earlier Egyptian</li><li class="tag">CLDF</li><li class="tag">IGT</li></ul>
+            </article>
+            <article class="research-card">
+              <div>
+                <div class="research-numeral">[03]</div>
+                <h3>LLM Compression &amp; Interpretability</h3>
+                <p>Diagnosing cross-lingual calibration bias in low-rank KV-cache compression across Qwen3-1.7B and Llama-3.2-3B in English, Spanish, Finnish, and Ayacucho Quechua (FLORES-200, SIB-200, MT).</p>
+              </div>
+              <ul class="tag-list"><li class="tag">KV-Cache</li><li class="tag">Qwen3-1.7B</li><li class="tag">Llama-3.2-3B</li><li class="tag">FLORES-200</li></ul>
+            </article>
           </div>
         </div>
       </div>
@@ -347,11 +512,11 @@
     <section class="section-block" id="publications" aria-labelledby="publications-title">
       <div class="container notebook-layout">
         <aside class="margin-column">
-          <span class="section-index" data-i18n="pub.index">03 — ARCHIVO</span>
+          <span class="section-index" data-i18n="pub.index">03 — ARCHIVE</span>
           <div class="marginalia-note">
             <span class="marginalia-tag" data-i18n="pub.marginTag">PREPRINTS &amp; DOIs</span>
             <span data-i18n="pub.marginNote">
-              Preprints en arXiv y notas técnicas archivadas con DOI permanente en Zenodo.
+              arXiv preprints and technical notes archived with permanent Zenodo DOIs.
             </span>
           </div>
         </aside>
@@ -359,31 +524,348 @@
         <div>
           <div class="section-head-inline">
             <h2 class="section-title" id="publications-title" data-i18n="pub.title">
-              Publicaciones y notas técnicas
+              Publications &amp; technical notes
             </h2>
             <p class="section-lead" data-i18n="pub.lead">
-              Preprints, auditorías de corpus y estudios reproducibles con enlace directo a arXiv, Zenodo y código fuente.
+              Preprints, corpus concordance audits, and reproducible studies linking directly to arXiv, Zenodo, and source code.
             </p>
           </div>
 
           <div class="toolbar">
-            <div class="filter-group" id="pub-filters" role="group" aria-label="Filter publications by topic">
-              <!-- Rendered via js/app.js -->
+            <div class="filter-group" id="pub-filters" role="group" aria-label="Filter publications by topic" data-i18n-aria-label="aria.pubFilters">
+              <button type="button" class="filter-btn" data-pub-filter="all" aria-pressed="true">All</button>
+              <button type="button" class="filter-btn" data-pub-filter="khipu" aria-pressed="false">Khipu</button>
+              <button type="button" class="filter-btn" data-pub-filter="glyphs" aria-pressed="false">Hieroglyphs</button>
+              <button type="button" class="filter-btn" data-pub-filter="low-resource" aria-pressed="false">Low-Resource</button>
+              <button type="button" class="filter-btn" data-pub-filter="llm" aria-pressed="false">KV-Cache / LLM</button>
             </div>
             <div class="search-box">
-              <label for="pub-search" class="sr-only" data-i18n="pub.searchLabel">Buscar publicaciones</label>
+              <label for="pub-search" class="sr-only" data-i18n="pub.searchLabel">Search publications</label>
               <input
                 id="pub-search"
                 type="search"
                 class="search-input"
-                placeholder="Buscar título, DOI o tema..."
+                placeholder="Search title, DOI, or topic..."
                 data-i18n-placeholder="pub.searchPlaceholder"
               />
             </div>
           </div>
 
           <div class="pub-list" id="pub-list">
-            <!-- Rendered via js/app.js -->
+            <article class="pub-item" data-pub-id="cholon-nlp-legacy">
+              <div class="pub-meta-col">
+                <span class="pub-year">2026</span>
+                <span class="pub-kind">Dataset &amp; Benchmark · Hugging Face (v0.2)</span>
+              </div>
+              <div>
+                <h3 class="pub-title">Cholón / Seeptsá NLP Legacy: Traceable Historical Database, Versioned Orthography (v1.0.0), 525 Gold Morphological Segmentations &amp; Tokenization Baselines (cht / chol1284)</h3>
+                <p class="pub-venue">Hugging Face: makitty/cholon-nlp-legacy · Datasheet + CC BY 4.0</p>
+                <p class="pub-abstract">Compiles 597 100%-visually-verified units from Pedro de la Mata (1748 [1772], Books I–II &amp; V), Martínez Compañón (c. 1790), and Tessmann (1930) preserving diplomatic and normalized forms separately, 525 gold words (421 polymorphemic), and stem-grouped 5-fold CV baselines where CholonRuleSeg (0.8730 MBA-F1, 1.05× fertility) nearly doubles BPE and Unigram.</p>
+                <div class="pub-actions">
+                  <a href="https://huggingface.co/datasets/makitty/cholon-nlp-legacy" target="_blank" rel="noopener noreferrer" class="pub-action-link">
+                    <span>View paper / DOI</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <button type="button" class="pub-action-btn" data-toggle-bibtex="bibtex-cholon-nlp-legacy" aria-expanded="false" aria-controls="bibtex-cholon-nlp-legacy">Cite (BibTeX)</button>
+                </div>
+                <div class="pub-bibtex-panel" id="bibtex-cholon-nlp-legacy" hidden>
+                  <div class="pub-bibtex-header">
+                    <span class="mono-label">BibTeX</span>
+                    <button type="button" class="pub-action-btn" data-copy-bibtex="cholon-nlp-legacy">Copy</button>
+                  </div>
+                  <pre>@dataset{contreras2026cholon,
+  title  = {Cholón / Seeptsá NLP Legacy Corpus (cht / chol1284): Traceable Historical Database, Versioned Orthography, Gold Morphological Segmentation, and Tokenization Baselines (v0.2)},
+  author = {Contreras, Maria},
+  year   = {2026},
+  url    = {https://huggingface.co/datasets/makitty/cholon-nlp-legacy},
+  note   = {Disentangle Lab}
+}</pre>
+                </div>
+              </div>
+            </article>
+            <article class="pub-item" data-pub-id="mochica-nlp-legacy">
+              <div class="pub-meta-col">
+                <span class="pub-year">2026</span>
+                <span class="pub-kind">CLDF Dataset &amp; Pipeline · Zenodo DOI + Hugging Face</span>
+              </div>
+              <div>
+                <h3 class="pub-title">Mochica NLP Legacy: CLDF + SQLite Lexicon, Multi-Source Normalization, Leipzig IGT &amp; Puquina ↔ Mochica Parallel Bridge (omc / moch1259)</h3>
+                <p class="pub-venue">Zenodo DOI: 10.5281/zenodo.24770362 · Hugging Face: makitty/mochica-nlp-legacy</p>
+                <p class="pub-abstract">Unifies 359 diplomatic P./R. blocks (4,640 tokens) and 37 prayer clauses from Carrera (1644, BNP), 590 attestations → 521 CLDF + SQLite lexemes, 210 Leipzig IGT records, a Puquina ↔ Mochica parallel bridge, and a morphological benchmark where PRPE-Mochica beats Morfessor 2.0 (61.77% vs. 48.75% MorphAcc; 0.5146 vs. 0.3792 F1).</p>
+                <div class="pub-actions">
+                  <a href="https://doi.org/10.5281/zenodo.24770362" target="_blank" rel="noopener noreferrer" class="pub-action-link">
+                    <span>View paper / DOI</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <button type="button" class="pub-action-btn" data-toggle-bibtex="bibtex-mochica-nlp-legacy" aria-expanded="false" aria-controls="bibtex-mochica-nlp-legacy">Cite (BibTeX)</button>
+                </div>
+                <div class="pub-bibtex-panel" id="bibtex-mochica-nlp-legacy" hidden>
+                  <div class="pub-bibtex-header">
+                    <span class="mono-label">BibTeX</span>
+                    <button type="button" class="pub-action-btn" data-copy-bibtex="mochica-nlp-legacy">Copy</button>
+                  </div>
+                  <pre>@dataset{contreras2026mochica,
+  title  = {Mochica NLP Legacy (omc / moch1259): Multi-Source Historical Corpus, CLDF Release, Puquina-Mochica Parallel Bridge, and KV-Caching Grammar Engine},
+  author = {Contreras, Maria},
+  year   = {2026},
+  doi    = {10.5281/zenodo.24770362},
+  url    = {https://huggingface.co/datasets/makitty/mochica-nlp-legacy},
+  note   = {Disentangle Lab}
+}</pre>
+                </div>
+              </div>
+            </article>
+            <article class="pub-item" data-pub-id="puquina-nlp-legacy">
+              <div class="pub-meta-col">
+                <span class="pub-year">2026</span>
+                <span class="pub-kind">Dataset &amp; Pipeline · Zenodo DOI + Hugging Face</span>
+              </div>
+              <div>
+                <h3 class="pub-title">Puquina NLP Legacy: 1607 Diplomatic Corpus, Leipzig IGT, 334-Root Lexicon &amp; Persistent KV-Caching Inference for Puquina (puq)</h3>
+                <p class="pub-venue">Zenodo DOI: 10.5281/zenodo.24769368 · Hugging Face: makitty/puquina-nlp-legacy</p>
+                <p class="pub-abstract">Combines 318 lexicon-audited 300 DPI diplomatic blocks from Oré&#39;s Rituale (1607, BNP), 334 lexical roots and 90 Leipzig IGT records from Emlen et al. (2023), leakage-free liturgical-unit splits, and a persistent KV-Caching grammar engine (100% cache hit on 26.2K tokens, 2.2× speedup).</p>
+                <div class="pub-actions">
+                  <a href="https://doi.org/10.5281/zenodo.24769368" target="_blank" rel="noopener noreferrer" class="pub-action-link">
+                    <span>View paper / DOI</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <button type="button" class="pub-action-btn" data-toggle-bibtex="bibtex-puquina-nlp-legacy" aria-expanded="false" aria-controls="bibtex-puquina-nlp-legacy">Cite (BibTeX)</button>
+                </div>
+                <div class="pub-bibtex-panel" id="bibtex-puquina-nlp-legacy" hidden>
+                  <div class="pub-bibtex-header">
+                    <span class="mono-label">BibTeX</span>
+                    <button type="button" class="pub-action-btn" data-copy-bibtex="puquina-nlp-legacy">Copy</button>
+                  </div>
+                  <pre>@dataset{contreras2026puquina,
+  title  = {Puquina NLP Legacy: Open Diplomatic 1607, Leipzig IGT, and Lexicon Resources with Persistent KV-Caching for Puquina (puq)},
+  author = {Contreras, Maria},
+  year   = {2026},
+  doi    = {10.5281/zenodo.24769368},
+  url    = {https://huggingface.co/datasets/makitty/puquina-nlp-legacy},
+  note   = {Disentangle Lab}
+}</pre>
+                </div>
+              </div>
+            </article>
+            <article class="pub-item" data-pub-id="arxiv-2610-38580">
+              <div class="pub-meta-col">
+                <span class="pub-year">2026</span>
+                <span class="pub-kind">Preprint · arXiv:2610.38580</span>
+              </div>
+              <div>
+                <h3 class="pub-title">Structural Pattern Mining in Inka Khipus: A KFG Re-Analysis (n = 650)</h3>
+                <p class="pub-venue">arXiv:2610.38580 · KFG Re-Analysis (n = 650)</p>
+                <p class="pub-abstract">Re-analyzes the 650-khipu KFG sample controlling for khipu size (42–70% of variance) and cataloger documentation confounds (HP vs. UR, p = 0.044; AS collinearity VIF = 5.0), shows UMAP+HDBSCAN fails to separate the sample from permutation/Gaussian nulls, and replicates the S/Z-knot heuristic recovering 8/10 published candidates plus 34 new ones.</p>
+                <div class="pub-actions">
+                  <a href="https://arxiv.org/abs/2610.38580" target="_blank" rel="noopener noreferrer" class="pub-action-link">
+                    <span>View paper / DOI</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <button type="button" class="pub-action-btn" data-toggle-bibtex="bibtex-arxiv-2610-38580" aria-expanded="false" aria-controls="bibtex-arxiv-2610-38580">Cite (BibTeX)</button>
+                </div>
+                <div class="pub-bibtex-panel" id="bibtex-arxiv-2610-38580" hidden>
+                  <div class="pub-bibtex-header">
+                    <span class="mono-label">BibTeX</span>
+                    <button type="button" class="pub-action-btn" data-copy-bibtex="arxiv-2610-38580">Copy</button>
+                  </div>
+                  <pre>@misc{contreras2026kfg,
+  title  = {Structural Pattern Mining in Inka Khipus: A KFG Re-Analysis},
+  author = {Contreras, Maria},
+  year   = {2026},
+  eprint = {2610.38580},
+  archivePrefix = {arXiv}
+}</pre>
+                </div>
+              </div>
+            </article>
+            <article class="pub-item" data-pub-id="arxiv-2607-00185">
+              <div class="pub-meta-col">
+                <span class="pub-year">2026</span>
+                <span class="pub-kind">Preprint · arXiv:2607.00185</span>
+              </div>
+              <div>
+                <h3 class="pub-title">Khipu-ML: Clustering the Open Khipu Repository, Late Horizon Imperial Style &amp; Santa Valley Moiety Replication</h3>
+                <p class="pub-venue">arXiv:2607.00185 · Zenodo DOI: 10.5281/zenodo.24619584</p>
+                <p class="pub-abstract">Extracts 27 structural features per specimen across 619 OKR khipus (54,403 cords, 110,677 knots), classifies Late Horizon imperial style (XGBoost F1 = 0.86), reproduces Santa Valley recto/verso moiety structure (KH0323–KH0328), and audits museum collecting confounds.</p>
+                <div class="pub-actions">
+                  <a href="https://arxiv.org/abs/2607.00185" target="_blank" rel="noopener noreferrer" class="pub-action-link">
+                    <span>View paper / DOI</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <button type="button" class="pub-action-btn" data-toggle-bibtex="bibtex-arxiv-2607-00185" aria-expanded="false" aria-controls="bibtex-arxiv-2607-00185">Cite (BibTeX)</button>
+                </div>
+                <div class="pub-bibtex-panel" id="bibtex-arxiv-2607-00185" hidden>
+                  <div class="pub-bibtex-header">
+                    <span class="mono-label">BibTeX</span>
+                    <button type="button" class="pub-action-btn" data-copy-bibtex="arxiv-2607-00185">Copy</button>
+                  </div>
+                  <pre>@misc{contreras2026khipuml,
+  title  = {Machine Learning on Inka Khipus: Clustering, Provenance, and Moiety Replication in the Open Khipu Repository},
+  author = {Contreras, Maria},
+  year   = {2026},
+  eprint = {2607.00185},
+  archivePrefix = {arXiv},
+  doi    = {10.5281/zenodo.24619584}
+}</pre>
+                </div>
+              </div>
+            </article>
+            <article class="pub-item" data-pub-id="arxiv-2606-23943">
+              <div class="pub-meta-col">
+                <span class="pub-year">2026</span>
+                <span class="pub-kind">Preprint · arXiv:2606.23943</span>
+              </div>
+              <div>
+                <h3 class="pub-title">QuechuaTok: Morphological Tokenization Benchmark for Southern Quechua (BPE, Unigram, WordPiece vs. PRPE)</h3>
+                <p class="pub-venue">arXiv:2606.23943 · Zenodo DOI: 10.5281/zenodo.24619087</p>
+                <p class="pub-abstract">Demonstrates that fertility rate alone masks linguistically incorrect morpheme boundaries in agglutinative languages and introduces PRPE, a zero-training rule-based segmenter achieving 83.33% MorphAcc.</p>
+                <div class="pub-actions">
+                  <a href="https://arxiv.org/abs/2606.23943" target="_blank" rel="noopener noreferrer" class="pub-action-link">
+                    <span>View paper / DOI</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <button type="button" class="pub-action-btn" data-toggle-bibtex="bibtex-arxiv-2606-23943" aria-expanded="false" aria-controls="bibtex-arxiv-2606-23943">Cite (BibTeX)</button>
+                </div>
+                <div class="pub-bibtex-panel" id="bibtex-arxiv-2606-23943" hidden>
+                  <div class="pub-bibtex-header">
+                    <span class="mono-label">BibTeX</span>
+                    <button type="button" class="pub-action-btn" data-copy-bibtex="arxiv-2606-23943">Copy</button>
+                  </div>
+                  <pre>@misc{contreras2026quechuatok,
+  title  = {QuechuaTok: Morphological Tokenization Benchmark for Southern Quechua},
+  author = {Contreras, Maria},
+  year   = {2026},
+  eprint = {2606.23943},
+  archivePrefix = {arXiv},
+  doi    = {10.5281/zenodo.24619087}
+}</pre>
+                </div>
+              </div>
+            </article>
+            <article class="pub-item" data-pub-id="zenodo-24619732">
+              <div class="pub-meta-col">
+                <span class="pub-year">2026</span>
+                <span class="pub-kind">Research Note · Zenodo DOI</span>
+              </div>
+              <div>
+                <h3 class="pub-title">Structural Graphs of Andean Khipus: Relational Audit, Exact Top-Cord Sums &amp; Interactive Explorer</h3>
+                <p class="pub-venue">Zenodo DOI: 10.5281/zenodo.24619732 · Live Explorer</p>
+                <p class="pub-abstract">Models all 619 OKR khipus as typed NetworkX graphs, finds 35.2% exact top-cord cluster sums (&gt;5× null, p = 0.001), audits 28 physical vs. 13 DB-artifact inter-khipu links, and ships the browser-based Khipu Structural Graph Explorer.</p>
+                <div class="pub-actions">
+                  <a href="https://doi.org/10.5281/zenodo.24619732" target="_blank" rel="noopener noreferrer" class="pub-action-link">
+                    <span>View paper / DOI</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <button type="button" class="pub-action-btn" data-toggle-bibtex="bibtex-zenodo-24619732" aria-expanded="false" aria-controls="bibtex-zenodo-24619732">Cite (BibTeX)</button>
+                </div>
+                <div class="pub-bibtex-panel" id="bibtex-zenodo-24619732" hidden>
+                  <div class="pub-bibtex-header">
+                    <span class="mono-label">BibTeX</span>
+                    <button type="button" class="pub-action-btn" data-copy-bibtex="zenodo-24619732">Copy</button>
+                  </div>
+                  <pre>@misc{contreras2026khipugraphs,
+  title  = {Structural Graphs of Andean Khipus (Open Khipu Repository)},
+  author = {Contreras, Maria},
+  year   = {2026},
+  doi    = {10.5281/zenodo.24619732},
+  note   = {Disentangle Lab}
+}</pre>
+                </div>
+              </div>
+            </article>
+            <article class="pub-item" data-pub-id="zenodo-24610674">
+              <div class="pub-meta-col">
+                <span class="pub-year">2026</span>
+                <span class="pub-kind">Pre-Registered Manuscript · Zenodo DOI</span>
+              </div>
+              <div>
+                <h3 class="pub-title">Pre-Specified Archive Invariance, Candidate Subsidiary Regularities &amp; Putative Split-Ledger Links in Inka Khipus</h3>
+                <p class="pub-venue">Zenodo DOI: 10.5281/zenodo.24610674 · SHA-256 PREREGISTRATION</p>
+                <p class="pub-abstract">Evaluates arity-controlled archive invariance, transparently logs the 0/30 colonial Textos Andinos null, and reports five candidate subsidiary regularities (R1–R5) alongside putative Berlin split-ledger links.</p>
+                <div class="pub-actions">
+                  <a href="https://doi.org/10.5281/zenodo.24610674" target="_blank" rel="noopener noreferrer" class="pub-action-link">
+                    <span>View paper / DOI</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <button type="button" class="pub-action-btn" data-toggle-bibtex="bibtex-zenodo-24610674" aria-expanded="false" aria-controls="bibtex-zenodo-24610674">Cite (BibTeX)</button>
+                </div>
+                <div class="pub-bibtex-panel" id="bibtex-zenodo-24610674" hidden>
+                  <div class="pub-bibtex-header">
+                    <span class="mono-label">BibTeX</span>
+                    <button type="button" class="pub-action-btn" data-copy-bibtex="zenodo-24610674">Copy</button>
+                  </div>
+                  <pre>@misc{contreras2026khipualignment,
+  title  = {Pre-Specified Archive Invariance, Candidate Subsidiary Regularities, and Putative Split-Ledger Links in Inka Khipus},
+  author = {Contreras, Maria},
+  year   = {2026},
+  doi    = {10.5281/zenodo.24610674},
+  note   = {Disentangle Lab}
+}</pre>
+                </div>
+              </div>
+            </article>
+            <article class="pub-item" data-pub-id="zenodo-24618798">
+              <div class="pub-meta-col">
+                <span class="pub-year">2026</span>
+                <span class="pub-kind">Benchmark · Zenodo DOI</span>
+              </div>
+              <div>
+                <h3 class="pub-title">HieroTok: Morphological &amp; Multimodal Hieroglyphic Tokenization Benchmark for Earlier Egyptian</h3>
+                <p class="pub-venue">Zenodo DOI: 10.5281/zenodo.24618798 · 10 matched seeds</p>
+                <p class="pub-abstract">Evaluates morphological boundary recovery, UPOS tagging, and Earlier Egyptian → German MT across 12,773 TLA sentences: uncovers causal double dissociation in word-final determinatives (-8.29 pp OOV on final-sign drop) and 10/10 seed gains from multimodal translit + glyph fusion.</p>
+                <div class="pub-actions">
+                  <a href="https://doi.org/10.5281/zenodo.24618798" target="_blank" rel="noopener noreferrer" class="pub-action-link">
+                    <span>View paper / DOI</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <button type="button" class="pub-action-btn" data-toggle-bibtex="bibtex-zenodo-24618798" aria-expanded="false" aria-controls="bibtex-zenodo-24618798">Cite (BibTeX)</button>
+                </div>
+                <div class="pub-bibtex-panel" id="bibtex-zenodo-24618798" hidden>
+                  <div class="pub-bibtex-header">
+                    <span class="mono-label">BibTeX</span>
+                    <button type="button" class="pub-action-btn" data-copy-bibtex="zenodo-24618798">Copy</button>
+                  </div>
+                  <pre>@misc{contreras2026hierotok,
+  title  = {HieroTok: Morphological and Multimodal Hieroglyphic Tokenization Benchmark for Earlier Egyptian},
+  author = {Contreras, Maria},
+  year   = {2026},
+  doi    = {10.5281/zenodo.24618798},
+  note   = {Disentangle Lab}
+}</pre>
+                </div>
+              </div>
+            </article>
+            <article class="pub-item" data-pub-id="zenodo-24619734">
+              <div class="pub-meta-col">
+                <span class="pub-year">2026</span>
+                <span class="pub-kind">Empirical Study · Zenodo DOI</span>
+              </div>
+              <div>
+                <h3 class="pub-title">Cross-Lingual Calibration Bias in Low-Rank KV-Cache Compression for Low-Resource Languages</h3>
+                <p class="pub-venue">Zenodo DOI: 10.5281/zenodo.24619734 · Qwen3-1.7B &amp; Llama-3.2-3B</p>
+                <p class="pub-abstract">Contrasts low-rank SVD compression of Keys vs. Values across English, Spanish, Finnish, and Ayacucho Quechua: shows Values carry severe cross-lingual bias, position-0 sink protection prevents QK-Norm explosion, and mixing 5k Wikipedia tokens in joint projection recovers up to 98% of the penalty.</p>
+                <div class="pub-actions">
+                  <a href="https://doi.org/10.5281/zenodo.24619734" target="_blank" rel="noopener noreferrer" class="pub-action-link">
+                    <span>View paper / DOI</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <button type="button" class="pub-action-btn" data-toggle-bibtex="bibtex-zenodo-24619734" aria-expanded="false" aria-controls="bibtex-zenodo-24619734">Cite (BibTeX)</button>
+                </div>
+                <div class="pub-bibtex-panel" id="bibtex-zenodo-24619734" hidden>
+                  <div class="pub-bibtex-header">
+                    <span class="mono-label">BibTeX</span>
+                    <button type="button" class="pub-action-btn" data-copy-bibtex="zenodo-24619734">Copy</button>
+                  </div>
+                  <pre>@misc{contreras2026kvcache,
+  title  = {Cross-Lingual Calibration Bias in Low-Rank KV-Cache Compression for Low-Resource Languages},
+  author = {Contreras, Maria},
+  year   = {2026},
+  doi    = {10.5281/zenodo.24619734},
+  note   = {Disentangle Lab}
+}</pre>
+                </div>
+              </div>
+            </article>
           </div>
         </div>
       </div>
@@ -393,11 +875,11 @@
     <section class="section-block" id="artifacts" aria-labelledby="artifacts-title">
       <div class="container notebook-layout">
         <aside class="margin-column">
-          <span class="section-index" data-i18n="artifacts.index">04 — REPOSITORIOS</span>
+          <span class="section-index" data-i18n="artifacts.index">04 — REPOSITORIES</span>
           <div class="marginalia-note">
-            <span class="marginalia-tag" data-i18n="artifacts.marginTag">CÓDIGO &amp; LICENCIAS</span>
+            <span class="marginalia-tag" data-i18n="artifacts.marginTag">CODE &amp; LICENSES</span>
             <span data-i18n="artifacts.marginNote">
-              Los 8 repositorios de investigación en github.com/Disentangle-Lab cuentan con licencia MIT y DOI en Zenodo.
+              All 10 research repositories under github.com/Disentangle-Lab ship with open licenses and permanent Zenodo DOIs (plus 1 open dataset on Hugging Face).
             </span>
           </div>
         </aside>
@@ -405,10 +887,10 @@
         <div>
           <div class="section-head-inline">
             <h2 class="section-title" id="artifacts-title" data-i18n="artifacts.title">
-              Repositorios, licencias y exploradores
+              Repositories, licenses &amp; explorers
             </h2>
             <p class="section-lead" data-i18n="artifacts.lead">
-              Código fuente abierto, paquetes instalables y visores interactivos publicados en GitHub Pages.
+              Open-source codebases, pip-installable segmenters, and interactive browsers deployed via GitHub Pages.
             </p>
           </div>
 
@@ -417,14 +899,144 @@
               <thead>
                 <tr>
                   <th scope="col" data-i18n="artifacts.colId">ID</th>
-                  <th scope="col" data-i18n="artifacts.colResource">Repositorio</th>
-                  <th scope="col" data-i18n="artifacts.colDomain">Alcance</th>
-                  <th scope="col" data-i18n="artifacts.colLicense">Licencia</th>
-                  <th scope="col" data-i18n="artifacts.colLink">Acceso</th>
+                  <th scope="col" data-i18n="artifacts.colResource">Repository</th>
+                  <th scope="col" data-i18n="artifacts.colDomain">Scope</th>
+                  <th scope="col" data-i18n="artifacts.colLicense">License</th>
+                  <th scope="col" data-i18n="artifacts.colLink">Access &amp; DOI</th>
                 </tr>
               </thead>
               <tbody id="artifacts-tbody">
-                <!-- Rendered via js/app.js -->
+                <tr>
+                  <td><span class="mono-label">DL-01</span></td>
+                  <td><span class="artifact-name">Khipu-ML</span></td>
+                  <td>Corpus clustering, imperial style (F1 0.86) &amp; Santa Valley replication</td>
+                  <td><span class="mono-label">MIT</span></td>
+                  <td>
+                    <div class="artifact-links">
+                      <a href="https://github.com/Disentangle-Lab/Khipu-ML" target="_blank" rel="noopener noreferrer" class="artifact-link">GitHub ↗</a>
+                    <a href="https://doi.org/10.5281/zenodo.24619584" target="_blank" rel="noopener noreferrer" class="artifact-link" title="10.5281/zenodo.24619584">DOI ↗</a>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><span class="mono-label">DL-02</span></td>
+                  <td><span class="artifact-name">khipu-okr-kfg-concordance</span></td>
+                  <td>1-to-1 OKR v2.1.0 ↔ KFG concordance audit (n = 611; 33,752 pendants)</td>
+                  <td><span class="mono-label">MIT</span></td>
+                  <td>
+                    <div class="artifact-links">
+                      <a href="https://github.com/Disentangle-Lab/khipu-okr-kfg-concordance" target="_blank" rel="noopener noreferrer" class="artifact-link">GitHub ↗</a>
+                    <a href="https://doi.org/10.5281/zenodo.24619587" target="_blank" rel="noopener noreferrer" class="artifact-link" title="10.5281/zenodo.24619587">DOI ↗</a>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><span class="mono-label">DL-03</span></td>
+                  <td><span class="artifact-name">khipu-intra-grammar</span></td>
+                  <td>Within-khipu paired permutations &amp; tabular homology (n = 512)</td>
+                  <td><span class="mono-label">MIT</span></td>
+                  <td>
+                    <div class="artifact-links">
+                      <a href="https://github.com/Disentangle-Lab/khipu-intra-grammar" target="_blank" rel="noopener noreferrer" class="artifact-link">GitHub ↗</a>
+                    <a href="https://doi.org/10.5281/zenodo.24619730" target="_blank" rel="noopener noreferrer" class="artifact-link" title="10.5281/zenodo.24619730">DOI ↗</a>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><span class="mono-label">DL-04</span></td>
+                  <td><span class="artifact-name">khipu-structural-graphs</span></td>
+                  <td>NetworkX structural graphs, top-cord sums &amp; Live Explorer</td>
+                  <td><span class="mono-label">MIT</span></td>
+                  <td>
+                    <div class="artifact-links">
+                      <a href="https://github.com/Disentangle-Lab/khipu-structural-graphs" target="_blank" rel="noopener noreferrer" class="artifact-link">GitHub ↗</a>
+                    <a href="https://doi.org/10.5281/zenodo.24619732" target="_blank" rel="noopener noreferrer" class="artifact-link" title="10.5281/zenodo.24619732">DOI ↗</a>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><span class="mono-label">DL-05</span></td>
+                  <td><span class="artifact-name">khipu-semantic-alignment</span></td>
+                  <td>SHA-256 pre-registered invariance, R1–R5 &amp; Berlin Triptych Viewer</td>
+                  <td><span class="mono-label">MIT</span></td>
+                  <td>
+                    <div class="artifact-links">
+                      <a href="https://github.com/Disentangle-Lab/khipu-semantic-alignment" target="_blank" rel="noopener noreferrer" class="artifact-link">GitHub ↗</a>
+                    <a href="https://doi.org/10.5281/zenodo.24610674" target="_blank" rel="noopener noreferrer" class="artifact-link" title="10.5281/zenodo.24610674">DOI ↗</a>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><span class="mono-label">DL-06</span></td>
+                  <td><span class="artifact-name">QuechuaTok</span></td>
+                  <td>Morphological tokenization benchmark for Southern Quechua (PRPE)</td>
+                  <td><span class="mono-label">MIT</span></td>
+                  <td>
+                    <div class="artifact-links">
+                      <a href="https://github.com/Disentangle-Lab/QuechuaTok" target="_blank" rel="noopener noreferrer" class="artifact-link">GitHub ↗</a>
+                    <a href="https://doi.org/10.5281/zenodo.24619087" target="_blank" rel="noopener noreferrer" class="artifact-link" title="10.5281/zenodo.24619087">DOI ↗</a>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><span class="mono-label">DL-07</span></td>
+                  <td><span class="artifact-name">HieroTok</span></td>
+                  <td>Morphological &amp; multimodal hieroglyph tokenization (TLA v18)</td>
+                  <td><span class="mono-label">MIT</span></td>
+                  <td>
+                    <div class="artifact-links">
+                      <a href="https://github.com/Disentangle-Lab/HieroTok" target="_blank" rel="noopener noreferrer" class="artifact-link">GitHub ↗</a>
+                    <a href="https://doi.org/10.5281/zenodo.24618798" target="_blank" rel="noopener noreferrer" class="artifact-link" title="10.5281/zenodo.24618798">DOI ↗</a>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><span class="mono-label">DL-08</span></td>
+                  <td><span class="artifact-name">kv-cache-low-resources</span></td>
+                  <td>Low-rank KV-cache compression (en, es, fi, qu) on Qwen3 &amp; Llama-3.2</td>
+                  <td><span class="mono-label">MIT</span></td>
+                  <td>
+                    <div class="artifact-links">
+                      <a href="https://github.com/Disentangle-Lab/kv-cache-low-resources" target="_blank" rel="noopener noreferrer" class="artifact-link">GitHub ↗</a>
+                    <a href="https://doi.org/10.5281/zenodo.24619734" target="_blank" rel="noopener noreferrer" class="artifact-link" title="10.5281/zenodo.24619734">DOI ↗</a>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><span class="mono-label">DL-09</span></td>
+                  <td><span class="artifact-name">puquina-nlp-legacy</span></td>
+                  <td>1607 diplomatic corpus (BNP), Leipzig IGT, 334 roots &amp; KV Caching for Puquina</td>
+                  <td><span class="mono-label">CC BY-SA 4.0</span></td>
+                  <td>
+                    <div class="artifact-links">
+                      <a href="https://github.com/Disentangle-Lab/puquina-nlp-legacy" target="_blank" rel="noopener noreferrer" class="artifact-link">GitHub ↗</a>
+                    <a href="https://doi.org/10.5281/zenodo.24769368" target="_blank" rel="noopener noreferrer" class="artifact-link" title="10.5281/zenodo.24769368">DOI ↗</a>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><span class="mono-label">DL-10</span></td>
+                  <td><span class="artifact-name">mochica-nlp-legacy</span></td>
+                  <td>CLDF + SQLite lexicon (521 lexemes), 210 Leipzig IGT, Puquina ↔ Mochica bridge &amp; KV-Cache</td>
+                  <td><span class="mono-label">CC BY-SA 4.0</span></td>
+                  <td>
+                    <div class="artifact-links">
+                      <a href="https://github.com/Disentangle-Lab/mochica-nlp-legacy" target="_blank" rel="noopener noreferrer" class="artifact-link">GitHub ↗</a>
+                    <a href="https://doi.org/10.5281/zenodo.24770362" target="_blank" rel="noopener noreferrer" class="artifact-link" title="10.5281/zenodo.24770362">DOI ↗</a>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><span class="mono-label">DL-11</span></td>
+                  <td><span class="artifact-name">cholon-nlp-legacy</span></td>
+                  <td>597 verified units (Mata 1748, Martínez Compañón 1790, Tessmann 1930), 525 gold segmentations &amp; MBA</td>
+                  <td><span class="mono-label">CC BY 4.0</span></td>
+                  <td>
+                    <div class="artifact-links">
+                      <a href="https://huggingface.co/datasets/makitty/cholon-nlp-legacy" target="_blank" rel="noopener noreferrer" class="artifact-link">Hugging Face ↗</a>
+                    </div>
+                  </td>
+                </tr>
               </tbody>
             </table>
           </div>
@@ -436,11 +1048,11 @@
     <section class="section-inverted" id="charter" aria-labelledby="charter-title">
       <div class="container notebook-layout">
         <aside class="margin-column">
-          <span class="section-index" data-i18n="charter.index">05 — PRÁCTICA</span>
+          <span class="section-index" data-i18n="charter.index">05 — PRACTICE</span>
           <div class="marginalia-note">
-            <span class="marginalia-tag" data-i18n="charter.marginTag">COMPLEMENTARIEDAD</span>
+            <span class="marginalia-tag" data-i18n="charter.marginTag">COMPLEMENTARITY</span>
             <span data-i18n="charter.marginNote">
-              Investigación independiente que dialoga y complementa la ingeniería de ML en industria.
+              Independent open inquiry designed to complement and sharpen industry ML engineering.
             </span>
           </div>
         </aside>
@@ -448,24 +1060,35 @@
         <div>
           <div class="section-head-inline">
             <h2 class="section-title" id="charter-title" data-i18n="charter.title">
-              Investigación complementaria al ML en industria
+              Research complementary to industry ML work
             </h2>
             <p class="section-lead" data-i18n="charter.lead">
-              Cómo el rigor experimental de Disentangle Lab y la práctica de ingeniería aplicada se fortalecen mutuamente.
+              How Disentangle Lab&#39;s experimental discipline and applied ML engineering reinforce each other.
             </p>
           </div>
 
           <div class="charter-prose">
             <p data-i18n="charter.p1">
-              Disentangle Lab funciona como un espacio de investigación independiente y abierto que complementa el trabajo diario en ingeniería de machine learning. Lejos de estar aislado de la industria, aplica la misma disciplina de evaluación, reproducibilidad y pruebas automatizadas a preguntas de largo aliento en lingüística de bajos recursos y arqueología computacional.
+              Disentangle Lab is an independent, open research practice that runs alongside and complements day-to-day ML engineering work. Rather than separating research from applied craft, it brings production habits — automated tests, schema audits, pre-registered protocols, and reproducible baselines — into computational archaeology and low-resource NLP.
             </p>
             <p data-i18n="charter.p2">
-              Estudiar dónde fallan los tokenizadores en quechua o egipcio antiguo, o cómo los sesgos de calibración del KV-cache degradan lenguas minorizadas, produce herramientas e intuiciones técnicas que revierten directamente en sistemas de ML más robustos e interpretables.
+              Testing where subword tokenizers collapse on Quechua or Earlier Egyptian, or how KV-cache calibration bias breaks minoritized languages during decoding, yields concrete engineering insights that feed directly back into more reliable multilingual ML systems.
             </p>
           </div>
 
           <ul class="charter-principles" id="charter-principles">
-            <!-- Rendered via js/app.js -->
+            <li>
+              <span class="principle-title">01 / Complementary ML Craft</span>
+              <p class="principle-desc">Evaluation discipline, automated testing, and reproducibility from industry ML engineering directly inform every open linguistic and archaeological pipeline.</p>
+            </li>
+            <li>
+              <span class="principle-title">02 / Paired Controls &amp; Nulls</span>
+              <p class="principle-desc">Findings are stress-tested against within-specimen null models, missingness audits, and pre-registered negative results reported openly.</p>
+            </li>
+            <li>
+              <span class="principle-title">03 / Permanent Artifacts</span>
+              <p class="principle-desc">3 open arXiv preprints, 10 archived Zenodo DOIs, pip-installable packages, and interactive browsers shipped under open licenses.</p>
+            </li>
           </ul>
         </div>
       </div>
@@ -479,13 +1102,19 @@
         <div>
           <p class="brand-name" style="margin: 0 0 0.5rem;">Disentangle Lab</p>
           <p style="margin: 0; font-size: 0.92rem; color: var(--ink-secondary); max-width: 44ch;" data-i18n="footer.desc">
-            Investigación independiente liderada por Maria Contreras en grafos estructurales, sistemas de registro antiguos y lenguas de bajos recursos.
+            Independent research led by Maria Contreras across structural graphs, ancient record systems, and low-resource languages.
           </p>
         </div>
 
         <div>
-          <h3 class="footer-heading" data-i18n="footer.colLinks">Enlaces verificados</h3>
+          <h3 class="footer-heading" data-i18n="footer.colLinks">Verified links</h3>
           <ul class="footer-links">
+            <li>
+              <a href="https://mcontreras.space/" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="footer.portfolio">Portfolio — Maria Contreras</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </li>
             <li>
               <a href="https://github.com/Disentangle-Lab" target="_blank" rel="noopener noreferrer">
                 <span>GitHub — Disentangle-Lab</span>
@@ -505,25 +1134,25 @@
             </li>
             <li>
               <a href="mailto:research@disentanglelab.com" data-i18n="footer.email">
-                Contacto: research@disentanglelab.com
+                Contact: research@disentanglelab.com
               </a>
             </li>
           </ul>
         </div>
 
         <div>
-          <h3 class="footer-heading" data-i18n="footer.colColophon">Especificación</h3>
+          <h3 class="footer-heading" data-i18n="footer.colColophon">Specification</h3>
           <ul class="footer-links">
-            <li><span class="mono-label" data-i18n="footer.licenseText">Código: MIT · Textos: CC BY 4.0</span></li>
-            <li><span class="mono-label" data-i18n="footer.edition">Monocromo estricto · Sin rastreadores</span></li>
-            <li><a href="#top" class="mono-label" data-i18n="footer.backToTop">↑ Volver arriba</a></li>
+            <li><span class="mono-label" data-i18n="footer.licenseText">Code: MIT · Writing: CC BY 4.0</span></li>
+            <li><span class="mono-label" data-i18n="footer.edition">Strict monochrome · Zero tracking</span></li>
+            <li><a href="#top" class="mono-label" data-i18n="footer.backToTop">↑ Back to top</a></li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom">
         <span>© <span id="current-year">2026</span> Disentangle Lab — Maria Contreras</span>
-        <span data-i18n="footer.separation">Investigación abierta complementaria al ML aplicado</span>
+        <span data-i18n="footer.separation">Open science · Reproducible artifacts</span>
       </div>
     </div>
   </footer>

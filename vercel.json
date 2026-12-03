@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.disentanglelab.com"
+        }
+      ],
+      "destination": "https://disentanglelab.com/:path*",
+      "statusCode": 301
+    }
+  ]
+}

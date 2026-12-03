@@ -9,20 +9,28 @@ window.DISENTANGLE_DATA = {
     githubOrgUrl: "https://github.com/Disentangle-Lab",
     orcidUrl: "https://orcid.org/0009-0003-0749-4971",
     explorerUrl: "https://disentangle-lab.github.io/khipu-structural-graphs/",
+    portfolioUrl: "https://mcontreras.space/",
     contactEmail: "research@disentanglelab.com"
   },
 
   i18n: {
     es: {
-      "brand.sub": "Lab Notebook · Técnico",
+      "brand.sub": "Cuaderno de laboratorio · Técnico",
       "nav.experiments": "Cuaderno",
       "nav.research": "Líneas",
       "nav.publications": "Archivo",
       "nav.artifacts": "Repositorios",
       "nav.charter": "Práctica",
 
-      "theme.toDark": "Invertir",
-      "theme.toLight": "Normal",
+      "aria.mainNav": "Navegación principal",
+      "aria.langSelector": "Selector de idioma",
+      "aria.menuToggle": "Abrir o cerrar menú de navegación",
+      "aria.expFilters": "Filtrar experimentos por estado",
+      "aria.pubFilters": "Filtrar publicaciones por tema",
+
+      "theme.toDark": "Tema oscuro",
+      "theme.toLight": "Tema claro",
+      "theme.ariaLabel": "Cambiar tema de color",
 
       "hero.badge": "SYS.01 · INVESTIGACIÓN",
       "hero.domainTag": "Grafos estructurales · Khipu · Lenguas de bajo recurso",
@@ -31,22 +39,27 @@ window.DISENTANGLE_DATA = {
       "author.bio":
         "Arte, antropología e ingeniería de machine learning aplicadas a sistemas de registro antiguos y lenguas subrepresentadas.",
       "hero.lead":
-        "Disentangle Lab investiga gramáticas estadísticas, grafos estructurales y modelos lingüísticos de bajos recursos mediante controles pareados, auditorías de datos y pre-registro abierto — complementando la ingeniería de ML aplicada en industria.",
+        "Disentangle Lab investiga gramáticas estadísticas, grafos estructurales y modelos lingüísticos de bajos recursos mediante controles pareados, auditorías de datos y pre-registro abierto.",
       "hero.ctaPrimary": "Bitácora de experimentos",
-      "hero.meta1Label": "Corpus & Alcance",
+      "hero.ctaGithub": "Organización en GitHub",
+      "hero.meta1Label": "Corpus y alcance",
       "hero.meta1Value": "619 khipus (OKR/KFG) · Quechua · Puquina · Mochica · Cholón · Egipcio Antiguo",
       "hero.meta2Label": "Archivo",
-      "hero.meta2Value": "2 arXiv preprints · 10 DOIs en Zenodo",
-      "hero.meta3Label": "Práctica",
-      "hero.meta3Value": "Complementaria al ML en industria",
+      "hero.meta2Value": "3 preprints en arXiv · 10 DOIs en Zenodo",
+      "hero.meta3Label": "Ciencia abierta",
+      "hero.meta3Value": "Código abierto · Pre-registro · Reproducible",
 
       "figure.label": "FIG. 01 — DEL NUDO A LA GRILLA",
       "figure.toggleGrid": "Grilla",
       "figure.toggleReset": "Reiniciar",
       "figure.caption":
         "<strong>LÁMINA 01.</strong> Los hilos entrelazados se resuelven progresivamente en una grilla ortogonal al hacer scroll (de nudo a esquema). Pulsa <em>Grilla</em> para fijar o alternar el estado manualmente.",
-      "figure.stateEntangled": "PLATE 01 · ENTANGLED → GRID ON SCROLL",
-      "figure.stateResolved": "PLATE 01 · ORTHOGONAL GRID RESOLVED",
+      "figure.stateEntangled": "LÁMINA 01 · NUDO → GRILLA AL DESPLAZAR",
+      "figure.stateResolved": "LÁMINA 01 · GRILLA ORTOGONAL RESUELTA",
+      "figure.svgFooter": "DISENTANGLE LAB // TOPOLOGÍA A ESQUEMA ORTOGONAL",
+      "figure.svgTitle": "Lámina técnica 01: de hilos entrelazados a grilla ortogonal",
+      "figure.svgDesc":
+        "Dibujo técnico monocromo que muestra siete cuerdas entrelazadas y cinco nodos de nudo que se alinean progresivamente en una grilla ortogonal coordenada de 4 filas (R0 a R3) por 5 columnas (C1 a C4 y Σ), ilustrando la transformación de una topología anudada en un esquema estructurado.",
 
       "exp.index": "01 — CUADERNO",
       "exp.marginTag": "NOTA DE MÉTODO",
@@ -95,9 +108,9 @@ window.DISENTANGLE_DATA = {
       "pub.readNote": "Ver artículo / DOI",
 
       "artifacts.index": "04 — REPOSITORIOS",
-      "artifacts.marginTag": "CÓDIGO & LICENCIAS",
+      "artifacts.marginTag": "CÓDIGO Y LICENCIAS",
       "artifacts.marginNote":
-        "Los 10 repositorios de investigación en github.com/Disentangle-Lab cuentan con licencia abierta y DOI en Zenodo.",
+        "Los 10 repositorios de investigación en github.com/Disentangle-Lab cuentan con licencia abierta y DOI permanente en Zenodo (además de 1 dataset abierto en Hugging Face).",
       "artifacts.title": "Repositorios, licencias y exploradores",
       "artifacts.lead":
         "Código fuente abierto, paquetes instalables y visores interactivos publicados en GitHub Pages.",
@@ -105,8 +118,10 @@ window.DISENTANGLE_DATA = {
       "artifacts.colResource": "Repositorio",
       "artifacts.colDomain": "Alcance",
       "artifacts.colLicense": "Licencia",
-      "artifacts.colLink": "Acceso",
+      "artifacts.colLink": "Acceso y DOI",
       "artifacts.openGithub": "GitHub ↗",
+      "artifacts.openHf": "Hugging Face ↗",
+      "artifacts.openDoi": "DOI ↗",
 
       "charter.index": "05 — PRÁCTICA",
       "charter.marginTag": "COMPLEMENTARIEDAD",
@@ -123,13 +138,14 @@ window.DISENTANGLE_DATA = {
       "footer.desc":
         "Investigación independiente liderada por Maria Contreras en grafos estructurales, sistemas de registro antiguos y lenguas de bajos recursos.",
       "footer.colLinks": "Enlaces verificados",
-      "footer.explorer": "Khipu Structural Graph Explorer ↗",
+      "footer.portfolio": "Portafolio — Maria Contreras",
+      "footer.explorer": "Explorador de Grafos de Khipu ↗",
       "footer.email": "Contacto: research@disentanglelab.com",
       "footer.colColophon": "Especificación",
       "footer.licenseText": "Código: MIT · Textos: CC BY 4.0",
       "footer.edition": "Monocromo estricto · Sin rastreadores",
       "footer.backToTop": "↑ Volver arriba",
-      "footer.separation": "Investigación abierta complementaria al ML aplicado"
+      "footer.separation": "Ciencia abierta · Artefactos reproducibles"
     },
 
     en: {
@@ -140,8 +156,15 @@ window.DISENTANGLE_DATA = {
       "nav.artifacts": "Repositories",
       "nav.charter": "Practice",
 
-      "theme.toDark": "Invert",
-      "theme.toLight": "Normal",
+      "aria.mainNav": "Main navigation",
+      "aria.langSelector": "Language selector",
+      "aria.menuToggle": "Toggle navigation menu",
+      "aria.expFilters": "Filter experiments by status",
+      "aria.pubFilters": "Filter publications by topic",
+
+      "theme.toDark": "Dark theme",
+      "theme.toLight": "Light theme",
+      "theme.ariaLabel": "Toggle color theme",
 
       "hero.badge": "SYS.01 · RESEARCH",
       "hero.domainTag": "Structural Graphs · Khipu · Low-Resource Languages",
@@ -150,14 +173,15 @@ window.DISENTANGLE_DATA = {
       "author.bio":
         "Art, anthropology, and ML engineering applied to ancient record systems and under-resourced languages.",
       "hero.lead":
-        "Disentangle Lab investigates statistical grammars, structural graphs, and low-resource language models through paired controls, forensic data audits, and open pre-registration — designed as research complementary to industry ML engineering.",
+        "Disentangle Lab investigates statistical grammars, structural graphs, and low-resource language models through paired controls, forensic data audits, and open pre-registration.",
       "hero.ctaPrimary": "Open experiment log",
+      "hero.ctaGithub": "GitHub Organization",
       "hero.meta1Label": "Corpora & Scope",
       "hero.meta1Value": "619 khipus (OKR/KFG) · Quechua · Puquina · Mochica · Cholón · Earlier Egyptian",
       "hero.meta2Label": "Archive",
-      "hero.meta2Value": "2 arXiv preprints · 10 Zenodo DOIs",
-      "hero.meta3Label": "Practice",
-      "hero.meta3Value": "Complementary to industry ML work",
+      "hero.meta2Value": "3 arXiv preprints · 10 Zenodo DOIs",
+      "hero.meta3Label": "Open Science",
+      "hero.meta3Value": "Open source · Pre-registered · Reproducible",
 
       "figure.label": "FIG. 01 — FROM KNOT TO GRID",
       "figure.toggleGrid": "Grid",
@@ -166,6 +190,10 @@ window.DISENTANGLE_DATA = {
         "<strong>PLATE 01.</strong> Tangled threads progressively resolve into an aligned orthogonal grid on scroll (from knot to schema). Click <em>Grid</em> to toggle or lock the resolved state manually.",
       "figure.stateEntangled": "PLATE 01 · ENTANGLED → GRID ON SCROLL",
       "figure.stateResolved": "PLATE 01 · ORTHOGONAL GRID RESOLVED",
+      "figure.svgFooter": "DISENTANGLE LAB // TOPOLOGY TO ORTHOGONAL SCHEMA",
+      "figure.svgTitle": "Technical plate 01: from tangled threads to an orthogonal grid",
+      "figure.svgDesc":
+        "Monochrome technical drawing showing seven entangled cords and five knot nodes resolving into an aligned orthogonal coordinate grid of 4 rows (R0 to R3) by 5 columns (C1 to C4 and Σ), illustrating the transition from knotted topology to a structured mathematical schema.",
 
       "exp.index": "01 — NOTEBOOK",
       "exp.marginTag": "METHOD NOTE",
@@ -216,7 +244,7 @@ window.DISENTANGLE_DATA = {
       "artifacts.index": "04 — REPOSITORIES",
       "artifacts.marginTag": "CODE & LICENSES",
       "artifacts.marginNote":
-        "All 10 research repositories under github.com/Disentangle-Lab ship with open licenses and Zenodo DOIs.",
+        "All 10 research repositories under github.com/Disentangle-Lab ship with open licenses and permanent Zenodo DOIs (plus 1 open dataset on Hugging Face).",
       "artifacts.title": "Repositories, licenses & explorers",
       "artifacts.lead":
         "Open-source codebases, pip-installable segmenters, and interactive browsers deployed via GitHub Pages.",
@@ -224,8 +252,10 @@ window.DISENTANGLE_DATA = {
       "artifacts.colResource": "Repository",
       "artifacts.colDomain": "Scope",
       "artifacts.colLicense": "License",
-      "artifacts.colLink": "Access",
+      "artifacts.colLink": "Access & DOI",
       "artifacts.openGithub": "GitHub ↗",
+      "artifacts.openHf": "Hugging Face ↗",
+      "artifacts.openDoi": "DOI ↗",
 
       "charter.index": "05 — PRACTICE",
       "charter.marginTag": "COMPLEMENTARITY",
@@ -242,13 +272,14 @@ window.DISENTANGLE_DATA = {
       "footer.desc":
         "Independent research led by Maria Contreras across structural graphs, ancient record systems, and low-resource languages.",
       "footer.colLinks": "Verified links",
+      "footer.portfolio": "Portfolio — Maria Contreras",
       "footer.explorer": "Khipu Structural Graph Explorer ↗",
       "footer.email": "Contact: research@disentanglelab.com",
       "footer.colColophon": "Specification",
       "footer.licenseText": "Code: MIT · Writing: CC BY 4.0",
       "footer.edition": "Strict monochrome · Zero tracking",
       "footer.backToTop": "↑ Back to top",
-      "footer.separation": "Open research complementary to applied ML engineering"
+      "footer.separation": "Open science · Reproducible artifacts"
     }
   },
 
@@ -472,7 +503,7 @@ window.DISENTANGLE_DATA = {
       year: "2026",
       category: "low-resource",
       kind: {
-        es: "Dataset & Benchmark · Hugging Face (v0.2)",
+        es: "Dataset y benchmark · Hugging Face (v0.2)",
         en: "Dataset & Benchmark · Hugging Face (v0.2)"
       },
       title: {
@@ -537,6 +568,29 @@ window.DISENTANGLE_DATA = {
       bibtex: `@dataset{contreras2026puquina,\n  title  = {Puquina NLP Legacy: Open Diplomatic 1607, Leipzig IGT, and Lexicon Resources with Persistent KV-Caching for Puquina (puq)},\n  author = {Contreras, Maria},\n  year   = {2026},\n  doi    = {10.5281/zenodo.24769368},\n  url    = {https://huggingface.co/datasets/makitty/puquina-nlp-legacy},\n  note   = {Disentangle Lab}\n}`
     },
     {
+      id: "arxiv-2610-38580",
+      year: "2026",
+      category: "khipu",
+      kind: {
+        es: "Preprint · arXiv:2610.38580",
+        en: "Preprint · arXiv:2610.38580"
+      },
+      title: {
+        es: "Minería de patrones estructurales en khipus incas: un reanálisis del Khipu Field Guide (KFG, n = 650)",
+        en: "Structural Pattern Mining in Inka Khipus: A KFG Re-Analysis (n = 650)"
+      },
+      venue: {
+        es: "arXiv:2610.38580 · Reanálisis KFG (n = 650)",
+        en: "arXiv:2610.38580 · KFG Re-Analysis (n = 650)"
+      },
+      abstract: {
+        es: "Reanaliza la muestra de 650 khipus del KFG controlando tamaño del khipu (42–70% de varianza) y sesgos de catalogador (HP vs. UR, p = 0.044; colinealidad AS VIF = 5.0), demuestra que UMAP+HDBSCAN no separa la muestra de modelos nulos y replica la heurística S/Z recuperando 8/10 candidatos publicados y 34 nuevos.",
+        en: "Re-analyzes the 650-khipu KFG sample controlling for khipu size (42–70% of variance) and cataloger documentation confounds (HP vs. UR, p = 0.044; AS collinearity VIF = 5.0), shows UMAP+HDBSCAN fails to separate the sample from permutation/Gaussian nulls, and replicates the S/Z-knot heuristic recovering 8/10 published candidates plus 34 new ones."
+      },
+      url: "https://arxiv.org/abs/2610.38580",
+      bibtex: `@misc{contreras2026kfg,\n  title  = {Structural Pattern Mining in Inka Khipus: A KFG Re-Analysis},\n  author = {Contreras, Maria},\n  year   = {2026},\n  eprint = {2610.38580},\n  archivePrefix = {arXiv}\n}`
+    },
+    {
       id: "arxiv-2607-00185",
       year: "2026",
       category: "khipu",
@@ -595,7 +649,7 @@ window.DISENTANGLE_DATA = {
         en: "Structural Graphs of Andean Khipus: Relational Audit, Exact Top-Cord Sums & Interactive Explorer"
       },
       venue: {
-        es: "Zenodo DOI: 10.5281/zenodo.24619732 · Live Explorer",
+        es: "Zenodo DOI: 10.5281/zenodo.24619732 · Explorador en vivo",
         en: "Zenodo DOI: 10.5281/zenodo.24619732 · Live Explorer"
       },
       abstract: {
@@ -618,7 +672,7 @@ window.DISENTANGLE_DATA = {
         en: "Pre-Specified Archive Invariance, Candidate Subsidiary Regularities & Putative Split-Ledger Links in Inka Khipus"
       },
       venue: {
-        es: "Zenodo DOI: 10.5281/zenodo.24610674 · SHA-256 PREREGISTRATION",
+        es: "Zenodo DOI: 10.5281/zenodo.24610674 · Pre-registro SHA-256",
         en: "Zenodo DOI: 10.5281/zenodo.24610674 · SHA-256 PREREGISTRATION"
       },
       abstract: {
@@ -641,7 +695,7 @@ window.DISENTANGLE_DATA = {
         en: "HieroTok: Morphological & Multimodal Hieroglyphic Tokenization Benchmark for Earlier Egyptian"
       },
       venue: {
-        es: "Zenodo DOI: 10.5281/zenodo.24618798 · 10 matched seeds",
+        es: "Zenodo DOI: 10.5281/zenodo.24618798 · 10 semillas pareadas",
         en: "Zenodo DOI: 10.5281/zenodo.24618798 · 10 matched seeds"
       },
       abstract: {
@@ -685,7 +739,10 @@ window.DISENTANGLE_DATA = {
         en: "Corpus clustering, imperial style (F1 0.86) & Santa Valley replication"
       },
       license: "MIT",
-      url: "https://github.com/Disentangle-Lab/Khipu-ML"
+      sourceType: "github",
+      url: "https://github.com/Disentangle-Lab/Khipu-ML",
+      doi: "10.5281/zenodo.24619584",
+      doiUrl: "https://doi.org/10.5281/zenodo.24619584"
     },
     {
       id: "DL-02",
@@ -695,7 +752,10 @@ window.DISENTANGLE_DATA = {
         en: "1-to-1 OKR v2.1.0 ↔ KFG concordance audit (n = 611; 33,752 pendants)"
       },
       license: "MIT",
-      url: "https://github.com/Disentangle-Lab/khipu-okr-kfg-concordance"
+      sourceType: "github",
+      url: "https://github.com/Disentangle-Lab/khipu-okr-kfg-concordance",
+      doi: "10.5281/zenodo.24619587",
+      doiUrl: "https://doi.org/10.5281/zenodo.24619587"
     },
     {
       id: "DL-03",
@@ -705,7 +765,10 @@ window.DISENTANGLE_DATA = {
         en: "Within-khipu paired permutations & tabular homology (n = 512)"
       },
       license: "MIT",
-      url: "https://github.com/Disentangle-Lab/khipu-intra-grammar"
+      sourceType: "github",
+      url: "https://github.com/Disentangle-Lab/khipu-intra-grammar",
+      doi: "10.5281/zenodo.24619730",
+      doiUrl: "https://doi.org/10.5281/zenodo.24619730"
     },
     {
       id: "DL-04",
@@ -715,7 +778,10 @@ window.DISENTANGLE_DATA = {
         en: "NetworkX structural graphs, top-cord sums & Live Explorer"
       },
       license: "MIT",
-      url: "https://github.com/Disentangle-Lab/khipu-structural-graphs"
+      sourceType: "github",
+      url: "https://github.com/Disentangle-Lab/khipu-structural-graphs",
+      doi: "10.5281/zenodo.24619732",
+      doiUrl: "https://doi.org/10.5281/zenodo.24619732"
     },
     {
       id: "DL-05",
@@ -725,7 +791,10 @@ window.DISENTANGLE_DATA = {
         en: "SHA-256 pre-registered invariance, R1–R5 & Berlin Triptych Viewer"
       },
       license: "MIT",
-      url: "https://github.com/Disentangle-Lab/khipu-semantic-alignment"
+      sourceType: "github",
+      url: "https://github.com/Disentangle-Lab/khipu-semantic-alignment",
+      doi: "10.5281/zenodo.24610674",
+      doiUrl: "https://doi.org/10.5281/zenodo.24610674"
     },
     {
       id: "DL-06",
@@ -735,7 +804,10 @@ window.DISENTANGLE_DATA = {
         en: "Morphological tokenization benchmark for Southern Quechua (PRPE)"
       },
       license: "MIT",
-      url: "https://github.com/Disentangle-Lab/QuechuaTok"
+      sourceType: "github",
+      url: "https://github.com/Disentangle-Lab/QuechuaTok",
+      doi: "10.5281/zenodo.24619087",
+      doiUrl: "https://doi.org/10.5281/zenodo.24619087"
     },
     {
       id: "DL-07",
@@ -745,7 +817,10 @@ window.DISENTANGLE_DATA = {
         en: "Morphological & multimodal hieroglyph tokenization (TLA v18)"
       },
       license: "MIT",
-      url: "https://github.com/Disentangle-Lab/HieroTok"
+      sourceType: "github",
+      url: "https://github.com/Disentangle-Lab/HieroTok",
+      doi: "10.5281/zenodo.24618798",
+      doiUrl: "https://doi.org/10.5281/zenodo.24618798"
     },
     {
       id: "DL-08",
@@ -755,7 +830,10 @@ window.DISENTANGLE_DATA = {
         en: "Low-rank KV-cache compression (en, es, fi, qu) on Qwen3 & Llama-3.2"
       },
       license: "MIT",
-      url: "https://github.com/Disentangle-Lab/kv-cache-low-resources"
+      sourceType: "github",
+      url: "https://github.com/Disentangle-Lab/kv-cache-low-resources",
+      doi: "10.5281/zenodo.24619734",
+      doiUrl: "https://doi.org/10.5281/zenodo.24619734"
     },
     {
       id: "DL-09",
@@ -765,7 +843,10 @@ window.DISENTANGLE_DATA = {
         en: "1607 diplomatic corpus (BNP), Leipzig IGT, 334 roots & KV Caching for Puquina"
       },
       license: "CC BY-SA 4.0",
-      url: "https://github.com/Disentangle-Lab/puquina-nlp-legacy"
+      sourceType: "github",
+      url: "https://github.com/Disentangle-Lab/puquina-nlp-legacy",
+      doi: "10.5281/zenodo.24769368",
+      doiUrl: "https://doi.org/10.5281/zenodo.24769368"
     },
     {
       id: "DL-10",
@@ -775,7 +856,10 @@ window.DISENTANGLE_DATA = {
         en: "CLDF + SQLite lexicon (521 lexemes), 210 Leipzig IGT, Puquina ↔ Mochica bridge & KV-Cache"
       },
       license: "CC BY-SA 4.0",
-      url: "https://github.com/Disentangle-Lab/mochica-nlp-legacy"
+      sourceType: "github",
+      url: "https://github.com/Disentangle-Lab/mochica-nlp-legacy",
+      doi: "10.5281/zenodo.24770362",
+      doiUrl: "https://doi.org/10.5281/zenodo.24770362"
     },
     {
       id: "DL-11",
@@ -785,6 +869,7 @@ window.DISENTANGLE_DATA = {
         en: "597 verified units (Mata 1748, Martínez Compañón 1790, Tessmann 1930), 525 gold segmentations & MBA"
       },
       license: "CC BY 4.0",
+      sourceType: "hf",
       url: "https://huggingface.co/datasets/makitty/cholon-nlp-legacy"
     }
   ],
@@ -816,8 +901,8 @@ window.DISENTANGLE_DATA = {
         en: "03 / Permanent Artifacts"
       },
       description: {
-        es: "Preprints abiertos en arXiv, 10 DOIs archivados en Zenodo, paquetes instalables y exploradores interactivos con licencias abiertas.",
-        en: "Open arXiv preprints, 10 archived Zenodo DOIs, pip-installable packages, and interactive browsers shipped under open licenses."
+        es: "3 preprints abiertos en arXiv, 10 DOIs archivados en Zenodo, paquetes instalables y exploradores interactivos con licencias abiertas.",
+        en: "3 open arXiv preprints, 10 archived Zenodo DOIs, pip-installable packages, and interactive browsers shipped under open licenses."
       }
     }
   ]

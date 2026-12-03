@@ -16,10 +16,15 @@
   const THEME_KEY = "disentangle_lab_theme";
 
   const savedLang = localStorage.getItem(LANG_KEY);
-  let currentLang = savedLang === "en" || savedLang === "es" ? savedLang : "es";
+  let currentLang = savedLang === "en" || savedLang === "es" ? savedLang : "en";
 
   const savedTheme = localStorage.getItem(THEME_KEY);
   let currentTheme = savedTheme === "dark" || savedTheme === "light" ? savedTheme : "light";
+
+  const reducedMotionQuery = window.matchMedia
+    ? window.matchMedia("(prefers-reduced-motion: reduce)")
+    : null;
+  let prefersReducedMotion = Boolean(reducedMotionQuery && reducedMotionQuery.matches);
 
   let currentExpFilter = "all";
   let currentPubFilter = "all";
@@ -108,7 +113,7 @@
   }
 
   function t(key) {
-    const dict = DATA.i18n[currentLang] || DATA.i18n.es;
+    const dict = DATA.i18n[currentLang] || DATA.i18n.en;
     return dict[key] !== undefined ? dict[key] : key;
   }
 
@@ -122,6 +127,7 @@
 
   function getScrollProgress() {
     if (manualGridLock) return 1;
+    if (prefersReducedMotion) return 0;
     const maxScroll = 320;
     const raw = Math.min(Math.max(window.scrollY / maxScroll, 0), 1);
     return easeInOutCubic(raw);
@@ -176,6 +182,7 @@
     if (themeToggle) {
       const isDark = currentTheme === "dark";
       themeToggle.setAttribute("aria-pressed", String(isDark));
+      themeToggle.setAttribute("aria-label", t("theme.ariaLabel"));
       themeToggle.textContent = isDark ? t("theme.toLight") : t("theme.toDark");
     }
   }
@@ -196,6 +203,11 @@
     document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
       const key = el.getAttribute("data-i18n-placeholder");
       el.setAttribute("placeholder", t(key));
+    });
+
+    document.querySelectorAll("[data-i18n-aria-label]").forEach((el) => {
+      const key = el.getAttribute("data-i18n-aria-label");
+      el.setAttribute("aria-label", t(key));
     });
 
     langButtons.forEach((btn) => {
@@ -487,26 +499,43 @@
     if (!artifactsTbody) return;
 
     artifactsTbody.innerHTML = DATA.artifacts
-      .map(
-        (item) => `
+      .map((item) => {
+        const primaryLabel =
+          item.sourceType === "hf" ? t("artifacts.openHf") : t("artifacts.openGithub");
+        const doiLink = item.doiUrl
+          ? `<a
+                href="${escapeHtml(item.doiUrl)}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="artifact-link"
+                title="${escapeHtml(item.doi || "")}"
+              >
+                ${escapeHtml(t("artifacts.openDoi"))}
+              </a>`
+          : "";
+
+        return `
           <tr>
             <td><span class="mono-label">${escapeHtml(item.id)}</span></td>
             <td><span class="artifact-name">${escapeHtml(item.name)}</span></td>
             <td>${escapeHtml(item.domain[currentLang])}</td>
             <td><span class="mono-label">${escapeHtml(item.license)}</span></td>
             <td>
-              <a
-                href="${escapeHtml(item.url)}"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="artifact-link"
-              >
-                ${escapeHtml(t("artifacts.openGithub"))}
-              </a>
+              <div class="artifact-links">
+                <a
+                  href="${escapeHtml(item.url)}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="artifact-link"
+                >
+                  ${escapeHtml(primaryLabel)}
+                </a>
+                ${doiLink}
+              </div>
             </td>
           </tr>
-        `
-      )
+        `;
+      })
       .join("");
   }
 
@@ -598,13 +627,20 @@
     });
   }
 
+  if (reducedMotionQuery && typeof reducedMotionQuery.addEventListener === "function") {
+    reducedMotionQuery.addEventListener("change", (event) => {
+      prefersReducedMotion = event.matches;
+      updateMotifSvg();
+    });
+  }
+
   window.addEventListener(
     "scroll",
     () => {
       if (siteHeader) {
         siteHeader.classList.toggle("is-scrolled", window.scrollY > 12);
       }
-      if (!rafScheduled) {
+      if (!prefersReducedMotion && !rafScheduled) {
         rafScheduled = true;
         window.requestAnimationFrame(() => {
           updateMotifSvg();
