@@ -869,8 +869,7 @@ window.DISENTANGLE_DATA = {
         en: "733 units (259 stems; Mata Books I–III & V, MC1790, Tessmann), 638 gold segmentations & OOD benchmark"
       },
       license: "CC BY 4.0",
-      sourceType: "hf",
-      url: "https://huggingface.co/datasets/makitty/cholon-nlp-legacy"
+      url: "https://github.com/Disentangle-Lab/cholon-nlp-legacy"
     }
   ],
 
