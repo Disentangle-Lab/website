@@ -36,7 +36,7 @@ window.DISENTANGLE_DATA = {
       "hero.meta1Label": "Corpus & Alcance",
       "hero.meta1Value": "619 khipus (OKR/KFG) · Quechua · Puquina · Egipcio Antiguo",
       "hero.meta2Label": "Archivo",
-      "hero.meta2Value": "2 arXiv preprints · 8 DOIs en Zenodo",
+      "hero.meta2Value": "2 arXiv preprints · 9 DOIs en Zenodo",
       "hero.meta3Label": "Práctica",
       "hero.meta3Value": "Complementaria al ML en industria",
 
@@ -97,7 +97,7 @@ window.DISENTANGLE_DATA = {
       "artifacts.index": "04 — REPOSITORIOS",
       "artifacts.marginTag": "CÓDIGO & LICENCIAS",
       "artifacts.marginNote":
-        "Los 8 repositorios de investigación en github.com/Disentangle-Lab cuentan con licencia MIT y DOI en Zenodo.",
+        "Los 9 repositorios de investigación en github.com/Disentangle-Lab cuentan con licencia abierta y DOI en Zenodo.",
       "artifacts.title": "Repositorios, licencias y exploradores",
       "artifacts.lead":
         "Código fuente abierto, paquetes instalables y visores interactivos publicados en GitHub Pages.",
@@ -155,7 +155,7 @@ window.DISENTANGLE_DATA = {
       "hero.meta1Label": "Corpora & Scope",
       "hero.meta1Value": "619 khipus (OKR/KFG) · Quechua · Puquina · Earlier Egyptian",
       "hero.meta2Label": "Archive",
-      "hero.meta2Value": "2 arXiv preprints · 8 Zenodo DOIs",
+      "hero.meta2Value": "2 arXiv preprints · 9 Zenodo DOIs",
       "hero.meta3Label": "Practice",
       "hero.meta3Value": "Complementary to industry ML work",
 
@@ -216,7 +216,7 @@ window.DISENTANGLE_DATA = {
       "artifacts.index": "04 — REPOSITORIES",
       "artifacts.marginTag": "CODE & LICENSES",
       "artifacts.marginNote":
-        "All 8 research repositories under github.com/Disentangle-Lab ship with MIT licenses and Zenodo DOIs.",
+        "All 9 research repositories under github.com/Disentangle-Lab ship with open licenses and Zenodo DOIs.",
       "artifacts.title": "Repositories, licenses & explorers",
       "artifacts.lead":
         "Open-source codebases, pip-installable segmenters, and interactive browsers deployed via GitHub Pages.",
@@ -436,23 +436,23 @@ window.DISENTANGLE_DATA = {
       year: "2026",
       category: "low-resource",
       kind: {
-        es: "Dataset & Pipeline · Hugging Face + GitHub",
-        en: "Dataset & Pipeline · Hugging Face + GitHub"
+        es: "Dataset & Pipeline · Zenodo DOI + Hugging Face",
+        en: "Dataset & Pipeline · Zenodo DOI + Hugging Face"
       },
       title: {
         es: "Puquina NLP Legacy: Corpus diplomático 1607, IGT Leipzig, lexicón de 334 raíces e inferencia con KV Caching para el Puquina (puq)",
         en: "Puquina NLP Legacy: 1607 Diplomatic Corpus, Leipzig IGT, 334-Root Lexicon & Persistent KV-Caching Inference for Puquina (puq)"
       },
       venue: {
-        es: "Hugging Face: makitty/puquina-nlp-legacy · GitHub v0.1.0",
-        en: "Hugging Face: makitty/puquina-nlp-legacy · GitHub v0.1.0"
+        es: "Zenodo DOI: 10.5281/zenodo.24769368 · Hugging Face: makitty/puquina-nlp-legacy",
+        en: "Zenodo DOI: 10.5281/zenodo.24769368 · Hugging Face: makitty/puquina-nlp-legacy"
       },
       abstract: {
         es: "Reúne 318 bloques diplomáticos a 300 DPI del Rituale de Oré (1607, BNP) auditados léxicamente contra 334 raíces y 90 ejemplos IGT de Emlen et al. (2023), splits sin fuga por unidad litúrgica y un motor de KV Caching persistente (100% cache hit en 26.2K tokens, 2.2× más rápido).",
         en: "Combines 318 lexicon-audited 300 DPI diplomatic blocks from Oré's Rituale (1607, BNP), 334 lexical roots and 90 Leipzig IGT records from Emlen et al. (2023), leakage-free liturgical-unit splits, and a persistent KV-Caching grammar engine (100% cache hit on 26.2K tokens, 2.2× speedup)."
       },
-      url: "https://huggingface.co/datasets/makitty/puquina-nlp-legacy",
-      bibtex: `@dataset{contreras2026puquina,\n  title  = {Puquina NLP Legacy: Open Diplomatic 1607, Leipzig IGT, and Lexicon Resources with Persistent KV-Caching for Puquina (puq)},\n  author = {Contreras, Maria},\n  year   = {2026},\n  url    = {https://huggingface.co/datasets/makitty/puquina-nlp-legacy},\n  note   = {Disentangle Lab}\n}`
+      url: "https://doi.org/10.5281/zenodo.24769368",
+      bibtex: `@dataset{contreras2026puquina,\n  title  = {Puquina NLP Legacy: Open Diplomatic 1607, Leipzig IGT, and Lexicon Resources with Persistent KV-Caching for Puquina (puq)},\n  author = {Contreras, Maria},\n  year   = {2026},\n  doi    = {10.5281/zenodo.24769368},\n  url    = {https://huggingface.co/datasets/makitty/puquina-nlp-legacy},\n  note   = {Disentangle Lab}\n}`
     },
     {
       id: "arxiv-2607-00185",
@@ -714,8 +714,8 @@ window.DISENTANGLE_DATA = {
         en: "03 / Permanent Artifacts"
       },
       description: {
-        es: "Preprints abiertos en arXiv, 8 DOIs archivados en Zenodo, paquetes instalables y exploradores interactivos bajo licencia MIT.",
-        en: "Open arXiv preprints, 8 archived Zenodo DOIs, pip-installable packages, and interactive browsers shipped under MIT licenses."
+        es: "Preprints abiertos en arXiv, 9 DOIs archivados en Zenodo, paquetes instalables y exploradores interactivos con licencias abiertas.",
+        en: "Open arXiv preprints, 9 archived Zenodo DOIs, pip-installable packages, and interactive browsers shipped under open licenses."
       }
     }
   ]
