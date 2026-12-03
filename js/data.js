@@ -264,12 +264,12 @@ window.DISENTANGLE_DATA = {
         en: "CLDF + SQLite Release, Multi-Source Historical Normalization, Leipzig IGT & Puquina ↔ Mochica Parallel Bridge (omc / moch1259)"
       },
       summary: {
-        es: "Normalizador histórico v0.3.0 (Carrera 1644, Middendorf 1892, Brüning, Oré 1607; grafías <cɥ>, <tzh>, <æ/œ>, <ů/ä>), transcripción diplomática directa de 37 cláusulas de las 5 oraciones de Carrera (1644, BNP: Per signum Crucis, Padre Nuestro, Ave María, Credo, Salve Regina), 590 atestaciones → 521 lexemas (463 conceptos), 210 Leipzig IGT (158 alineados 1:1) y puente paralelo de 5 lenguas andinas con puquina-nlp-legacy.",
-        en: "Multi-source historical normalizer v0.3.0 (Carrera 1644, Middendorf 1892, Brüning, Oré 1607; <cɥ>, <tzh>, <æ/œ>, <ů/ä>), strict diplomatic transcription of 37 clauses across all 5 prayers in Carrera (1644, BNP: Per signum Crucis, Pater Noster, Ave Maria, Credo, Salve Regina), 590 attestations → 521 lexemes (463 concepts), 210 Leipzig IGT (158 exact 1:1 aligned), and a 5-language Andean parallel bridge with puquina-nlp-legacy."
+        es: "Transcripción diplomática VLM de 38 páginas de Carrera (1644, BNP: 359 bloques P./R., 4,640 tokens) + 37 cláusulas de las 5 oraciones + 590 atestaciones → 521 lexemas (463 conceptos) y 210 Leipzig IGT. En el benchmark morfológico sobre 361 palabras gold, PRPE-Mochica supera a Morfessor 2.0 no supervisado en +13.02 pp de MorphAcc (61.77% vs. 48.75%) y +0.1354 F1 (0.5146 vs. 0.3792).",
+        en: "Diplomatic VLM transcription of 38 Carrera (1644, BNP) pages (359 P./R. blocks, 4,640 tokens) + 37 prayer clauses + 590 attestations → 521 lexemes (463 concepts) and 210 Leipzig IGT records. On 361 gold IGT words, rule-based PRPE-Mochica outperforms unsupervised Morfessor 2.0 by +13.02 pp MorphAcc (61.77% vs. 48.75%) and +0.1354 F1 (0.5146 vs. 0.3792)."
       },
       decision: {
-        es: "Publicado como paquete CLDF validado + SQLite + dataset de 3 configuraciones en Hugging Face (makitty/mochica-nlp-legacy), DOI permanente en Zenodo (10.5281/zenodo.24770362) y prefijo KV-Cache determinista de 13.9K tokens (7 pruebas en pytest).",
-        en: "Published as a validated CLDF + SQLite package, 3-config Hugging Face dataset (makitty/mochica-nlp-legacy), permanent Zenodo DOI (10.5281/zenodo.24770362), and deterministic 13.9K-token KV-Cache prefix (7 pytest checks)."
+        es: "Publicado v0.4.0 como paquete CLDF + SQLite (576 entradas de corpus), dataset de 4 configuraciones en Hugging Face (makitty/mochica-nlp-legacy, incl. diplomatic_1644) y DOI en Zenodo (10.5281/zenodo.24770362).",
+        en: "Published v0.4.0 as a validated CLDF + SQLite package (576 corpus entries), 4-config Hugging Face dataset (makitty/mochica-nlp-legacy, incl. diplomatic_1644), and Zenodo DOI (10.5281/zenodo.24770362)."
       }
     },
     {
@@ -466,8 +466,8 @@ window.DISENTANGLE_DATA = {
         en: "Zenodo DOI: 10.5281/zenodo.24770362 · Hugging Face: makitty/mochica-nlp-legacy"
       },
       abstract: {
-        es: "Unifica 590 atestaciones históricas en 521 lexemas canónicos CLDF + SQLite (463 conceptos), 37 cláusulas diplomáticas de las 5 oraciones de Carrera (1644, BNP), 210 ejemplos Leipzig IGT (158 alineados 1:1), un puente paralelo de 5 lenguas andinas con puquina-nlp-legacy y un motor KV-Cache determinista de 13.9K tokens.",
-        en: "Unifies 590 historical attestations into 521 canonical CLDF + SQLite lexemes (463 concepts), 37 strict diplomatic clauses from all 5 prayers in Carrera (1644, BNP), 210 Leipzig IGT examples (158 exact 1:1 aligned), a 5-language Andean parallel bridge with puquina-nlp-legacy, and a deterministic 13.9K-token KV-Cache engine."
+        es: "Unifica 359 bloques diplomáticos P./R. (4,640 tokens) y 37 cláusulas de oraciones de Carrera (1644, BNP), 590 atestaciones → 521 lexemas CLDF + SQLite, 210 Leipzig IGT, puente paralelo Puquina ↔ Mochica y benchmark morfológico donde PRPE-Mochica supera a Morfessor 2.0 (61.77% vs. 48.75% MorphAcc; 0.5146 vs. 0.3792 F1).",
+        en: "Unifies 359 diplomatic P./R. blocks (4,640 tokens) and 37 prayer clauses from Carrera (1644, BNP), 590 attestations → 521 CLDF + SQLite lexemes, 210 Leipzig IGT records, a Puquina ↔ Mochica parallel bridge, and a morphological benchmark where PRPE-Mochica beats Morfessor 2.0 (61.77% vs. 48.75% MorphAcc; 0.5146 vs. 0.3792 F1)."
       },
       url: "https://doi.org/10.5281/zenodo.24770362",
       bibtex: `@dataset{contreras2026mochica,\n  title  = {Mochica NLP Legacy (omc / moch1259): Multi-Source Historical Corpus, CLDF Release, Puquina-Mochica Parallel Bridge, and KV-Caching Grammar Engine},\n  author = {Contreras, Maria},\n  year   = {2026},\n  doi    = {10.5281/zenodo.24770362},\n  url    = {https://huggingface.co/datasets/makitty/mochica-nlp-legacy},\n  note   = {Disentangle Lab}\n}`
