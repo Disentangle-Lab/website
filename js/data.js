@@ -264,8 +264,8 @@ window.DISENTANGLE_DATA = {
         en: "CLDF + SQLite Release, Multi-Source Historical Normalization, Leipzig IGT & Puquina ↔ Mochica Parallel Bridge (omc / moch1259)"
       },
       summary: {
-        es: "Normalizador histórico v0.2.0 (Carrera 1644, Middendorf 1892, Brüning, Oré 1607; grafías <cɥ>, <tzh>, <æ/œ>, <ů/ä>) + extracción de Eloranta (2019/2020), Chero/Carrera (100 términos anatómicos) y Salas (2008): 590 atestaciones agrupadas en 521 lexemas canónicos (463 conceptos), 210 ejemplos Leipzig IGT (158 alineados 1:1) y puente paralelo de 5 lenguas andinas con puquina-nlp-legacy.",
-        en: "Multi-source historical normalizer v0.2.0 (Carrera 1644, Middendorf 1892, Brüning, Oré 1607; <cɥ>, <tzh>, <æ/œ>, <ů/ä>) combining Eloranta (2019/2020), Chero/Carrera (100 body-part terms), and Salas (2008): 590 attestations resolved into 521 canonical lexemes (463 concepts), 210 Leipzig IGT examples (158 exact 1:1 aligned), and a 5-language Andean parallel bridge with puquina-nlp-legacy."
+        es: "Normalizador histórico v0.3.0 (Carrera 1644, Middendorf 1892, Brüning, Oré 1607; grafías <cɥ>, <tzh>, <æ/œ>, <ů/ä>), transcripción diplomática directa de 37 cláusulas de las 5 oraciones de Carrera (1644, BNP: Per signum Crucis, Padre Nuestro, Ave María, Credo, Salve Regina), 590 atestaciones → 521 lexemas (463 conceptos), 210 Leipzig IGT (158 alineados 1:1) y puente paralelo de 5 lenguas andinas con puquina-nlp-legacy.",
+        en: "Multi-source historical normalizer v0.3.0 (Carrera 1644, Middendorf 1892, Brüning, Oré 1607; <cɥ>, <tzh>, <æ/œ>, <ů/ä>), strict diplomatic transcription of 37 clauses across all 5 prayers in Carrera (1644, BNP: Per signum Crucis, Pater Noster, Ave Maria, Credo, Salve Regina), 590 attestations → 521 lexemes (463 concepts), 210 Leipzig IGT (158 exact 1:1 aligned), and a 5-language Andean parallel bridge with puquina-nlp-legacy."
       },
       decision: {
         es: "Publicado como paquete CLDF validado + SQLite + dataset de 3 configuraciones en Hugging Face (makitty/mochica-nlp-legacy), DOI permanente en Zenodo (10.5281/zenodo.24770362) y prefijo KV-Cache determinista de 13.9K tokens (7 pruebas en pytest).",
@@ -466,8 +466,8 @@ window.DISENTANGLE_DATA = {
         en: "Zenodo DOI: 10.5281/zenodo.24770362 · Hugging Face: makitty/mochica-nlp-legacy"
       },
       abstract: {
-        es: "Unifica 590 atestaciones históricas (Carrera 1644, Middendorf 1892, Brüning, Oré 1607, Eloranta 2019/2020, Salas 2008) en 521 lexemas canónicos CLDF + SQLite (463 conceptos), 210 ejemplos Leipzig IGT (158 alineados 1:1), un puente paralelo de 5 lenguas andinas con puquina-nlp-legacy y un motor KV-Cache determinista de 13.9K tokens.",
-        en: "Unifies 590 historical attestations (Carrera 1644, Middendorf 1892, Brüning, Oré 1607, Eloranta 2019/2020, Salas 2008) into 521 canonical CLDF + SQLite lexemes (463 concepts), 210 Leipzig IGT examples (158 exact 1:1 aligned), a 5-language Andean parallel bridge with puquina-nlp-legacy, and a deterministic 13.9K-token KV-Cache engine."
+        es: "Unifica 590 atestaciones históricas en 521 lexemas canónicos CLDF + SQLite (463 conceptos), 37 cláusulas diplomáticas de las 5 oraciones de Carrera (1644, BNP), 210 ejemplos Leipzig IGT (158 alineados 1:1), un puente paralelo de 5 lenguas andinas con puquina-nlp-legacy y un motor KV-Cache determinista de 13.9K tokens.",
+        en: "Unifies 590 historical attestations into 521 canonical CLDF + SQLite lexemes (463 concepts), 37 strict diplomatic clauses from all 5 prayers in Carrera (1644, BNP), 210 Leipzig IGT examples (158 exact 1:1 aligned), a 5-language Andean parallel bridge with puquina-nlp-legacy, and a deterministic 13.9K-token KV-Cache engine."
       },
       url: "https://doi.org/10.5281/zenodo.24770362",
       bibtex: `@dataset{contreras2026mochica,\n  title  = {Mochica NLP Legacy (omc / moch1259): Multi-Source Historical Corpus, CLDF Release, Puquina-Mochica Parallel Bridge, and KV-Caching Grammar Engine},\n  author = {Contreras, Maria},\n  year   = {2026},\n  doi    = {10.5281/zenodo.24770362},\n  url    = {https://huggingface.co/datasets/makitty/mochica-nlp-legacy},\n  note   = {Disentangle Lab}\n}`
