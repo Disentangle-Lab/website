@@ -34,9 +34,9 @@ window.DISENTANGLE_DATA = {
         "Disentangle Lab investiga gramáticas estadísticas, grafos estructurales y modelos lingüísticos de bajos recursos mediante controles pareados, auditorías de datos y pre-registro abierto — complementando la ingeniería de ML aplicada en industria.",
       "hero.ctaPrimary": "Bitácora de experimentos",
       "hero.meta1Label": "Corpus & Alcance",
-      "hero.meta1Value": "619 khipus (OKR/KFG) · Quechua · Puquina · Egipcio Antiguo",
+      "hero.meta1Value": "619 khipus (OKR/KFG) · Quechua · Puquina · Mochica · Egipcio Antiguo",
       "hero.meta2Label": "Archivo",
-      "hero.meta2Value": "2 arXiv preprints · 9 DOIs en Zenodo",
+      "hero.meta2Value": "2 arXiv preprints · 10 DOIs en Zenodo",
       "hero.meta3Label": "Práctica",
       "hero.meta3Value": "Complementaria al ML en industria",
 
@@ -97,7 +97,7 @@ window.DISENTANGLE_DATA = {
       "artifacts.index": "04 — REPOSITORIOS",
       "artifacts.marginTag": "CÓDIGO & LICENCIAS",
       "artifacts.marginNote":
-        "Los 9 repositorios de investigación en github.com/Disentangle-Lab cuentan con licencia abierta y DOI en Zenodo.",
+        "Los 10 repositorios de investigación en github.com/Disentangle-Lab cuentan con licencia abierta y DOI en Zenodo.",
       "artifacts.title": "Repositorios, licencias y exploradores",
       "artifacts.lead":
         "Código fuente abierto, paquetes instalables y visores interactivos publicados en GitHub Pages.",
@@ -153,9 +153,9 @@ window.DISENTANGLE_DATA = {
         "Disentangle Lab investigates statistical grammars, structural graphs, and low-resource language models through paired controls, forensic data audits, and open pre-registration — designed as research complementary to industry ML engineering.",
       "hero.ctaPrimary": "Open experiment log",
       "hero.meta1Label": "Corpora & Scope",
-      "hero.meta1Value": "619 khipus (OKR/KFG) · Quechua · Puquina · Earlier Egyptian",
+      "hero.meta1Value": "619 khipus (OKR/KFG) · Quechua · Puquina · Mochica · Earlier Egyptian",
       "hero.meta2Label": "Archive",
-      "hero.meta2Value": "2 arXiv preprints · 9 Zenodo DOIs",
+      "hero.meta2Value": "2 arXiv preprints · 10 Zenodo DOIs",
       "hero.meta3Label": "Practice",
       "hero.meta3Value": "Complementary to industry ML work",
 
@@ -216,7 +216,7 @@ window.DISENTANGLE_DATA = {
       "artifacts.index": "04 — REPOSITORIES",
       "artifacts.marginTag": "CODE & LICENSES",
       "artifacts.marginNote":
-        "All 9 research repositories under github.com/Disentangle-Lab ship with open licenses and Zenodo DOIs.",
+        "All 10 research repositories under github.com/Disentangle-Lab ship with open licenses and Zenodo DOIs.",
       "artifacts.title": "Repositories, licenses & explorers",
       "artifacts.lead":
         "Open-source codebases, pip-installable segmenters, and interactive browsers deployed via GitHub Pages.",
@@ -254,6 +254,24 @@ window.DISENTANGLE_DATA = {
 
   /* Real experiment log entries extracted directly from Disentangle-Lab repos */
   experiments: [
+    {
+      id: "EXP-008",
+      date: "2026-12",
+      status: "replicated",
+      repoUrl: "https://github.com/Disentangle-Lab/mochica-nlp-legacy",
+      title: {
+        es: "Base CLDF + SQLite, normalización ortográfica multi-fuente, IGT Leipzig y puente paralelo Puquina ↔ Mochica (omc / moch1259)",
+        en: "CLDF + SQLite Release, Multi-Source Historical Normalization, Leipzig IGT & Puquina ↔ Mochica Parallel Bridge (omc / moch1259)"
+      },
+      summary: {
+        es: "Normalizador histórico v0.2.0 (Carrera 1644, Middendorf 1892, Brüning, Oré 1607) + extractor horizontal sobre 535 páginas de Eloranta-Barrera (2020): 468 atestaciones agrupadas por resolución léxica en 403 lexemas canónicos (344 conceptos), 187 ejemplos Leipzig IGT (135 alineados 1:1) y puente paralelo de 5 lenguas andinas con puquina-nlp-legacy.",
+        en: "Multi-source historical normalizer v0.2.0 (Carrera 1644, Middendorf 1892, Brüning, Oré 1607) paired with a bounding-box extractor over 535 pages of Eloranta-Barrera (2020): 468 attestations resolved into 403 canonical lexemes (344 concepts), 187 Leipzig IGT examples (135 exact 1:1 aligned), and a 5-language Andean parallel bridge with puquina-nlp-legacy."
+      },
+      decision: {
+        es: "Publicado como paquete CLDF validado + SQLite + dataset de 3 configuraciones en Hugging Face (makitty/mochica-nlp-legacy), DOI permanente en Zenodo (10.5281/zenodo.24770362) y prefijo KV-Cache determinista de 12.2K tokens (7 pruebas en pytest).",
+        en: "Published as a validated CLDF + SQLite package, 3-config Hugging Face dataset (makitty/mochica-nlp-legacy), permanent Zenodo DOI (10.5281/zenodo.24770362), and deterministic 12.2K-token KV-Cache prefix (7 pytest checks)."
+      }
+    },
     {
       id: "EXP-007",
       date: "2026-12",
@@ -405,12 +423,12 @@ window.DISENTANGLE_DATA = {
         en: "Low-Resource & Ancient Languages"
       },
       description: {
-        es: "Evaluación morfológica y multimodal en Quechua Sureño (QuechuaTok, PRPE MorphAcc 83.33%), digitalización diplomática 1607 + KV Caching en Puquina (puquina-nlp-legacy) y Egipcio Antiguo en TLA v18-premium (HieroTok, 10 semillas).",
-        en: "Morphological and multimodal evaluation in Southern Quechua (QuechuaTok, PRPE MorphAcc 83.33%), 1607 diplomatic digitization + persistent KV Caching for Puquina (puquina-nlp-legacy), and Earlier Egyptian on TLA v18-premium (HieroTok, 10 seeds)."
+        es: "Evaluación morfológica y multimodal en Quechua Sureño (QuechuaTok, PRPE MorphAcc 83.33%), digitalización diplomática 1607 + KV Caching en Puquina (puquina-nlp-legacy), base CLDF/IGT y puente paralelo en Mochica (mochica-nlp-legacy) y Egipcio Antiguo en TLA v18-premium (HieroTok, 10 semillas).",
+        en: "Morphological and multimodal evaluation in Southern Quechua (QuechuaTok, PRPE MorphAcc 83.33%), 1607 diplomatic digitization + persistent KV Caching for Puquina (puquina-nlp-legacy), CLDF/IGT & parallel bridge for Mochica (mochica-nlp-legacy), and Earlier Egyptian on TLA v18-premium (HieroTok, 10 seeds)."
       },
       tags: {
-        es: ["Quechua", "Puquina", "Egipcio Antiguo", "PRPE", "IGT"],
-        en: ["Quechua", "Puquina", "Earlier Egyptian", "PRPE", "IGT"]
+        es: ["Quechua", "Puquina", "Mochica", "Egipcio Antiguo", "CLDF", "IGT"],
+        en: ["Quechua", "Puquina", "Mochica", "Earlier Egyptian", "CLDF", "IGT"]
       }
     },
     {
@@ -431,6 +449,29 @@ window.DISENTANGLE_DATA = {
   ],
 
   publications: [
+    {
+      id: "mochica-nlp-legacy",
+      year: "2026",
+      category: "low-resource",
+      kind: {
+        es: "Dataset CLDF & Pipeline · Zenodo DOI + Hugging Face",
+        en: "CLDF Dataset & Pipeline · Zenodo DOI + Hugging Face"
+      },
+      title: {
+        es: "Mochica NLP Legacy: Base CLDF + SQLite, normalización multi-fuente, IGT Leipzig y puente paralelo Puquina ↔ Mochica (omc / moch1259)",
+        en: "Mochica NLP Legacy: CLDF + SQLite Lexicon, Multi-Source Normalization, Leipzig IGT & Puquina ↔ Mochica Parallel Bridge (omc / moch1259)"
+      },
+      venue: {
+        es: "Zenodo DOI: 10.5281/zenodo.24770362 · Hugging Face: makitty/mochica-nlp-legacy",
+        en: "Zenodo DOI: 10.5281/zenodo.24770362 · Hugging Face: makitty/mochica-nlp-legacy"
+      },
+      abstract: {
+        es: "Unifica 468 atestaciones históricas (Carrera 1644, Middendorf 1892, Brüning, Oré 1607, Eloranta 2020) en 403 lexemas canónicos CLDF + SQLite, 187 ejemplos Leipzig IGT (135 alineados 1:1), un puente paralelo de 5 lenguas andinas con puquina-nlp-legacy y un motor KV-Cache determinista de 12.2K tokens.",
+        en: "Unifies 468 historical attestations (Carrera 1644, Middendorf 1892, Brüning, Oré 1607, Eloranta 2020) into 403 canonical CLDF + SQLite lexemes, 187 Leipzig IGT examples (135 exact 1:1 aligned), a 5-language Andean parallel bridge with puquina-nlp-legacy, and a deterministic 12.2K-token KV-Cache engine."
+      },
+      url: "https://doi.org/10.5281/zenodo.24770362",
+      bibtex: `@dataset{contreras2026mochica,\n  title  = {Mochica NLP Legacy (omc / moch1259): Multi-Source Historical Corpus, CLDF Release, Puquina-Mochica Parallel Bridge, and KV-Caching Grammar Engine},\n  author = {Contreras, Maria},\n  year   = {2026},\n  doi    = {10.5281/zenodo.24770362},\n  url    = {https://huggingface.co/datasets/makitty/mochica-nlp-legacy},\n  note   = {Disentangle Lab}\n}`
+    },
     {
       id: "puquina-nlp-legacy",
       year: "2026",
@@ -684,6 +725,16 @@ window.DISENTANGLE_DATA = {
       },
       license: "CC BY-SA 4.0",
       url: "https://github.com/Disentangle-Lab/puquina-nlp-legacy"
+    },
+    {
+      id: "DL-10",
+      name: "mochica-nlp-legacy",
+      domain: {
+        es: "Base CLDF + SQLite (403 lexemas), 187 IGT Leipzig, puente Puquina ↔ Mochica y KV-Cache",
+        en: "CLDF + SQLite lexicon (403 lexemes), 187 Leipzig IGT, Puquina ↔ Mochica bridge & KV-Cache"
+      },
+      license: "CC BY-SA 4.0",
+      url: "https://github.com/Disentangle-Lab/mochica-nlp-legacy"
     }
   ],
 
@@ -714,8 +765,8 @@ window.DISENTANGLE_DATA = {
         en: "03 / Permanent Artifacts"
       },
       description: {
-        es: "Preprints abiertos en arXiv, 9 DOIs archivados en Zenodo, paquetes instalables y exploradores interactivos con licencias abiertas.",
-        en: "Open arXiv preprints, 9 archived Zenodo DOIs, pip-installable packages, and interactive browsers shipped under open licenses."
+        es: "Preprints abiertos en arXiv, 10 DOIs archivados en Zenodo, paquetes instalables y exploradores interactivos con licencias abiertas.",
+        en: "Open arXiv preprints, 10 archived Zenodo DOIs, pip-installable packages, and interactive browsers shipped under open licenses."
       }
     }
   ]
