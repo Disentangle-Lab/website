@@ -295,12 +295,12 @@ window.DISENTANGLE_DATA = {
         en: "Traceable Historical Corpus, Versioned Orthography (v1.0.0), Gold Morphological Segmentation & Tokenization Benchmark for Cholón / Seeptsá (cht / chol1284)"
       },
       summary: {
-        es: "Transcripción 100% verificada visualmente de 597 unidades (522 de Pedro de la Mata 1748 [1772] Libros I–II y V, 43 del Plan de Martínez Compañón c. 1790, 32 de Tessmann 1930 corrigiendo 12 errores de OCR) con 525 palabras gold (421 polimorfémicas, fertilidad gold 2.15). En 5-fold CV agrupado por raíz (cero fuga), el segmentador basado en reglas (Mata 1748) alcanza 0.8730 MBA-F1 (76.8% exact match, 1.05× fertilidad), casi duplicando a Unigram-128 (0.4993) y BPE-512 (0.4615).",
-        en: "100% visually verified transcription of 597 units (522 from Pedro de la Mata 1748 [1772] Books I–II & V, 43 from Martínez Compañón c. 1790, 32 from Tessmann 1930 fixing 12 ABBYY OCR errors) yielding 525 gold words (421 polymorphemic, gold fertility 2.15). Under stem-grouped 5-fold CV (zero leakage), the Mata-1748 rule-based segmenter reaches 0.8730 MBA-F1 (76.8% exact match, 1.05× fertility), nearly doubling Unigram-128 (0.4993) and BPE-512 (0.4615)."
+        es: "Transcripción 100% verificada visualmente de 733 unidades en 259 raíces únicas (658 de Pedro de la Mata 1748 [1772] Libros I–III y V incl. verbos activos/causativos, 43 de Martínez Compañón c. 1790 y 32 de Tessmann 1930 corrigiendo 12 errores de OCR), separando glosas atestiguadas vs. análisis (gloss_status) y 638 palabras gold (175 raíces). En evaluación no circular fuera de dominio (OOD, n=68 en MC1790 + Tessmann), el segmentador por reglas (0.4638 MBA-F1, 55.9% exact, 1.23× fert.) casi duplica a Unigram-512 (0.2367) y BPE-512 (0.2312); en 5-fold CV agrupado por raíz (media ± DE): 0.8472 ± 0.0565 vs. Unigram-256 0.4882 ± 0.1289.",
+        en: "100% visually verified transcription of 733 units across 259 unique stems (658 from Pedro de la Mata 1748 [1772] Books I–III & V incl. active/causative verbs, 43 from Martínez Compañón c. 1790, 32 from Tessmann 1930 fixing 12 OCR errors), separating attested vs. analytical glosses (gloss_status) and 638 gold words (175 stems). On non-circular Out-of-Domain evaluation (MC1790 + Tessmann, n=68), the rule-based segmenter (0.4638 MBA-F1, 55.9% exact, 1.23× fert.) nearly doubles Unigram-512 (0.2367) and BPE-512 (0.2312); on stem-grouped 5-fold CV (mean ± SD): 0.8472 ± 0.0565 vs. Unigram-256 0.4882 ± 0.1289."
       },
       decision: {
-        es: "Publicado v0.1 → v0.2 como dataset abierto en Hugging Face (makitty/cholon-nlp-legacy, 2 configuraciones Parquet + Datasheet + reglas ortográficas v1.0.0) bajo licencia CC BY 4.0 (fuentes pre-1900 en dominio público).",
-        en: "Published v0.1 → v0.2 as an open 2-config Parquet Hugging Face dataset (makitty/cholon-nlp-legacy) with Gebru et al. Datasheet and versioned v1.0.0 orthography rules under CC BY 4.0 (pre-1900 sources in the Public Domain)."
+        es: "Publicado v0.3.0 en Hugging Face (makitty/cholon-nlp-legacy, 2 configuraciones Parquet + Datasheet + reglas ortográficas v1.0.0) reportando explícitamente raíces únicas, varianza entre folds y benchmark OOD sin circularidad.",
+        en: "Published v0.3.0 on Hugging Face (makitty/cholon-nlp-legacy, 2-config Parquet + Datasheet + v1.0.0 orthography rules) explicitly reporting unique stems, fold-to-fold SD, and non-circular OOD benchmarks."
       }
     },
     {
@@ -503,23 +503,23 @@ window.DISENTANGLE_DATA = {
       year: "2026",
       category: "low-resource",
       kind: {
-        es: "Dataset y benchmark · Hugging Face (v0.2)",
-        en: "Dataset & Benchmark · Hugging Face (v0.2)"
+        es: "Dataset y benchmark · Hugging Face (v0.3.0)",
+        en: "Dataset & Benchmark · Hugging Face (v0.3.0)"
       },
       title: {
-        es: "Cholón / Seeptsá NLP Legacy: Base histórica trazable, ortografía versionada (v1.0.0), 525 segmentaciones morfológicas gold y baselines de tokenización (cht / chol1284)",
-        en: "Cholón / Seeptsá NLP Legacy: Traceable Historical Database, Versioned Orthography (v1.0.0), 525 Gold Morphological Segmentations & Tokenization Baselines (cht / chol1284)"
+        es: "Cholón / Seeptsá NLP Legacy: Base histórica trazable, ortografía versionada (v1.0.0), 638 segmentaciones morfológicas gold y benchmark OOD (cht / chol1284)",
+        en: "Cholón / Seeptsá NLP Legacy: Traceable Historical Database, Versioned Orthography (v1.0.0), 638 Gold Morphological Segmentations & Non-Circular OOD Benchmark (cht / chol1284)"
       },
       venue: {
         es: "Hugging Face: makitty/cholon-nlp-legacy · Datasheet + CC BY 4.0",
         en: "Hugging Face: makitty/cholon-nlp-legacy · Datasheet + CC BY 4.0"
       },
       abstract: {
-        es: "Reúne 597 unidades 100% verificadas visualmente de Pedro de la Mata (1748 [1772], Libros I–II y V), Martínez Compañón (c. 1790) y Tessmann (1930) conservando texto crudo y normalizado por separado, 525 palabras gold (421 polimorfémicas) y evaluación 5-fold CV agrupada por raíz donde CholonRuleSeg (0.8730 MBA-F1, 1.05× fertilidad) duplica a BPE y Unigram.",
-        en: "Compiles 597 100%-visually-verified units from Pedro de la Mata (1748 [1772], Books I–II & V), Martínez Compañón (c. 1790), and Tessmann (1930) preserving diplomatic and normalized forms separately, 525 gold words (421 polymorphemic), and stem-grouped 5-fold CV baselines where CholonRuleSeg (0.8730 MBA-F1, 1.05× fertility) nearly doubles BPE and Unigram."
+        es: "Reúne 733 unidades verificadas visualmente (259 raíces únicas) de Pedro de la Mata (1748 [1772], Libros I–III y V), Martínez Compañón (c. 1790) y Tessmann (1930) separando texto crudo/normalizado y glosas atestiguadas/análisis, con 638 palabras gold, 5-fold CV (media ± DE) y benchmark OOD sin circularidad (0.4638 vs. 0.2367 MBA-F1).",
+        en: "Compiles 733 visually verified units (259 unique stems) from Pedro de la Mata (1748 [1772], Books I–III & V), Martínez Compañón (c. 1790), and Tessmann (1930) separating diplomatic/normalized text and attested/analytical glosses, with 638 gold words, 5-fold CV (mean ± SD), and a non-circular OOD benchmark (0.4638 vs. 0.2367 MBA-F1)."
       },
       url: "https://huggingface.co/datasets/makitty/cholon-nlp-legacy",
-      bibtex: `@dataset{contreras2026cholon,\n  title  = {Cholón / Seeptsá NLP Legacy Corpus (cht / chol1284): Traceable Historical Database, Versioned Orthography, Gold Morphological Segmentation, and Tokenization Baselines (v0.2)},\n  author = {Contreras, Maria},\n  year   = {2026},\n  url    = {https://huggingface.co/datasets/makitty/cholon-nlp-legacy},\n  note   = {Disentangle Lab}\n}`
+      bibtex: `@dataset{contreras2026cholon,\n  title  = {Cholón / Seeptsá NLP Legacy Corpus (cht / chol1284): Traceable Historical Database, Versioned Orthography, Gold Morphological Segmentation, and Non-Circular OOD Tokenization Baselines (v0.3.0)},\n  author = {Contreras, Maria},\n  year   = {2026},\n  url    = {https://huggingface.co/datasets/makitty/cholon-nlp-legacy},\n  note   = {Disentangle Lab}\n}`
     },
     {
       id: "mochica-nlp-legacy",
@@ -865,8 +865,8 @@ window.DISENTANGLE_DATA = {
       id: "DL-11",
       name: "cholon-nlp-legacy",
       domain: {
-        es: "597 unidades verificadas (Mata 1748, Martínez Compañón 1790, Tessmann 1930), 525 gold morfológicas y MBA",
-        en: "597 verified units (Mata 1748, Martínez Compañón 1790, Tessmann 1930), 525 gold segmentations & MBA"
+        es: "733 unidades (259 raíces; Mata Libros I–III & V, MC1790, Tessmann), 638 gold morfológicas y benchmark OOD",
+        en: "733 units (259 stems; Mata Books I–III & V, MC1790, Tessmann), 638 gold segmentations & OOD benchmark"
       },
       license: "CC BY 4.0",
       sourceType: "hf",
