@@ -9,7 +9,7 @@ window.DISENTANGLE_DATA = {
     githubOrgUrl: "https://github.com/Disentangle-Lab",
     orcidUrl: "https://orcid.org/0009-0003-0749-4971",
     explorerUrl: "https://disentangle-lab.github.io/khipu-structural-graphs/",
-    contactEmail: "mariacontrerasdsg@gmail.com"
+    contactEmail: "research@disentanglelab.com"
   },
 
   i18n: {
@@ -27,7 +27,7 @@ window.DISENTANGLE_DATA = {
       "hero.badge": "SYS.01 · INVESTIGACIÓN",
       "hero.domainTag": "Grafos estructurales · Khipu · Lenguas de bajo recurso",
       "hero.title": "Desenredando los hilos de la <em>comunicación</em> humana.",
-      "author.line": "Maky — investigadora independiente",
+      "author.line": "Maria Contreras — investigadora independiente",
       "author.bio":
         "Arte, antropología e ingeniería de machine learning aplicadas a sistemas de registro antiguos y lenguas subrepresentadas.",
       "hero.lead":
@@ -121,10 +121,10 @@ window.DISENTANGLE_DATA = {
         "Estudiar dónde fallan los tokenizadores en quechua o egipcio antiguo, o cómo los sesgos de calibración del KV-cache degradan lenguas minorizadas, produce herramientas e intuiciones técnicas que revierten directamente en sistemas de ML más robustos e interpretables.",
 
       "footer.desc":
-        "Investigación independiente liderada por Maky (Maria Contreras) en grafos estructurales, sistemas de registro antiguos y lenguas de bajos recursos.",
+        "Investigación independiente liderada por Maria Contreras en grafos estructurales, sistemas de registro antiguos y lenguas de bajos recursos.",
       "footer.colLinks": "Enlaces verificados",
       "footer.explorer": "Khipu Structural Graph Explorer ↗",
-      "footer.email": "Contacto: mariacontrerasdsg@gmail.com",
+      "footer.email": "Contacto: research@disentanglelab.com",
       "footer.colColophon": "Especificación",
       "footer.licenseText": "Código: MIT · Textos: CC BY 4.0",
       "footer.edition": "Monocromo estricto · Sin rastreadores",
@@ -146,7 +146,7 @@ window.DISENTANGLE_DATA = {
       "hero.badge": "SYS.01 · RESEARCH",
       "hero.domainTag": "Structural Graphs · Khipu · Low-Resource Languages",
       "hero.title": "Untangling the threads of human <em>communication</em>.",
-      "author.line": "Maky — independent researcher",
+      "author.line": "Maria Contreras — independent researcher",
       "author.bio":
         "Art, anthropology, and ML engineering applied to ancient record systems and under-resourced languages.",
       "hero.lead":
@@ -240,10 +240,10 @@ window.DISENTANGLE_DATA = {
         "Testing where subword tokenizers collapse on Quechua or Earlier Egyptian, or how KV-cache calibration bias breaks minoritized languages during decoding, yields concrete engineering insights that feed directly back into more reliable multilingual ML systems.",
 
       "footer.desc":
-        "Independent research led by Maky (Maria Contreras) across structural graphs, ancient record systems, and low-resource languages.",
+        "Independent research led by Maria Contreras across structural graphs, ancient record systems, and low-resource languages.",
       "footer.colLinks": "Verified links",
       "footer.explorer": "Khipu Structural Graph Explorer ↗",
-      "footer.email": "Contact: mariacontrerasdsg@gmail.com",
+      "footer.email": "Contact: research@disentanglelab.com",
       "footer.colColophon": "Specification",
       "footer.licenseText": "Code: MIT · Writing: CC BY 4.0",
       "footer.edition": "Strict monochrome · Zero tracking",

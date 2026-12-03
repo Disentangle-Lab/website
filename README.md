@@ -1,6 +1,6 @@
 # Disentangle Lab — Research Website
 
-Static bilingual (`ES` / `EN`) research website for **Disentangle Lab** (`https://disentanglelab.com`), led by **Maky (Maria Contreras)**, designed with a strict monochrome technical-drawing system (`#FFFFFF`, `#0A0A0A`, and greys with inverted dark mode).
+Static bilingual (`ES` / `EN`) research website for **Disentangle Lab** (`https://disentanglelab.com`), led by **Maria Contreras**, designed with a strict monochrome technical-drawing system (`#FFFFFF`, `#0A0A0A`, and greys with inverted dark mode).
 
 ## Key Features
 
