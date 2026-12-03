@@ -34,7 +34,7 @@ window.DISENTANGLE_DATA = {
         "Disentangle Lab investiga gramáticas estadísticas, grafos estructurales y modelos lingüísticos de bajos recursos mediante controles pareados, auditorías de datos y pre-registro abierto — complementando la ingeniería de ML aplicada en industria.",
       "hero.ctaPrimary": "Bitácora de experimentos",
       "hero.meta1Label": "Corpus & Alcance",
-      "hero.meta1Value": "619 khipus (OKR/KFG) · Quechua · Puquina · Mochica · Egipcio Antiguo",
+      "hero.meta1Value": "619 khipus (OKR/KFG) · Quechua · Puquina · Mochica · Cholón · Egipcio Antiguo",
       "hero.meta2Label": "Archivo",
       "hero.meta2Value": "2 arXiv preprints · 10 DOIs en Zenodo",
       "hero.meta3Label": "Práctica",
@@ -153,7 +153,7 @@ window.DISENTANGLE_DATA = {
         "Disentangle Lab investigates statistical grammars, structural graphs, and low-resource language models through paired controls, forensic data audits, and open pre-registration — designed as research complementary to industry ML engineering.",
       "hero.ctaPrimary": "Open experiment log",
       "hero.meta1Label": "Corpora & Scope",
-      "hero.meta1Value": "619 khipus (OKR/KFG) · Quechua · Puquina · Mochica · Earlier Egyptian",
+      "hero.meta1Value": "619 khipus (OKR/KFG) · Quechua · Puquina · Mochica · Cholón · Earlier Egyptian",
       "hero.meta2Label": "Archive",
       "hero.meta2Value": "2 arXiv preprints · 10 Zenodo DOIs",
       "hero.meta3Label": "Practice",
@@ -254,6 +254,24 @@ window.DISENTANGLE_DATA = {
 
   /* Real experiment log entries extracted directly from Disentangle-Lab repos */
   experiments: [
+    {
+      id: "EXP-009",
+      date: "2026-12",
+      status: "replicated",
+      repoUrl: "https://huggingface.co/datasets/makitty/cholon-nlp-legacy",
+      title: {
+        es: "Corpus trazable, ortografía versionada (v1.0.0), segmentación morfológica gold y benchmark de tokenización en Cholón / Seeptsá (cht / chol1284)",
+        en: "Traceable Historical Corpus, Versioned Orthography (v1.0.0), Gold Morphological Segmentation & Tokenization Benchmark for Cholón / Seeptsá (cht / chol1284)"
+      },
+      summary: {
+        es: "Transcripción 100% verificada visualmente de 597 unidades (522 de Pedro de la Mata 1748 [1772] Libros I–II y V, 43 del Plan de Martínez Compañón c. 1790, 32 de Tessmann 1930 corrigiendo 12 errores de OCR) con 525 palabras gold (421 polimorfémicas, fertilidad gold 2.15). En 5-fold CV agrupado por raíz (cero fuga), el segmentador basado en reglas (Mata 1748) alcanza 0.8730 MBA-F1 (76.8% exact match, 1.05× fertilidad), casi duplicando a Unigram-128 (0.4993) y BPE-512 (0.4615).",
+        en: "100% visually verified transcription of 597 units (522 from Pedro de la Mata 1748 [1772] Books I–II & V, 43 from Martínez Compañón c. 1790, 32 from Tessmann 1930 fixing 12 ABBYY OCR errors) yielding 525 gold words (421 polymorphemic, gold fertility 2.15). Under stem-grouped 5-fold CV (zero leakage), the Mata-1748 rule-based segmenter reaches 0.8730 MBA-F1 (76.8% exact match, 1.05× fertility), nearly doubling Unigram-128 (0.4993) and BPE-512 (0.4615)."
+      },
+      decision: {
+        es: "Publicado v0.1 → v0.2 como dataset abierto en Hugging Face (makitty/cholon-nlp-legacy, 2 configuraciones Parquet + Datasheet + reglas ortográficas v1.0.0) bajo licencia CC BY 4.0 (fuentes pre-1900 en dominio público).",
+        en: "Published v0.1 → v0.2 as an open 2-config Parquet Hugging Face dataset (makitty/cholon-nlp-legacy) with Gebru et al. Datasheet and versioned v1.0.0 orthography rules under CC BY 4.0 (pre-1900 sources in the Public Domain)."
+      }
+    },
     {
       id: "EXP-008",
       date: "2026-12",
@@ -423,12 +441,12 @@ window.DISENTANGLE_DATA = {
         en: "Low-Resource & Ancient Languages"
       },
       description: {
-        es: "Evaluación morfológica y multimodal en Quechua Sureño (QuechuaTok, PRPE MorphAcc 83.33%), digitalización diplomática 1607 + KV Caching en Puquina (puquina-nlp-legacy), base CLDF/IGT y puente paralelo en Mochica (mochica-nlp-legacy) y Egipcio Antiguo en TLA v18-premium (HieroTok, 10 semillas).",
-        en: "Morphological and multimodal evaluation in Southern Quechua (QuechuaTok, PRPE MorphAcc 83.33%), 1607 diplomatic digitization + persistent KV Caching for Puquina (puquina-nlp-legacy), CLDF/IGT & parallel bridge for Mochica (mochica-nlp-legacy), and Earlier Egyptian on TLA v18-premium (HieroTok, 10 seeds)."
+        es: "Evaluación morfológica y multimodal en Quechua Sureño (QuechuaTok, PRPE MorphAcc 83.33%), digitalización diplomática 1607 + KV Caching en Puquina (puquina-nlp-legacy), base CLDF/IGT y puente paralelo en Mochica (mochica-nlp-legacy), corpus trazable + benchmark MBA en Cholón / Seeptsá (cholon-nlp-legacy) y Egipcio Antiguo en TLA v18-premium (HieroTok, 10 semillas).",
+        en: "Morphological and multimodal evaluation in Southern Quechua (QuechuaTok, PRPE MorphAcc 83.33%), 1607 diplomatic digitization + persistent KV Caching for Puquina (puquina-nlp-legacy), CLDF/IGT & parallel bridge for Mochica (mochica-nlp-legacy), traceable corpus & MBA benchmark for Cholón / Seeptsá (cholon-nlp-legacy), and Earlier Egyptian on TLA v18-premium (HieroTok, 10 seeds)."
       },
       tags: {
-        es: ["Quechua", "Puquina", "Mochica", "Egipcio Antiguo", "CLDF", "IGT"],
-        en: ["Quechua", "Puquina", "Mochica", "Earlier Egyptian", "CLDF", "IGT"]
+        es: ["Quechua", "Puquina", "Mochica", "Cholón", "Egipcio Antiguo", "CLDF", "IGT"],
+        en: ["Quechua", "Puquina", "Mochica", "Cholón", "Earlier Egyptian", "CLDF", "IGT"]
       }
     },
     {
@@ -449,6 +467,29 @@ window.DISENTANGLE_DATA = {
   ],
 
   publications: [
+    {
+      id: "cholon-nlp-legacy",
+      year: "2026",
+      category: "low-resource",
+      kind: {
+        es: "Dataset & Benchmark · Hugging Face (v0.2)",
+        en: "Dataset & Benchmark · Hugging Face (v0.2)"
+      },
+      title: {
+        es: "Cholón / Seeptsá NLP Legacy: Base histórica trazable, ortografía versionada (v1.0.0), 525 segmentaciones morfológicas gold y baselines de tokenización (cht / chol1284)",
+        en: "Cholón / Seeptsá NLP Legacy: Traceable Historical Database, Versioned Orthography (v1.0.0), 525 Gold Morphological Segmentations & Tokenization Baselines (cht / chol1284)"
+      },
+      venue: {
+        es: "Hugging Face: makitty/cholon-nlp-legacy · Datasheet + CC BY 4.0",
+        en: "Hugging Face: makitty/cholon-nlp-legacy · Datasheet + CC BY 4.0"
+      },
+      abstract: {
+        es: "Reúne 597 unidades 100% verificadas visualmente de Pedro de la Mata (1748 [1772], Libros I–II y V), Martínez Compañón (c. 1790) y Tessmann (1930) conservando texto crudo y normalizado por separado, 525 palabras gold (421 polimorfémicas) y evaluación 5-fold CV agrupada por raíz donde CholonRuleSeg (0.8730 MBA-F1, 1.05× fertilidad) duplica a BPE y Unigram.",
+        en: "Compiles 597 100%-visually-verified units from Pedro de la Mata (1748 [1772], Books I–II & V), Martínez Compañón (c. 1790), and Tessmann (1930) preserving diplomatic and normalized forms separately, 525 gold words (421 polymorphemic), and stem-grouped 5-fold CV baselines where CholonRuleSeg (0.8730 MBA-F1, 1.05× fertility) nearly doubles BPE and Unigram."
+      },
+      url: "https://huggingface.co/datasets/makitty/cholon-nlp-legacy",
+      bibtex: `@dataset{contreras2026cholon,\n  title  = {Cholón / Seeptsá NLP Legacy Corpus (cht / chol1284): Traceable Historical Database, Versioned Orthography, Gold Morphological Segmentation, and Tokenization Baselines (v0.2)},\n  author = {Contreras, Maria},\n  year   = {2026},\n  url    = {https://huggingface.co/datasets/makitty/cholon-nlp-legacy},\n  note   = {Disentangle Lab}\n}`
+    },
     {
       id: "mochica-nlp-legacy",
       year: "2026",
@@ -735,6 +776,16 @@ window.DISENTANGLE_DATA = {
       },
       license: "CC BY-SA 4.0",
       url: "https://github.com/Disentangle-Lab/mochica-nlp-legacy"
+    },
+    {
+      id: "DL-11",
+      name: "cholon-nlp-legacy",
+      domain: {
+        es: "597 unidades verificadas (Mata 1748, Martínez Compañón 1790, Tessmann 1930), 525 gold morfológicas y MBA",
+        en: "597 verified units (Mata 1748, Martínez Compañón 1790, Tessmann 1930), 525 gold segmentations & MBA"
+      },
+      license: "CC BY 4.0",
+      url: "https://huggingface.co/datasets/makitty/cholon-nlp-legacy"
     }
   ],
 
