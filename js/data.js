@@ -264,12 +264,12 @@ window.DISENTANGLE_DATA = {
         en: "CLDF + SQLite Release, Multi-Source Historical Normalization, Leipzig IGT & Puquina ↔ Mochica Parallel Bridge (omc / moch1259)"
       },
       summary: {
-        es: "Normalizador histórico v0.2.0 (Carrera 1644, Middendorf 1892, Brüning, Oré 1607) + extractor horizontal sobre 535 páginas de Eloranta-Barrera (2020): 468 atestaciones agrupadas por resolución léxica en 403 lexemas canónicos (344 conceptos), 187 ejemplos Leipzig IGT (135 alineados 1:1) y puente paralelo de 5 lenguas andinas con puquina-nlp-legacy.",
-        en: "Multi-source historical normalizer v0.2.0 (Carrera 1644, Middendorf 1892, Brüning, Oré 1607) paired with a bounding-box extractor over 535 pages of Eloranta-Barrera (2020): 468 attestations resolved into 403 canonical lexemes (344 concepts), 187 Leipzig IGT examples (135 exact 1:1 aligned), and a 5-language Andean parallel bridge with puquina-nlp-legacy."
+        es: "Normalizador histórico v0.2.0 (Carrera 1644, Middendorf 1892, Brüning, Oré 1607; grafías <cɥ>, <tzh>, <æ/œ>, <ů/ä>) + extracción de Eloranta (2019/2020), Chero/Carrera (100 términos anatómicos) y Salas (2008): 590 atestaciones agrupadas en 521 lexemas canónicos (463 conceptos), 210 ejemplos Leipzig IGT (158 alineados 1:1) y puente paralelo de 5 lenguas andinas con puquina-nlp-legacy.",
+        en: "Multi-source historical normalizer v0.2.0 (Carrera 1644, Middendorf 1892, Brüning, Oré 1607; <cɥ>, <tzh>, <æ/œ>, <ů/ä>) combining Eloranta (2019/2020), Chero/Carrera (100 body-part terms), and Salas (2008): 590 attestations resolved into 521 canonical lexemes (463 concepts), 210 Leipzig IGT examples (158 exact 1:1 aligned), and a 5-language Andean parallel bridge with puquina-nlp-legacy."
       },
       decision: {
-        es: "Publicado como paquete CLDF validado + SQLite + dataset de 3 configuraciones en Hugging Face (makitty/mochica-nlp-legacy), DOI permanente en Zenodo (10.5281/zenodo.24770362) y prefijo KV-Cache determinista de 12.2K tokens (7 pruebas en pytest).",
-        en: "Published as a validated CLDF + SQLite package, 3-config Hugging Face dataset (makitty/mochica-nlp-legacy), permanent Zenodo DOI (10.5281/zenodo.24770362), and deterministic 12.2K-token KV-Cache prefix (7 pytest checks)."
+        es: "Publicado como paquete CLDF validado + SQLite + dataset de 3 configuraciones en Hugging Face (makitty/mochica-nlp-legacy), DOI permanente en Zenodo (10.5281/zenodo.24770362) y prefijo KV-Cache determinista de 13.9K tokens (7 pruebas en pytest).",
+        en: "Published as a validated CLDF + SQLite package, 3-config Hugging Face dataset (makitty/mochica-nlp-legacy), permanent Zenodo DOI (10.5281/zenodo.24770362), and deterministic 13.9K-token KV-Cache prefix (7 pytest checks)."
       }
     },
     {
@@ -466,8 +466,8 @@ window.DISENTANGLE_DATA = {
         en: "Zenodo DOI: 10.5281/zenodo.24770362 · Hugging Face: makitty/mochica-nlp-legacy"
       },
       abstract: {
-        es: "Unifica 468 atestaciones históricas (Carrera 1644, Middendorf 1892, Brüning, Oré 1607, Eloranta 2020) en 403 lexemas canónicos CLDF + SQLite, 187 ejemplos Leipzig IGT (135 alineados 1:1), un puente paralelo de 5 lenguas andinas con puquina-nlp-legacy y un motor KV-Cache determinista de 12.2K tokens.",
-        en: "Unifies 468 historical attestations (Carrera 1644, Middendorf 1892, Brüning, Oré 1607, Eloranta 2020) into 403 canonical CLDF + SQLite lexemes, 187 Leipzig IGT examples (135 exact 1:1 aligned), a 5-language Andean parallel bridge with puquina-nlp-legacy, and a deterministic 12.2K-token KV-Cache engine."
+        es: "Unifica 590 atestaciones históricas (Carrera 1644, Middendorf 1892, Brüning, Oré 1607, Eloranta 2019/2020, Salas 2008) en 521 lexemas canónicos CLDF + SQLite (463 conceptos), 210 ejemplos Leipzig IGT (158 alineados 1:1), un puente paralelo de 5 lenguas andinas con puquina-nlp-legacy y un motor KV-Cache determinista de 13.9K tokens.",
+        en: "Unifies 590 historical attestations (Carrera 1644, Middendorf 1892, Brüning, Oré 1607, Eloranta 2019/2020, Salas 2008) into 521 canonical CLDF + SQLite lexemes (463 concepts), 210 Leipzig IGT examples (158 exact 1:1 aligned), a 5-language Andean parallel bridge with puquina-nlp-legacy, and a deterministic 13.9K-token KV-Cache engine."
       },
       url: "https://doi.org/10.5281/zenodo.24770362",
       bibtex: `@dataset{contreras2026mochica,\n  title  = {Mochica NLP Legacy (omc / moch1259): Multi-Source Historical Corpus, CLDF Release, Puquina-Mochica Parallel Bridge, and KV-Caching Grammar Engine},\n  author = {Contreras, Maria},\n  year   = {2026},\n  doi    = {10.5281/zenodo.24770362},\n  url    = {https://huggingface.co/datasets/makitty/mochica-nlp-legacy},\n  note   = {Disentangle Lab}\n}`
@@ -730,8 +730,8 @@ window.DISENTANGLE_DATA = {
       id: "DL-10",
       name: "mochica-nlp-legacy",
       domain: {
-        es: "Base CLDF + SQLite (403 lexemas), 187 IGT Leipzig, puente Puquina ↔ Mochica y KV-Cache",
-        en: "CLDF + SQLite lexicon (403 lexemes), 187 Leipzig IGT, Puquina ↔ Mochica bridge & KV-Cache"
+        es: "Base CLDF + SQLite (521 lexemas), 210 IGT Leipzig, puente Puquina ↔ Mochica y KV-Cache",
+        en: "CLDF + SQLite lexicon (521 lexemes), 210 Leipzig IGT, Puquina ↔ Mochica bridge & KV-Cache"
       },
       license: "CC BY-SA 4.0",
       url: "https://github.com/Disentangle-Lab/mochica-nlp-legacy"
