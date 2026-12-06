@@ -142,7 +142,7 @@ window.DISENTANGLE_DATA = {
       "footer.explorer": "Explorador de Grafos de Khipu ↗",
       "footer.email": "Contacto: research@disentanglelab.com",
       "footer.colColophon": "Especificación",
-      "footer.licenseText": "Código: MIT · Textos: CC BY 4.0",
+      "footer.licenseText": "Código: Apache-2.0 / MIT · Textos: CC BY 4.0",
       "footer.edition": "Monocromo estricto · Sin rastreadores",
       "footer.backToTop": "↑ Volver arriba",
       "footer.separation": "Ciencia abierta · Artefactos reproducibles"
@@ -276,7 +276,7 @@ window.DISENTANGLE_DATA = {
       "footer.explorer": "Khipu Structural Graph Explorer ↗",
       "footer.email": "Contact: research@disentanglelab.com",
       "footer.colColophon": "Specification",
-      "footer.licenseText": "Code: MIT · Writing: CC BY 4.0",
+      "footer.licenseText": "Code: Apache-2.0 / MIT · Writing: CC BY 4.0",
       "footer.edition": "Strict monochrome · Zero tracking",
       "footer.backToTop": "↑ Back to top",
       "footer.separation": "Open science · Reproducible artifacts"
@@ -738,7 +738,7 @@ window.DISENTANGLE_DATA = {
         es: "Clustering, clasificación imperial (F1 0.86) y replicación Valle del Santa",
         en: "Corpus clustering, imperial style (F1 0.86) & Santa Valley replication"
       },
-      license: "MIT",
+      license: "Apache-2.0",
       sourceType: "github",
       url: "https://github.com/Disentangle-Lab/Khipu-ML",
       doi: "10.5281/zenodo.24619584",
@@ -751,7 +751,7 @@ window.DISENTANGLE_DATA = {
         es: "Auditoría 1-a-1 OKR v2.1.0 ↔ KFG (n = 611; 33,752 cuerdas)",
         en: "1-to-1 OKR v2.1.0 ↔ KFG concordance audit (n = 611; 33,752 pendants)"
       },
-      license: "MIT",
+      license: "Apache-2.0",
       sourceType: "github",
       url: "https://github.com/Disentangle-Lab/khipu-okr-kfg-concordance",
       doi: "10.5281/zenodo.24619587",
@@ -764,7 +764,7 @@ window.DISENTANGLE_DATA = {
         es: "Permutaciones pareadas intra-khipu y homología tabular (n = 512)",
         en: "Within-khipu paired permutations & tabular homology (n = 512)"
       },
-      license: "MIT",
+      license: "Apache-2.0",
       sourceType: "github",
       url: "https://github.com/Disentangle-Lab/khipu-intra-grammar",
       doi: "10.5281/zenodo.24619730",
@@ -777,7 +777,7 @@ window.DISENTANGLE_DATA = {
         es: "Grafos NetworkX, sumas en cuerda superior y Explorer en vivo",
         en: "NetworkX structural graphs, top-cord sums & Live Explorer"
       },
-      license: "MIT",
+      license: "Apache-2.0",
       sourceType: "github",
       url: "https://github.com/Disentangle-Lab/khipu-structural-graphs",
       doi: "10.5281/zenodo.24619732",
@@ -790,7 +790,7 @@ window.DISENTANGLE_DATA = {
         es: "Protocolo SHA-256 pre-registrado, regularidades R1–R5 y visor de Berlín",
         en: "SHA-256 pre-registered invariance, R1–R5 & Berlin Triptych Viewer"
       },
-      license: "MIT",
+      license: "Apache-2.0",
       sourceType: "github",
       url: "https://github.com/Disentangle-Lab/khipu-semantic-alignment",
       doi: "10.5281/zenodo.24610674",
