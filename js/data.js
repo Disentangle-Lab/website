@@ -110,7 +110,7 @@ window.DISENTANGLE_DATA = {
       "artifacts.index": "04 — REPOSITORIOS",
       "artifacts.marginTag": "CÓDIGO Y LICENCIAS",
       "artifacts.marginNote":
-        "Los 10 repositorios de investigación en github.com/Disentangle-Lab cuentan con licencia abierta y DOI permanente en Zenodo (además de 1 dataset abierto en Hugging Face).",
+        "Los 10 repositorios de investigación en github.com/Disentangle-Lab cuentan con licencia abierta y DOI permanente en Zenodo (además de datasets y modelos abiertos en Hugging Face, cada uno con su DOI).",
       "artifacts.title": "Repositorios, licencias y exploradores",
       "artifacts.lead":
         "Código fuente abierto, paquetes instalables y visores interactivos publicados en GitHub Pages.",
@@ -122,6 +122,7 @@ window.DISENTANGLE_DATA = {
       "artifacts.openGithub": "GitHub ↗",
       "artifacts.openHf": "Hugging Face ↗",
       "artifacts.openDoi": "DOI ↗",
+    "artifacts.openHfDoi": "DOI HF ↗",
 
       "charter.index": "05 — PRÁCTICA",
       "charter.marginTag": "COMPLEMENTARIEDAD",
@@ -142,7 +143,7 @@ window.DISENTANGLE_DATA = {
       "footer.explorer": "Explorador de Grafos de Khipu ↗",
       "footer.email": "Contacto: research@disentanglelab.com",
       "footer.colColophon": "Especificación",
-      "footer.licenseText": "Código: Apache-2.0 / MIT · Textos: CC BY 4.0",
+      "footer.licenseText": "Código: Apache-2.0 · Textos: CC BY 4.0",
       "footer.edition": "Monocromo estricto · Sin rastreadores",
       "footer.backToTop": "↑ Volver arriba",
       "footer.separation": "Ciencia abierta · Artefactos reproducibles"
@@ -244,7 +245,7 @@ window.DISENTANGLE_DATA = {
       "artifacts.index": "04 — REPOSITORIES",
       "artifacts.marginTag": "CODE & LICENSES",
       "artifacts.marginNote":
-        "All 10 research repositories under github.com/Disentangle-Lab ship with open licenses and permanent Zenodo DOIs (plus 1 open dataset on Hugging Face).",
+        "All 10 research repositories under github.com/Disentangle-Lab ship with open licenses and permanent Zenodo DOIs (plus open datasets and models on Hugging Face, each with its own DOI).",
       "artifacts.title": "Repositories, licenses & explorers",
       "artifacts.lead":
         "Open-source codebases, pip-installable segmenters, and interactive browsers deployed via GitHub Pages.",
@@ -256,6 +257,7 @@ window.DISENTANGLE_DATA = {
       "artifacts.openGithub": "GitHub ↗",
       "artifacts.openHf": "Hugging Face ↗",
       "artifacts.openDoi": "DOI ↗",
+    "artifacts.openHfDoi": "HF DOI ↗",
 
       "charter.index": "05 — PRACTICE",
       "charter.marginTag": "COMPLEMENTARITY",
@@ -276,7 +278,7 @@ window.DISENTANGLE_DATA = {
       "footer.explorer": "Khipu Structural Graph Explorer ↗",
       "footer.email": "Contact: research@disentanglelab.com",
       "footer.colColophon": "Specification",
-      "footer.licenseText": "Code: Apache-2.0 / MIT · Writing: CC BY 4.0",
+      "footer.licenseText": "Code: Apache-2.0 · Writing: CC BY 4.0",
       "footer.edition": "Strict monochrome · Zero tracking",
       "footer.backToTop": "↑ Back to top",
       "footer.separation": "Open science · Reproducible artifacts"
@@ -511,15 +513,15 @@ window.DISENTANGLE_DATA = {
         en: "Cholón / Seeptsá NLP Legacy: Traceable Historical Database, Versioned Orthography (v1.0.0), 638 Gold Morphological Segmentations & Non-Circular OOD Benchmark (cht / chol1284)"
       },
       venue: {
-        es: "Hugging Face: makitty/cholon-nlp-legacy · Datasheet + CC BY 4.0",
-        en: "Hugging Face: makitty/cholon-nlp-legacy · Datasheet + CC BY 4.0"
+        es: "DOI HF: 10.57967/hf/12214 · Hugging Face: makitty/cholon-nlp-legacy · Datasheet + CC BY 4.0",
+        en: "HF DOI: 10.57967/hf/12214 · Hugging Face: makitty/cholon-nlp-legacy · Datasheet + CC BY 4.0"
       },
       abstract: {
         es: "Reúne 733 unidades verificadas visualmente (259 raíces únicas) de Pedro de la Mata (1748 [1772], Libros I–III y V), Martínez Compañón (c. 1790) y Tessmann (1930) separando texto crudo/normalizado y glosas atestiguadas/análisis, con 638 palabras gold, 5-fold CV (media ± DE) y benchmark OOD sin circularidad (0.4638 vs. 0.2367 MBA-F1).",
         en: "Compiles 733 visually verified units (259 unique stems) from Pedro de la Mata (1748 [1772], Books I–III & V), Martínez Compañón (c. 1790), and Tessmann (1930) separating diplomatic/normalized text and attested/analytical glosses, with 638 gold words, 5-fold CV (mean ± SD), and a non-circular OOD benchmark (0.4638 vs. 0.2367 MBA-F1)."
       },
-      url: "https://huggingface.co/datasets/makitty/cholon-nlp-legacy",
-      bibtex: `@dataset{contreras2026cholon,\n  title  = {Cholón / Seeptsá NLP Legacy Corpus (cht / chol1284): Traceable Historical Database, Versioned Orthography, Gold Morphological Segmentation, and Non-Circular OOD Tokenization Baselines (v0.3.0)},\n  author = {Contreras, Maria},\n  year   = {2026},\n  url    = {https://huggingface.co/datasets/makitty/cholon-nlp-legacy},\n  note   = {Disentangle Lab}\n}`
+      url: "https://doi.org/10.57967/hf/12214",
+      bibtex: `@dataset{contreras2026cholon,\n  title  = {Cholón / Seeptsá NLP Legacy Corpus (cht / chol1284): Traceable Historical Database, Versioned Orthography, Gold Morphological Segmentation, and Non-Circular OOD Tokenization Baselines (v0.3.0)},\n  author = {Contreras, Maria},\n  year   = {2026},\n  doi    = {10.57967/hf/12214},\n  url    = {https://doi.org/10.57967/hf/12214},\n  note   = {Disentangle Lab}\n}`
     },
     {
       id: "mochica-nlp-legacy",
@@ -534,15 +536,15 @@ window.DISENTANGLE_DATA = {
         en: "Mochica NLP Legacy: CLDF + SQLite Lexicon, Multi-Source Normalization, Leipzig IGT & Puquina ↔ Mochica Parallel Bridge (omc / moch1259)"
       },
       venue: {
-        es: "Zenodo DOI: 10.5281/zenodo.24770362 · Hugging Face: makitty/mochica-nlp-legacy",
-        en: "Zenodo DOI: 10.5281/zenodo.24770362 · Hugging Face: makitty/mochica-nlp-legacy"
+        es: "Zenodo DOI: 10.5281/zenodo.24770362 · Hugging Face: makitty/mochica-nlp-legacy · HF DOI: 10.57967/hf/12213",
+        en: "Zenodo DOI: 10.5281/zenodo.24770362 · Hugging Face: makitty/mochica-nlp-legacy · HF DOI: 10.57967/hf/12213"
       },
       abstract: {
         es: "Unifica 359 bloques diplomáticos P./R. (4,640 tokens) y 37 cláusulas de oraciones de Carrera (1644, BNP), 590 atestaciones → 521 lexemas CLDF + SQLite, 210 Leipzig IGT, puente paralelo Puquina ↔ Mochica y benchmark morfológico donde PRPE-Mochica supera a Morfessor 2.0 (61.77% vs. 48.75% MorphAcc; 0.5146 vs. 0.3792 F1).",
         en: "Unifies 359 diplomatic P./R. blocks (4,640 tokens) and 37 prayer clauses from Carrera (1644, BNP), 590 attestations → 521 CLDF + SQLite lexemes, 210 Leipzig IGT records, a Puquina ↔ Mochica parallel bridge, and a morphological benchmark where PRPE-Mochica beats Morfessor 2.0 (61.77% vs. 48.75% MorphAcc; 0.5146 vs. 0.3792 F1)."
       },
       url: "https://doi.org/10.5281/zenodo.24770362",
-      bibtex: `@dataset{contreras2026mochica,\n  title  = {Mochica NLP Legacy (omc / moch1259): Multi-Source Historical Corpus, CLDF Release, Puquina-Mochica Parallel Bridge, and KV-Caching Grammar Engine},\n  author = {Contreras, Maria},\n  year   = {2026},\n  doi    = {10.5281/zenodo.24770362},\n  url    = {https://huggingface.co/datasets/makitty/mochica-nlp-legacy},\n  note   = {Disentangle Lab}\n}`
+      bibtex: `@dataset{contreras2026mochica,\n  title  = {Mochica NLP Legacy (omc / moch1259): Multi-Source Historical Corpus, CLDF Release, Puquina-Mochica Parallel Bridge, and KV-Caching Grammar Engine},\n  author = {Contreras, Maria},\n  year   = {2026},\n  doi    = {10.5281/zenodo.24770362},\n  url    = {https://huggingface.co/datasets/makitty/mochica-nlp-legacy},\n  note   = {Disentangle Lab; Hugging Face DOI: 10.57967/hf/12213}\n}`
     },
     {
       id: "puquina-nlp-legacy",
@@ -557,15 +559,15 @@ window.DISENTANGLE_DATA = {
         en: "Puquina NLP Legacy: 1607 Diplomatic Corpus, Leipzig IGT, 334-Root Lexicon & Persistent KV-Caching Inference for Puquina (puq)"
       },
       venue: {
-        es: "Zenodo DOI: 10.5281/zenodo.24769368 · Hugging Face: makitty/puquina-nlp-legacy",
-        en: "Zenodo DOI: 10.5281/zenodo.24769368 · Hugging Face: makitty/puquina-nlp-legacy"
+        es: "Zenodo DOI: 10.5281/zenodo.24769368 · Hugging Face: makitty/puquina-nlp-legacy · HF DOI: 10.57967/hf/12212",
+        en: "Zenodo DOI: 10.5281/zenodo.24769368 · Hugging Face: makitty/puquina-nlp-legacy · HF DOI: 10.57967/hf/12212"
       },
       abstract: {
         es: "Reúne 318 bloques diplomáticos a 300 DPI del Rituale de Oré (1607, BNP) auditados léxicamente contra 334 raíces y 90 ejemplos IGT de Emlen et al. (2023), splits sin fuga por unidad litúrgica y un motor de KV Caching persistente (100% cache hit en 26.2K tokens, 2.2× más rápido).",
         en: "Combines 318 lexicon-audited 300 DPI diplomatic blocks from Oré's Rituale (1607, BNP), 334 lexical roots and 90 Leipzig IGT records from Emlen et al. (2023), leakage-free liturgical-unit splits, and a persistent KV-Caching grammar engine (100% cache hit on 26.2K tokens, 2.2× speedup)."
       },
       url: "https://doi.org/10.5281/zenodo.24769368",
-      bibtex: `@dataset{contreras2026puquina,\n  title  = {Puquina NLP Legacy: Open Diplomatic 1607, Leipzig IGT, and Lexicon Resources with Persistent KV-Caching for Puquina (puq)},\n  author = {Contreras, Maria},\n  year   = {2026},\n  doi    = {10.5281/zenodo.24769368},\n  url    = {https://huggingface.co/datasets/makitty/puquina-nlp-legacy},\n  note   = {Disentangle Lab}\n}`
+      bibtex: `@dataset{contreras2026puquina,\n  title  = {Puquina NLP Legacy: Open Diplomatic 1607, Leipzig IGT, and Lexicon Resources with Persistent KV-Caching for Puquina (puq)},\n  author = {Contreras, Maria},\n  year   = {2026},\n  doi    = {10.5281/zenodo.24769368},\n  url    = {https://huggingface.co/datasets/makitty/puquina-nlp-legacy},\n  note   = {Disentangle Lab; Hugging Face DOI: 10.57967/hf/12212}\n}`
     },
     {
       id: "arxiv-2610-38580",
@@ -803,7 +805,7 @@ window.DISENTANGLE_DATA = {
         es: "Benchmark de tokenización morfológica para Quechua Sureño (PRPE)",
         en: "Morphological tokenization benchmark for Southern Quechua (PRPE)"
       },
-      license: "MIT",
+      license: "Apache-2.0",
       sourceType: "github",
       url: "https://github.com/Disentangle-Lab/QuechuaTok",
       doi: "10.5281/zenodo.24619087",
@@ -816,7 +818,7 @@ window.DISENTANGLE_DATA = {
         es: "Tokenización morfológica y multimodal en Egipcio Antiguo (TLA v18)",
         en: "Morphological & multimodal hieroglyph tokenization (TLA v18)"
       },
-      license: "MIT",
+      license: "Apache-2.0",
       sourceType: "github",
       url: "https://github.com/Disentangle-Lab/HieroTok",
       doi: "10.5281/zenodo.24618798",
@@ -829,7 +831,7 @@ window.DISENTANGLE_DATA = {
         es: "Compresión KV-cache de bajo rango (en, es, fi, qu) en Qwen3 y Llama-3.2",
         en: "Low-rank KV-cache compression (en, es, fi, qu) on Qwen3 & Llama-3.2"
       },
-      license: "MIT",
+      license: "Apache-2.0",
       sourceType: "github",
       url: "https://github.com/Disentangle-Lab/kv-cache-low-resources",
       doi: "10.5281/zenodo.24619734",
@@ -846,7 +848,9 @@ window.DISENTANGLE_DATA = {
       sourceType: "github",
       url: "https://github.com/Disentangle-Lab/puquina-nlp-legacy",
       doi: "10.5281/zenodo.24769368",
-      doiUrl: "https://doi.org/10.5281/zenodo.24769368"
+      doiUrl: "https://doi.org/10.5281/zenodo.24769368",
+      hfDoi: "10.57967/hf/12212",
+      hfDoiUrl: "https://doi.org/10.57967/hf/12212"
     },
     {
       id: "DL-10",
@@ -859,7 +863,9 @@ window.DISENTANGLE_DATA = {
       sourceType: "github",
       url: "https://github.com/Disentangle-Lab/mochica-nlp-legacy",
       doi: "10.5281/zenodo.24770362",
-      doiUrl: "https://doi.org/10.5281/zenodo.24770362"
+      doiUrl: "https://doi.org/10.5281/zenodo.24770362",
+      hfDoi: "10.57967/hf/12213",
+      hfDoiUrl: "https://doi.org/10.57967/hf/12213"
     },
     {
       id: "DL-11",
@@ -869,7 +875,48 @@ window.DISENTANGLE_DATA = {
         en: "733 units (259 stems; Mata Books I–III & V, MC1790, Tessmann), 638 gold segmentations & OOD benchmark"
       },
       license: "CC BY 4.0",
-      url: "https://github.com/Disentangle-Lab/cholon-nlp-legacy"
+      url: "https://github.com/Disentangle-Lab/cholon-nlp-legacy",
+      hfDoi: "10.57967/hf/12214",
+      hfDoiUrl: "https://doi.org/10.57967/hf/12214"
+    },
+    {
+      id: "DL-12",
+      name: "quechua-chanka-unified-v2",
+      domain: {
+        es: "Corpus paralelo español ↔ quechua chanka (91k pares de entrenamiento; 12,206 de prueba)",
+        en: "Spanish ↔ Quechua Chanka parallel corpus (91k training pairs; 12,206 test pairs)"
+      },
+      license: "Per-source (Rosettia: CC BY 4.0)",
+      sourceType: "hf",
+      url: "https://huggingface.co/datasets/makitty/quechua-chanka-unified-v2",
+      doi: "10.57967/hf/12211",
+      doiUrl: "https://doi.org/10.57967/hf/12211"
+    },
+    {
+      id: "DL-13",
+      name: "quechua-chanka-mt-prpe",
+      domain: {
+        es: "Modelo de traducción es → qu con tokenizador PRPE (MorphAcc 83.33%, BLEU 7.05, chrF 41.10)",
+        en: "es → qu translation model with PRPE tokenizer (MorphAcc 83.33%, BLEU 7.05, chrF 41.10)"
+      },
+      license: "Apache-2.0",
+      sourceType: "hf",
+      url: "https://huggingface.co/makitty/quechua-chanka-mt-prpe",
+      doi: "10.57967/hf/12215",
+      doiUrl: "https://doi.org/10.57967/hf/12215"
+    },
+    {
+      id: "DL-14",
+      name: "quechua-chanka-mt-bpe",
+      domain: {
+        es: "Modelo base es → qu con BPE de 16k (MorphAcc 6.67%, BLEU 4.18, chrF 35.13)",
+        en: "Baseline es → qu model with 16k BPE (MorphAcc 6.67%, BLEU 4.18, chrF 35.13)"
+      },
+      license: "Apache-2.0",
+      sourceType: "hf",
+      url: "https://huggingface.co/makitty/quechua-chanka-mt-bpe",
+      doi: "10.57967/hf/12216",
+      doiUrl: "https://doi.org/10.57967/hf/12216"
     }
   ],
 

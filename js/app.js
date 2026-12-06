@@ -513,6 +513,17 @@
                 ${escapeHtml(t("artifacts.openDoi"))}
               </a>`
           : "";
+        const hfDoiLink = item.hfDoiUrl
+          ? `<a
+                href="${escapeHtml(item.hfDoiUrl)}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="artifact-link"
+                title="${escapeHtml(item.hfDoi || "")}"
+              >
+                ${escapeHtml(t("artifacts.openHfDoi"))}
+              </a>`
+          : "";
 
         return `
           <tr>
@@ -531,6 +542,7 @@
                   ${escapeHtml(primaryLabel)}
                 </a>
                 ${doiLink}
+                ${hfDoiLink}
               </div>
             </td>
           </tr>

@@ -7,7 +7,7 @@ Static bilingual (`ES` / `EN`) research website for **Disentangle Lab** (`https:
 - **Strict Monochrome Technical Drawing System:** `1px` hairline rules, visible 48px drafting grid, zero shadows, zero rounded corners, and `Invert` dark mode (`data-theme="dark"`).
 - **Scroll-Driven "From Knot to Grid" SVG:** Bezier threads and knot nodes in `FIG. 01` interpolate continuously into an orthogonal grid on scroll.
 - **Shape-Differentiated Experiment Log:** Tracks `REPLICATED` (solid fill), `IN PROGRESS` (solid outline), and `FAILED` (dashed outline) runs paired with **Decision / Takeaway** blocks drawn directly from the 8 research repositories under `https://github.com/Disentangle-Lab`.
-- **Verified Publications & Artifacts:** Links directly to `arXiv:2607.00185`, `arXiv:2606.23943`, permanent Zenodo DOIs, MIT-licensed repositories, and the live Khipu Structural Graph Explorer.
+- **Verified Publications & Artifacts:** Links directly to `arXiv:2607.00185`, `arXiv:2606.23943`, permanent Zenodo DOIs, Apache-2.0 / open-licensed repositories, Hugging Face DOIs, and the live Khipu Structural Graph Explorer.
 
 ## Deploying on Vercel (`disentanglelab.com`)
 
