@@ -43,9 +43,9 @@ window.DISENTANGLE_DATA = {
       "hero.ctaPrimary": "Bitácora de experimentos",
       "hero.ctaGithub": "Organización en GitHub",
       "hero.meta1Label": "Corpus y alcance",
-      "hero.meta1Value": "619 khipus (OKR/KFG) · Quechua · Puquina · Mochica · Cholón · Egipcio Antiguo",
+      "hero.meta1Value": "619 khipus (OKR/KFG) · Quechua · Puquina · Mochica · Cholón · Sechura · Egipcio Antiguo",
       "hero.meta2Label": "Archivo",
-      "hero.meta2Value": "3 preprints en arXiv · 10 DOIs en Zenodo",
+      "hero.meta2Value": "3 preprints en arXiv · 11 DOIs en Zenodo",
       "hero.meta3Label": "Ciencia abierta",
       "hero.meta3Value": "Código abierto · Pre-registro · Reproducible",
 
@@ -178,9 +178,9 @@ window.DISENTANGLE_DATA = {
       "hero.ctaPrimary": "Open experiment log",
       "hero.ctaGithub": "GitHub Organization",
       "hero.meta1Label": "Corpora & Scope",
-      "hero.meta1Value": "619 khipus (OKR/KFG) · Quechua · Puquina · Mochica · Cholón · Earlier Egyptian",
+      "hero.meta1Value": "619 khipus (OKR/KFG) · Quechua · Puquina · Mochica · Cholón · Sechura · Earlier Egyptian",
       "hero.meta2Label": "Archive",
-      "hero.meta2Value": "3 arXiv preprints · 10 Zenodo DOIs",
+      "hero.meta2Value": "3 arXiv preprints · 11 Zenodo DOIs",
       "hero.meta3Label": "Open Science",
       "hero.meta3Value": "Open source · Pre-registered · Reproducible",
 
@@ -287,6 +287,24 @@ window.DISENTANGLE_DATA = {
 
   /* Real experiment log entries extracted directly from Disentangle-Lab repos */
   experiments: [
+    {
+      id: "EXP-010",
+      date: "2026-12",
+      status: "replicated",
+      repoUrl: "https://github.com/Disentangle-Lab/sechura-nlp-legacy",
+      title: {
+        es: "Léxico histórico trazable (CLDF 1.0), comparativo Tallán y sonda zero-shot con controles de longitud en Sechura / Sec (sech1236)",
+        en: "Traceable Historical Lexicon (CLDF 1.0), Tallán Comparative Data & Length-Controlled Zero-Shot Probe for Sechura / Sec (sech1236)"
+      },
+      summary: {
+        es: "Reúne 167 unidades verificadas (81 en Sechura: 43 de Martínez Compañón c. 1790 + 38 de Richard Spruce 1863 verificadas contra Urban 2015 [CC BY 4.0], 23 con correcciones/variantes críticas; y 86 comparativas Tallán: 43 Colán + 43 Catacaos) con paridad de esquema con cholon-nlp-legacy y exportación CLDF 1.0. En una sonda zero-shot (n_boot=2000) sobre 5 tokenizadores (OpenAI BPE, XLM-R, mT5, QuBERTa), Sechura nativas (n=73) fragmenta más que el ancla de glosas castellanas de 1790 en los 5 tokenizadores (+0.51 a +0.92 tok/palabra, también en tokens/carácter), mientras Sechura vs. Cholón (MC 1790) resulta indistinguible en 4/5.",
+        en: "Compiles 167 verified units (81 Sechura: 43 Martínez Compañón c. 1790 + 38 Richard Spruce 1863 verified against Urban 2015 [CC BY 4.0], 23 with critical corrections/variants; plus 86 parallel Tallán: 43 Colán + 43 Catacaos) with cholon-nlp-legacy schema parity and CLDF 1.0 export. On a zero-shot bootstrap probe (n_boot=2000) across 5 tokenizers (OpenAI BPE, XLM-R, mT5, QuBERTa), native Sechura (n=73) fragments significantly more than the 1790 Spanish gloss anchor across all 5 tokenizers (+0.51 to +0.92 tok/word, confirmed in tokens/char), while Sechura vs. Cholón (MC 1790) is indistinguishable in 4/5."
+      },
+      decision: {
+        es: "Publicado v0.5.0 en GitHub, Hugging Face (makitty/sechura-nlp-legacy) y Zenodo (DOI 10.5281/zenodo.24949559) con licencia dual Apache-2.0 (código) / CC BY 4.0 (datos), controles de longitud (tokens/carácter) y contrastes pareados intra-estrato.",
+        en: "Published v0.5.0 on GitHub, Hugging Face (makitty/sechura-nlp-legacy), and Zenodo (DOI 10.5281/zenodo.24949559) under dual license Apache-2.0 (code) / CC BY 4.0 (data), with length controls (tokens/char) and paired within-stratum contrasts."
+      }
+    },
     {
       id: "EXP-009",
       date: "2026-12",
@@ -500,6 +518,29 @@ window.DISENTANGLE_DATA = {
   ],
 
   publications: [
+    {
+      id: "sechura-nlp-legacy",
+      year: "2026",
+      category: "low-resource",
+      kind: {
+        es: "Dataset CLDF y sonda · Zenodo + Hugging Face (v0.5.0)",
+        en: "CLDF Dataset & Probe · Zenodo + Hugging Face (v0.5.0)"
+      },
+      title: {
+        es: "Sechura / Sec NLP Legacy (sech1236) y comparativo Tallán: Base trazable, CLDF 1.0 y sonda zero-shot controlada por longitud",
+        en: "Sechura / Sec NLP Legacy (sech1236) & Tallán Comparative Lexicon: Traceable Database, CLDF 1.0 & Length-Controlled Zero-Shot Probe"
+      },
+      venue: {
+        es: "Zenodo DOI: 10.5281/zenodo.24949559 · Hugging Face: makitty/sechura-nlp-legacy",
+        en: "Zenodo DOI: 10.5281/zenodo.24949559 · Hugging Face: makitty/sechura-nlp-legacy"
+      },
+      abstract: {
+        es: "Base histórica de 167 unidades verificadas (81 Sechura de Martínez Compañón c. 1790 y Spruce 1863/Urban 2015; 86 Tallán de Colán y Catacaos), CLDF 1.0 y sonda de tokenización zero-shot en 5 tokenizadores con IC 95% bootstrap pareados y control de tokens/carácter.",
+        en: "Historical database of 167 verified units (81 Sechura from Martínez Compañón c. 1790 and Spruce 1863/Urban 2015; 86 Tallán from Colán and Catacaos), CLDF 1.0 wordlist, and zero-shot tokenization probe across 5 tokenizers with paired 95% bootstrap CIs and tokens/char control."
+      },
+      url: "https://doi.org/10.5281/zenodo.24949559",
+      bibtex: `@dataset{contreras2026sechura,\n  title  = {Sechura / Sec NLP Legacy (sech1236) & Tallán Comparative Lexicon: Traceable Historical Database, CLDF Wordlist, Versioned Orthography, and Zero-Shot Evaluation Probe (v0.5.0)},\n  author = {Contreras, Maria},\n  year   = {2026},\n  doi    = {10.5281/zenodo.24949559},\n  url    = {https://huggingface.co/datasets/makitty/sechura-nlp-legacy},\n  note   = {Disentangle Lab}\n}`
+    },
     {
       id: "cholon-nlp-legacy",
       year: "2026",
@@ -917,6 +958,18 @@ window.DISENTANGLE_DATA = {
       url: "https://huggingface.co/makitty/quechua-chanka-mt-bpe",
       doi: "10.57967/hf/12216",
       doiUrl: "https://doi.org/10.57967/hf/12216"
+    },
+    {
+      id: "DL-15",
+      name: "sechura-nlp-legacy",
+      domain: {
+        es: "167 unidades verificadas (81 Sechura + 86 Tallán), CLDF 1.0 y sonda zero-shot pareada en 5 tokenizadores",
+        en: "167 verified units (81 Sechura + 86 Tallán), CLDF 1.0 & paired zero-shot probe across 5 tokenizers"
+      },
+      license: "Apache-2.0 / CC BY 4.0",
+      url: "https://github.com/Disentangle-Lab/sechura-nlp-legacy",
+      doi: "10.5281/zenodo.24949559",
+      doiUrl: "https://doi.org/10.5281/zenodo.24949559"
     }
   ],
 
