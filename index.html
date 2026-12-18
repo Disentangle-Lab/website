@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -32,11 +32,11 @@
   />
   <meta name="twitter:image" content="https://disentanglelab.com/assets/disentangle-banner.jpg" />
 
-  <!-- Typography: Newsreader, Inter, JetBrains Mono -->
+  <!-- Typography: Archivo Narrow (700) & Archivo (400/500) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@700&family=Archivo:wght@400;500&display=swap"
     rel="stylesheet"
   />
 
@@ -47,67 +47,18 @@
     href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ffffff'/%3E%3Crect x='1' y='1' width='30' height='30' fill='none' stroke='%230a0a0a' stroke-width='1.5'/%3E%3Cline x1='6' y1='10' x2='26' y2='10' stroke='%230a0a0a' stroke-width='1.5'/%3E%3Cline x1='12' y1='10' x2='12' y2='24' stroke='%230a0a0a' stroke-width='1.5'/%3E%3Crect x='10' y='15' width='4' height='4' fill='%230a0a0a'/%3E%3Cline x1='20' y1='10' x2='20' y2='24' stroke='%230a0a0a' stroke-width='1.5'/%3E%3Crect x='18' y='19' width='4' height='4' fill='none' stroke='%230a0a0a' stroke-width='1.5'/%3E%3C/svg%3E"
   />
 
-  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/styles.css?v=2" />
 </head>
 <body>
-  <!-- Seasonal Falling Snowballs Overlay -->
-  <canvas id="snow-canvas" class="snow-canvas" aria-hidden="true"></canvas>
-
   <!-- Sticky Technical Header -->
   <header class="site-header" id="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand" aria-label="Disentangle Lab Home">
-        <span class="brand-logo-wrap">
-          <img
-            src="assets/disentangle-knot.jpg"
-            alt="Disentangle Lab knotted cord emblem"
-            class="brand-logo-img"
-          />
-          <svg
-            class="brand-santa-hat"
-            viewBox="0 0 40 34"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-            aria-hidden="true"
-          >
-            <!-- Red hat body -->
-            <path
-              d="M6 25 C8 12, 18 4, 30 7 C33 8, 35 11, 35 14 C31 12, 27 13, 25 17 C24 19, 25 22, 27 25 Z"
-              fill="#d62828"
-              stroke="#141414"
-              stroke-width="1.4"
-              stroke-linejoin="round"
-            />
-            <!-- Subtle highlight on hat -->
-            <path
-              d="M11 21 C13 13, 19 9, 26 9"
-              stroke="#ef4444"
-              stroke-width="1.6"
-              stroke-linecap="round"
-              opacity="0.7"
-            />
-            <!-- White pom-pom -->
-            <circle
-              cx="35"
-              cy="14.5"
-              r="3.8"
-              fill="#ffffff"
-              stroke="#141414"
-              stroke-width="1.3"
-            />
-            <!-- White fluffy brim -->
-            <rect
-              x="3.5"
-              y="22.5"
-              width="25.5"
-              height="6.2"
-              rx="3.1"
-              fill="#ffffff"
-              stroke="#141414"
-              stroke-width="1.3"
-            />
-          </svg>
-        </span>
+        <img
+          src="assets/disentangle-knot.jpg"
+          alt="Disentangle Lab knotted cord emblem"
+          class="brand-logo-img"
+        />
         <span class="brand-text">
           <span class="brand-name">Disentangle Lab</span>
           <span class="brand-sub" data-i18n="brand.sub">Lab Notebook · Technical</span>
@@ -238,29 +189,13 @@
               <span aria-hidden="true">↗</span>
             </a>
           </div>
-
-          <dl class="hero-footnotes">
-            <div class="footnote-item">
-              <dt data-i18n="hero.meta1Label">Corpora &amp; Scope</dt>
-              <dd data-i18n="hero.meta1Value">619 khipus (OKR/KFG) · Quechua · Puquina · Mochica · Cholón · Earlier Egyptian</dd>
-            </div>
-            <div class="footnote-item">
-              <dt data-i18n="hero.meta2Label">Archive</dt>
-              <dd data-i18n="hero.meta2Value">3 arXiv preprints · 10 Zenodo DOIs</dd>
-            </div>
-            <div class="footnote-item">
-              <dt data-i18n="hero.meta3Label">Open Science</dt>
-              <dd data-i18n="hero.meta3Value">Open source · Pre-registered · Reproducible</dd>
-            </div>
-          </dl>
         </div>
 
-        <!-- Technical Plate: Tangled Threads -> Aligned Grid on Scroll -->
+        <!-- Seeded Pixel-Grid Plate: Knots on Cords -> Orthogonal Grid on Click -->
         <figure class="figure-plate">
           <div class="figure-header">
-            <span class="mono-label" data-i18n="figure.label">FIG. 01 — FROM KNOT TO GRID</span>
+            <span class="mono-label" id="svg-state-text" data-i18n="figure.label">FIG. 01 — FROM KNOT TO GRID</span>
             <div class="figure-controls">
-              <span class="scroll-readout" id="scroll-readout">0%</span>
               <button
                 type="button"
                 class="figure-toggle"
@@ -277,75 +212,62 @@
             <svg
               id="motif-svg"
               class="motif-svg"
-              viewBox="0 0 420 330"
+              viewBox="0 0 420 230"
               fill="none"
               xmlns="http://www.w3.org/2000/svg"
               role="img"
               aria-labelledby="motif-svg-title motif-svg-desc"
             >
               <title id="motif-svg-title" data-i18n="figure.svgTitle">Technical plate 01: from tangled threads to an orthogonal grid</title>
-              <desc id="motif-svg-desc" data-i18n="figure.svgDesc">Monochrome technical drawing showing seven entangled cords and five knot nodes resolving into an aligned orthogonal coordinate grid of 4 rows (R0 to R3) by 5 columns (C1 to C4 and Σ), illustrating the transition from knotted topology to a structured mathematical schema.</desc>
-
-              <!-- Outer Frame -->
-              <rect x="16" y="16" width="388" height="278" stroke="currentColor" stroke-width="1" />
-              <line x1="16" y1="42" x2="404" y2="42" stroke="currentColor" stroke-width="0.75" opacity="0.35" />
-
-              <!-- Faint underlying structural grid guides (fade in with t) -->
-              <g id="grid-guides" opacity="0.14">
-                <line x1="60" y1="84" x2="372" y2="84" stroke="currentColor" stroke-width="1" />
-                <line x1="60" y1="138" x2="372" y2="138" stroke="currentColor" stroke-width="1" />
-                <line x1="60" y1="192" x2="372" y2="192" stroke="currentColor" stroke-width="1" />
-                <line x1="60" y1="246" x2="372" y2="246" stroke="currentColor" stroke-width="1" />
-                <line x1="96" y1="68" x2="96" y2="264" stroke="currentColor" stroke-width="1" />
-                <line x1="164" y1="68" x2="164" y2="264" stroke="currentColor" stroke-width="1" />
-                <line x1="232" y1="68" x2="232" y2="264" stroke="currentColor" stroke-width="1" />
-                <line x1="300" y1="68" x2="300" y2="264" stroke="currentColor" stroke-width="1" />
-                <line x1="364" y1="68" x2="364" y2="264" stroke="currentColor" stroke-width="1" />
-              </g>
-
-              <!-- Dynamic interpolated paths: tangled Bezier -> aligned grid axes/cords -->
-              <path id="thread-h0" d="M 40.0 168.0 C 120.0 66.0, 285.0 250.0, 384.0 118.0" stroke="currentColor" stroke-width="2" stroke-linecap="square" />
-              <path id="thread-h1" d="M 48.0 102.0 C 155.0 240.0, 245.0 86.0, 376.0 212.0" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" />
-              <path id="thread-v1" d="M 118.0 72.0 C 72.0 148.0, 148.0 196.0, 86.0 268.0" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" />
-              <path id="thread-v2" d="M 194.0 64.0 C 242.0 134.0, 132.0 206.0, 180.0 268.0" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" />
-              <path id="thread-v3" d="M 216.0 262.0 C 190.0 178.0, 282.0 132.0, 248.0 64.0" stroke="currentColor" stroke-width="1.25" stroke-dasharray="4 3" stroke-linecap="square" />
-              <path id="thread-v4" d="M 286.0 66.0 C 342.0 138.0, 252.0 212.0, 316.0 268.0" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" />
-              <path id="thread-v5" d="M 358.0 74.0 C 310.0 156.0, 386.0 204.0, 342.0 268.0" stroke="currentColor" stroke-width="2" stroke-linecap="square" />
-
-              <!-- Dynamic knot / grid intersection squares -->
-              <rect id="node-1" x="104.0" y="128.0" width="8" height="8" fill="currentColor" />
-              <rect id="node-2" x="180.0" y="158.0" width="8" height="8" fill="var(--bg-paper)" stroke="currentColor" stroke-width="1.5" />
-              <rect id="node-3" x="226.0" y="142.0" width="8" height="8" fill="currentColor" />
-              <rect id="node-4" x="294.0" y="182.0" width="8" height="8" fill="var(--bg-paper)" stroke="currentColor" stroke-width="1.5" />
-              <rect id="node-5" x="348.0" y="146.0" width="8" height="8" fill="currentColor" />
-
-              <!-- Grid Coordinate Labels (opacity scales with resolution progress) -->
-              <g id="grid-labels" opacity="0" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="10">
-                <text x="28" y="88">R0</text>
-                <text x="28" y="142">R1</text>
-                <text x="28" y="196">R2</text>
-                <text x="28" y="250">R3</text>
-                <text x="96" y="282" text-anchor="middle">C1</text>
-                <text x="164" y="282" text-anchor="middle">C2</text>
-                <text x="232" y="282" text-anchor="middle">C3</text>
-                <text x="300" y="282" text-anchor="middle">C4</text>
-                <text x="364" y="282" text-anchor="middle">Σ</text>
-              </g>
-
-              <text x="26" y="33" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="10" id="svg-state-text">
-                PLATE 01 · ENTANGLED → GRID ON SCROLL
-              </text>
-
-              <text x="16" y="316" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="10" opacity="0.8" data-i18n="figure.svgFooter">
-                DISENTANGLE LAB // TOPOLOGY TO ORTHOGONAL SCHEMA
-              </text>
+              <desc id="motif-svg-desc" data-i18n="figure.svgDesc">Seeded pixel grid of knots on cords resolving into an orthogonal coordinate grid on user action.</desc>
             </svg>
           </div>
 
           <figcaption class="figure-caption" data-i18n-html="figure.caption">
-            <strong>PLATE 01.</strong> Tangled threads progressively resolve into an aligned orthogonal grid on scroll (from knot to schema). Click <em>Grid</em> to toggle or lock the resolved state manually.
+            <strong>PLATE 01.</strong> Seeded knot-on-cord pixel grid. Click <em>Grid</em> to toggle the orthogonal schema manually.
           </figcaption>
         </figure>
+      </div>
+
+      <!-- Staggered 4-Block Real-Data Stat Poster Row -->
+      <div class="container">
+        <div class="stat-poster-grid" aria-label="Verified laboratory metrics">
+          <div class="stat-block block-khipu">
+            <svg class="knot-texture" data-seed="101" viewBox="0 0 200 200" preserveAspectRatio="none" aria-hidden="true"></svg>
+            <span class="stat-kicker" data-i18n="hero.stat1Kicker">01 · KHIPUS</span>
+            <div class="stat-body">
+              <p class="stat-num">619</p>
+              <p class="stat-label" data-i18n="hero.stat1Label">Khipus (OKR/KFG · 54,403 cords)</p>
+            </div>
+          </div>
+
+          <div class="stat-block block-lang">
+            <svg class="knot-texture" data-seed="202" viewBox="0 0 200 200" preserveAspectRatio="none" aria-hidden="true"></svg>
+            <span class="stat-kicker" data-i18n="hero.stat2Kicker">02 · LOW-RESOURCE</span>
+            <div class="stat-body">
+              <p class="stat-num">6</p>
+              <p class="stat-label" data-i18n="hero.stat2Label">Languages · Quechua, Puquina, Mochica, Cholón, Sechura, Egyptian</p>
+            </div>
+          </div>
+
+          <div class="stat-block block-tok">
+            <svg class="knot-texture" data-seed="303" viewBox="0 0 200 200" preserveAspectRatio="none" aria-hidden="true"></svg>
+            <span class="stat-kicker" data-i18n="hero.stat3Kicker">03 · TOKENIZATION</span>
+            <div class="stat-body">
+              <p class="stat-num">83.3%</p>
+              <p class="stat-label" data-i18n="hero.stat3Label">PRPE MorphAcc · QuechuaTok</p>
+            </div>
+          </div>
+
+          <div class="stat-block block-paper">
+            <svg class="knot-texture" data-seed="404" viewBox="0 0 200 200" preserveAspectRatio="none" aria-hidden="true"></svg>
+            <span class="stat-kicker" data-i18n="hero.stat4Kicker">04 · ARCHIVE</span>
+            <div class="stat-body">
+              <p class="stat-num">14</p>
+              <p class="stat-label" data-i18n="hero.stat4Label">3 arXiv preprints · 11 Zenodo DOIs</p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -1206,7 +1128,7 @@
     </div>
   </footer>
 
-  <script src="js/data.js"></script>
-  <script src="js/app.js"></script>
+  <script src="js/data.js?v=2"></script>
+  <script src="js/app.js?v=2"></script>
 </body>
 </html>
