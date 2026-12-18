@@ -663,10 +663,118 @@
     { passive: true }
   );
 
+  // Seasonal Falling Snowballs Canvas
+  const snowCanvas = document.getElementById("snow-canvas");
+  let snowRafId = null;
+
+  function initSnowfall() {
+    if (!snowCanvas || !snowCanvas.getContext) return;
+    const ctx = snowCanvas.getContext("2d");
+    if (!ctx) return;
+
+    let width = window.innerWidth;
+    let height = window.innerHeight;
+    let dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+    function resize() {
+      width = window.innerWidth;
+      height = window.innerHeight;
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      snowCanvas.width = Math.floor(width * dpr);
+      snowCanvas.height = Math.floor(height * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    resize();
+
+    const flakeCount = Math.max(40, Math.min(85, Math.floor((width * height) / 22000)));
+    const flakes = [];
+    for (let i = 0; i < flakeCount; i++) {
+      flakes.push({
+        x: Math.random() * width,
+        y: Math.random() * height,
+        r: 1.8 + Math.random() * 3.4,
+        speedY: 0.45 + Math.random() * 0.95,
+        driftAmp: 0.25 + Math.random() * 0.55,
+        driftFreq: 0.006 + Math.random() * 0.012,
+        phase: Math.random() * Math.PI * 2,
+        alpha: 0.45 + Math.random() * 0.45
+      });
+    }
+
+    function drawFrame(step) {
+      ctx.clearRect(0, 0, width, height);
+      const isDark = currentTheme === "dark";
+
+      for (let i = 0; i < flakes.length; i++) {
+        const f = flakes[i];
+        if (step) {
+          f.y += f.speedY;
+          f.phase += f.driftFreq;
+          f.x += Math.sin(f.phase) * f.driftAmp;
+
+          if (f.y - f.r > height) {
+            f.y = -f.r * 2;
+            f.x = Math.random() * width;
+          }
+          if (f.x < -f.r * 2) f.x = width + f.r * 2;
+          if (f.x > width + f.r * 2) f.x = -f.r * 2;
+        }
+
+        ctx.beginPath();
+        ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+        if (isDark) {
+          ctx.fillStyle = "rgba(255, 255, 255, " + f.alpha.toFixed(2) + ")";
+          ctx.fill();
+        } else {
+          ctx.fillStyle = "rgba(186, 214, 242, " + (f.alpha * 0.85).toFixed(2) + ")";
+          ctx.fill();
+          ctx.strokeStyle = "rgba(125, 168, 212, " + (f.alpha * 0.45).toFixed(2) + ")";
+          ctx.lineWidth = 0.75;
+          ctx.stroke();
+        }
+      }
+    }
+
+    function tick() {
+      if (prefersReducedMotion) {
+        drawFrame(false);
+        snowRafId = null;
+        return;
+      }
+      drawFrame(true);
+      snowRafId = window.requestAnimationFrame(tick);
+    }
+
+    window.addEventListener("resize", () => {
+      resize();
+      if (prefersReducedMotion) drawFrame(false);
+    });
+
+    if (reducedMotionQuery && typeof reducedMotionQuery.addEventListener === "function") {
+      reducedMotionQuery.addEventListener("change", () => {
+        if (snowRafId !== null) {
+          window.cancelAnimationFrame(snowRafId);
+          snowRafId = null;
+        }
+        tick();
+      });
+    }
+
+    if (themeToggle) {
+      themeToggle.addEventListener("click", () => {
+        if (prefersReducedMotion) drawFrame(false);
+      });
+    }
+
+    tick();
+  }
+
   const yearEl = document.getElementById("current-year");
   if (yearEl) {
     yearEl.textContent = String(new Date().getFullYear());
   }
 
   renderAll();
+  initSnowfall();
 })();
